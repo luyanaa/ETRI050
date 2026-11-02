@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "source": {
+    "vendor_path": "/grid/NSPL_05CMOS_PDK_260820/ETRI_NSPL_GPIO_250610.gds",
+    "repository_copy": "../ETRI_NSPL_GPIO_250610.gds",
+    "sha256": "7d54a4948e775fc3a99faf157f91a3510a82c22cc134d677de83dd2214b6e971",
+    "archive_copy": "source/ETRI_NSPL_GPIO_250610.gds",
+    "archive_sha256": "7d54a4948e775fc3a99faf157f91a3510a82c22cc134d677de83dd2214b6e971",
+    "provenance": "Official vendor GPIO binary stream; the repository copy was independently recorded as byte-identical to the vendor source. The archived copy is not an OA conversion or synthetic stream."
+  },
+  "fixtures": [
+    {
+      "name": "pdiode10",
+      "original_cell": "pdiode10_CDNS_7560876900516",
+      "path": "pdiode10/labeled.gds",
+      "sha256": "4f25b29ae2ffe398f4b0ace7b9cdd9a4cc28a48afe72e909bfcafcc8a940e4d0",
+      "source_cell": "pdiode10_CDNS_7560876900516",
+      "source_sha256": "7d54a4948e775fc3a99faf157f91a3510a82c22cc134d677de83dd2214b6e971",
+      "added_electrode_labels": ["PLUS", "MINUS"],
+      "conductive_geometry_xor": 0,
+      "all_layer_geometry_xor": 0,
+      "xor_scope": "All non-text physical layers are compared; only the two named electrode text labels are added.",
+      "xor_evidence": "suzhou:/tmp/etri050-terminal-study-y8278548/marker_negative_and_xor.log (FLATTEN_ALL_LAYER_XOR_ZERO pdiode)",
+      "cell_origin": "Official ETRI_NSPL_GPIO_250610.gds pdiode10 leaf, isolated with its tap-child hierarchy; only electrode text labels are added."
+    },
+    {
+      "name": "ndiode10",
+      "original_cell": "ndiode10_CDNS_7560876900513",
+      "path": "ndiode10/labeled.gds",
+      "sha256": "37933df2251b6d3feeccb490a5964efb564f4e9da4231acab5d1a362f8fe34d1",
+      "source_cell": "ndiode10_CDNS_7560876900513",
+      "source_sha256": "7d54a4948e775fc3a99faf157f91a3510a82c22cc134d677de83dd2214b6e971",
+      "added_electrode_labels": ["PLUS", "MINUS"],
+      "conductive_geometry_xor": 0,
+      "all_layer_geometry_xor": 0,
+      "xor_scope": "All non-text physical layers are compared; only the two named electrode text labels are added.",
+      "xor_evidence": "suzhou:/tmp/etri050-terminal-study-y8278548/marker_negative_and_xor.log (FLATTEN_ALL_LAYER_XOR_ZERO ndiode)",
+      "cell_origin": "Official ETRI_NSPL_GPIO_250610.gds ndiode10 leaf, isolated with its tap-child hierarchy; only electrode text labels are added."
+    }
+  ],
+  "electrode_contract": {
+    "named_labels": ["PLUS", "MINUS"],
+    "device_terminals": {"PLUS": "A", "MINUS": "C"},
+    "spice_reference_order": ["PLUS", "MINUS"],
+    "polarity_validation": "Reversing the reference diode terminals to MINUS, PLUS is an expected mismatch for each diode polarity."
+  },
+  "vendor_properties": {
+    "calibre_pdiode": {
+      "w": "AREA(PDIODE_LVSD)/(0.2*1e-6)",
+      "l": "AREA(PDIODE_P)/W"
+    },
+    "calibre_ndiodes": {
+      "w": "AREA(NDIODE_LVSD)/(0.2*1e-6)",
+      "l": "AREA(NDIODE_N)/W"
+    },
+    "rule_source": "/grid/NSPL_05CMOS_PDK_260820/Calibre/LVS/NSPL_0p5um_Analog_CMOS_2P3M_5V_V1.1_LVS.cal:341-355",
+    "units": "Verifier references and extracted SPICE properties are SI lengths in metres (for example 1e-5 m, equivalently 10u). Physical junction area is not a SPICE relative-area substitute."
+  },
+  "generated_fixture_policy": {
+    "negative_variants": "The verifier generates each negative under its output run directory, records the changed layer, and confirms only that layer differs from its base diode fixture.",
+    "aggregate_controls": "Merged, separated, and shared-well cases duplicate official leaf geometry into explicitly synthetic test layouts. Their labels and added DIODE/NWELL marker geometry are recorded in fixture_mutations.json; these layouts are not vendor streams.",
+    "source_immutability": "Official archived GDS inputs are never modified."
+  }
+}

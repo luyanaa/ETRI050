@@ -1,0 +1,11 @@
+* ETRI 0.5um NSPL open model status entry point.
+* Include this file from a controlled simulation directory.
+.include "05cmos_model_260210.lib"
+*
+* Vendor-supplied electrical models present in the include above:
+* nmos4, pmos4, pdiode, ndiode, pnp2, pnp5, pnp10, p2res, pipcap_i.
+*
+* The vendor PCell/cellmap names p2hres, npn2, npn5, and npn10, but the
+* supplied Model_Parameter .lib/.scs files contain no electrical parameters
+* for them. No guessed fallback is provided. A release simulation selecting
+* one of these models is blocked until vendor or measured parameters exist.

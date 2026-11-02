@@ -1,0 +1,266 @@
+(nmos4
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell nmos4 symbol)
+    (
+        (g G)
+        (s S)
+        (d D)
+        (b B)
+    )
+    (
+          (nil simM 1)
+          (nil fingers 1)
+          (nil m 1)
+          ( W w )
+          ( L l )
+    ) 
+)
+
+(pmos4
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pmos4 symbol)
+    (
+        (g G)
+        (s S)
+        (d D)
+        (b B)
+    )
+    (
+          (nil simM 1)
+          (nil fingers 1)
+          (nil m 1)
+          ( W w )
+          ( L l )
+    ) 
+)
+
+(ndiode
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell ndiode symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( A area )
+          ( P pj )
+    ) 
+)
+
+(ndiode2
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell ndiode2 symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( A area )
+          ( P pj )
+    ) 
+)
+
+(ndiode5
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell ndiode5 symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( A area )
+          ( P pj )
+    ) 
+)
+
+(ndiode10
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell ndiode10 symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( A area )
+          ( P pj )
+    ) 
+)
+
+(pdiode
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pdiode symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( A area )
+          ( P pj )
+    ) 
+)
+
+(pdiode2
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pdiode2 symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( A area )
+          ( P pj )
+    ) 
+)
+(pdiode5
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pdiode5 symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( A area )
+          ( P pj )
+    ) 
+)
+
+(pdiode10
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pdiode10 symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( A area )
+          ( P pj )
+    ) 
+)
+
+(npn2
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell npn2 symbol)
+    (
+         (c C)
+         (b B)
+         (e E)
+    )
+    (
+          ( nil area 1)
+    ) 
+)
+
+(npn5
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell npn5 symbol)
+    (   
+         (c C)
+         (b B)
+         (e E)
+    )
+    (     
+          ( nil area 1)
+    ) 
+)
+
+(npn10
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell npn10 symbol)
+    (   
+         (c C)
+         (b B)
+         (e E)
+    )
+    (     
+          ( nil area 1)
+    ) 
+)
+
+(pnp2
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pnp2 symbol)
+    ( 
+         (c C)
+         (b B) 
+         (e E)
+    )
+    (
+          ( nil area 1)
+    )
+)
+
+(pnp5
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pnp5 symbol)
+    ( 
+         (c C)
+         (b B)
+         (e E)
+    )
+    (
+          ( nil area 1)
+    )
+)
+
+(pnp10
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pnp10 symbol)
+    ( 
+         (c C)
+         (b B)
+         (e E)
+    )
+    (
+          ( nil area 1)
+    )
+)
+
+(p2hres
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell p2hres symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( W w )
+          ( L l )
+          ( nil m 1 )
+          ( nil multi 1 )
+    ) 
+)
+
+(p2res 
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell p2res symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (     
+          ( W w )
+          ( L l )
+          ( nil m 1 )
+          ( nil multi 1 )
+    )
+)
+
+(pipcap
+    (NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell pipcap symbol)
+    (
+        (pos PLUS)
+        (neg MINUS)
+    )
+    (
+          ( W w )
+          ( L l )
+          ( nil m 1 )
+          ( nil multi 1 )
+    )
+)
+
+((p cap c)  
+	(analogLib cap symbol)  
+	(    
+	        (PLUS)
+        	(MINUS)
+        )
+)
+
+((p res r)
+        (analogLib res symbol)
+        (
+                (PLUS)
+                (MINUS)
+        )
+)
+
+((p ind l)
+        (analogLib ind symbol)
+        (
+                (PLUS)
+                (MINUS)
+        )
+)

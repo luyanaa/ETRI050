@@ -1,0 +1,6 @@
+{
+  "description": "Per-cell OA conversion record",
+  "required": ["input", "cell", "status", "returncode", "output", "log", "hierarchy_preserved"],
+  "status": ["converted", "failed", "unsupported"],
+  "hierarchy_preserved": "boolean"
+}

@@ -1,0 +1,3129 @@
+{
+  "status": "CANDIDATE_NOT_VERIFIED",
+  "library": "ETRI050_gen_sc_9t",
+  "height_um": 27.0,
+  "site_um": 3.2,
+  "cells": [
+    {
+      "name": "INVX1",
+      "width": 6.4,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              7.300000000000001,
+              28.0
+            ],
+            [
+              0.95,
+              18,
+              2.75,
+              26
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              7.300000000000001,
+              1
+            ],
+            [
+              0.95,
+              1,
+              2.75,
+              4.9
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              4.0,
+              1.9,
+              5.8,
+              22.4
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT INVX1 A Y VDD VSS\nMN Y A VSS VSS nmos4 W=3u L=0.5u\nMP Y A VDD VDD pmos4 W=6u L=0.5u\n.ENDS INVX1\n",
+      "verilog": "module INVX1(input A, output Y); assign Y = ~A; endmodule\n",
+      "target_width": 6.4,
+      "notes": [
+        "VDD/VSS/Y straps are LEF pins; only internal M1 becomes OBS.",
+        "No 0/0 CHIPBOUNDARY; the cell carries 235 only.",
+        "VDD rail/tap/NWELL use the vendor 12T boundary convention for MX rows."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "NAND2X1",
+      "width": 9.6,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              10.5,
+              28.0
+            ],
+            [
+              1.0,
+              18,
+              2.8,
+              26
+            ],
+            [
+              6.8,
+              18,
+              8.6,
+              26
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              10.5,
+              1
+            ],
+            [
+              6.8,
+              1,
+              8.6,
+              6.1
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              1.0,
+              3.7,
+              3.9,
+              7.9
+            ],
+            [
+              3.8,
+              6.9,
+              4.8,
+              22.2
+            ],
+            [
+              3.8,
+              10.0,
+              4.8,
+              13.7
+            ],
+            [
+              3.8,
+              18.0,
+              4.8,
+              22.2
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT NAND2X1 A B Y VDD VSS\nMN0 net08 B VSS VSS nmos4 W=6u L=0.5u\nMN1 Y A net08 VSS nmos4 W=6u L=0.5u\nMP0 Y B VDD VDD pmos4 W=6u L=0.5u\nMP1 Y A VDD VDD pmos4 W=6u L=0.5u\n.ENDS NAND2X1\n",
+      "verilog": "module NAND2X1(input A, input B, output Y); assign Y = ~(A & B); endmodule\n",
+      "target_width": 9.6,
+      "notes": [
+        "NMOS series middle node is diffusion-only; no CONT and no M1.",
+        "Y crosses the inter-gate channel and contacts the PMOS middle (Y).",
+        "VDD/VSS/Y straps are LEF pins; no 0/0 boundary."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "NOR2X1",
+      "width": 9.6,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              10.5,
+              28.0
+            ],
+            [
+              1.0,
+              15,
+              2.8,
+              26
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              10.5,
+              1
+            ],
+            [
+              1.0,
+              1,
+              2.8,
+              4.9
+            ],
+            [
+              6.8,
+              1,
+              8.6,
+              4.9
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.8,
+              10.0,
+              5.8,
+              12.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT NOR2X1 A B Y VDD VSS\nMN0 Y B VSS VSS nmos4 W=3u L=0.5u\nMN1 Y A VSS VSS nmos4 W=3u L=0.5u\nMP0 net05 A VDD VDD pmos4 W=9u L=0.5u\nMP1 Y B net05 VDD pmos4 W=9u L=0.5u\n.ENDS NOR2X1\n",
+      "verilog": "module NOR2X1(input A, input B, output Y); assign Y = ~(A | B); endmodule\n",
+      "target_width": 9.6,
+      "notes": [
+        "PMOS series middle net05 is diffusion-only.",
+        "NMOS parallel middle is Y; Y routes below the pins."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "NAND3X1",
+      "width": 16.0,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              16.9,
+              28.0
+            ],
+            [
+              0.6,
+              18,
+              2.4,
+              26
+            ],
+            [
+              6.5,
+              18,
+              8.5,
+              26
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              16.9,
+              1
+            ],
+            [
+              0.6,
+              1,
+              2.4,
+              6.1
+            ]
+          ]
+        },
+        "C": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.8,
+              9.9,
+              5.8,
+              12.9
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              10.4,
+              10.0,
+              12.2,
+              12.9
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT NAND3X1 A B C Y VDD VSS\nMN0 net011 C VSS VSS nmos4 W=6u L=0.5u\nMN1 net08 B net011 VSS nmos4 W=6u L=0.5u\nMN2 Y A net08 VSS nmos4 W=6u L=0.5u\nMP0 Y B VDD VDD pmos4 W=6u L=0.5u\nMP1 Y C VDD VDD pmos4 W=6u L=0.5u\nMP2 Y A VDD VDD pmos4 W=6u L=0.5u\n.ENDS NAND3X1\n",
+      "verilog": "module NAND3X1(input A, input B, input C, output Y); assign Y = ~(A & B & C); endmodule\n",
+      "target_width": 16.0,
+      "notes": [
+        "Series middle nodes net011/net08 are diffusion-only.",
+        "Pins are C/B/A left-to-right to match the CDL series order."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "INVX2",
+      "width": 9.600000000000001,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              10.500000000000002,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              10.500000000000002,
+              1
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.4,
+              10.0,
+              2.2,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.7,
+              10.0,
+              4.7,
+              13.7
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT INVX2 A Y VDD VSS\nMN0 Y A VSS VSS nmos4 W=3u L=0.5u\nMN1 Y A VSS VSS nmos4 W=3u L=0.5u\nMP0 Y A VDD VDD pmos4 W=6u L=0.5u\nMP1 Y A VDD VDD pmos4 W=6u L=0.5u\n.ENDS INVX2\n",
+      "verilog": "module INVX2(input A, output Y); assign Y = ~A; endmodule\n",
+      "target_width": 9.600000000000001,
+      "notes": [
+        "Native 2-finger inverter on one diffusion stripe."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "INVX4",
+      "width": 16.0,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              16.9,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              16.9,
+              1
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.4,
+              10.0,
+              2.2,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.7,
+              10.0,
+              4.7,
+              13.7
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT INVX4 A Y VDD VSS\nMN0 Y A VSS VSS nmos4 W=3u L=0.5u\nMN1 Y A VSS VSS nmos4 W=3u L=0.5u\nMN2 Y A VSS VSS nmos4 W=3u L=0.5u\nMN3 Y A VSS VSS nmos4 W=3u L=0.5u\nMP0 Y A VDD VDD pmos4 W=6u L=0.5u\nMP1 Y A VDD VDD pmos4 W=6u L=0.5u\nMP2 Y A VDD VDD pmos4 W=6u L=0.5u\nMP3 Y A VDD VDD pmos4 W=6u L=0.5u\n.ENDS INVX4\n",
+      "verilog": "module INVX4(input A, output Y); assign Y = ~A; endmodule\n",
+      "target_width": 16.0,
+      "notes": [
+        "Native 4-finger inverter on one diffusion stripe."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "INVX8",
+      "width": 25.6,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              26.5,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              26.5,
+              1
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.4,
+              10.0,
+              2.2,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.7,
+              10.0,
+              4.7,
+              13.7
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT INVX8 A Y VDD VSS\nMN0 Y A VSS VSS nmos4 W=3u L=0.5u\nMN1 Y A VSS VSS nmos4 W=3u L=0.5u\nMN2 Y A VSS VSS nmos4 W=3u L=0.5u\nMN3 Y A VSS VSS nmos4 W=3u L=0.5u\nMN4 Y A VSS VSS nmos4 W=3u L=0.5u\nMN5 Y A VSS VSS nmos4 W=3u L=0.5u\nMN6 Y A VSS VSS nmos4 W=3u L=0.5u\nMN7 Y A VSS VSS nmos4 W=3u L=0.5u\nMP0 Y A VDD VDD pmos4 W=6u L=0.5u\nMP1 Y A VDD VDD pmos4 W=6u L=0.5u\nMP2 Y A VDD VDD pmos4 W=6u L=0.5u\nMP3 Y A VDD VDD pmos4 W=6u L=0.5u\nMP4 Y A VDD VDD pmos4 W=6u L=0.5u\nMP5 Y A VDD VDD pmos4 W=6u L=0.5u\nMP6 Y A VDD VDD pmos4 W=6u L=0.5u\nMP7 Y A VDD VDD pmos4 W=6u L=0.5u\n.ENDS INVX8\n",
+      "verilog": "module INVX8(input A, output Y); assign Y = ~A; endmodule\n",
+      "target_width": 25.6,
+      "notes": [
+        "Native 8-finger inverter on one diffusion stripe."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "AOI21X1",
+      "width": 16.0,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              16.9,
+              28.0
+            ],
+            [
+              0.6,
+              15,
+              2.4,
+              26
+            ],
+            [
+              6.5,
+              15.9,
+              8.3,
+              26
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              16.9,
+              1
+            ],
+            [
+              0.6,
+              1,
+              2.4,
+              6.1
+            ],
+            [
+              13.1,
+              1,
+              14.9,
+              4.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.8,
+              9.9,
+              5.8,
+              12.9
+            ]
+          ]
+        },
+        "C": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.1,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.0,
+              10.0,
+              14.8,
+              12.9
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT AOI21X1 A B C Y VDD VSS\nMN0 Y C VSS VSS nmos4 W=3u L=0.5u\nMN1 Y A net18 VSS nmos4 W=6u L=0.5u\nMN2 net18 B VSS VSS nmos4 W=6u L=0.5u\nMP0 Y C net17 VDD pmos4 W=9u L=0.5u\nMP1 net17 B VDD VDD pmos4 W=9u L=0.5u\nMP2 net17 A VDD VDD pmos4 W=9u L=0.5u\n.ENDS AOI21X1\n",
+      "verilog": "module AOI21X1(input A, input B, input C, output Y); assign Y = ~((A & B) | C); endmodule\n",
+      "target_width": 16.0,
+      "notes": [
+        "C devices are separate 3 um NMOS / 9 um PMOS islands.",
+        "net17 and Y use the lower M1 channel; no M1 on net18.",
+        "16 um width is a routing-relaxed first pass; 12.8 um is a later optimization."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "OAI21X1",
+      "width": 16.0,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              16.9,
+              28.0
+            ],
+            [
+              0.6,
+              15,
+              2.4,
+              26
+            ],
+            [
+              9.6,
+              18,
+              11.4,
+              26
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              16.9,
+              1
+            ],
+            [
+              0.6,
+              1,
+              2.4,
+              6.1
+            ],
+            [
+              6.5,
+              1,
+              8.3,
+              6.1
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.8,
+              9.9,
+              5.8,
+              12.9
+            ]
+          ]
+        },
+        "C": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.1,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.0,
+              10.0,
+              14.8,
+              12.9
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT OAI21X1 A B C Y VDD VSS\nMN0 net011 B VSS VSS nmos4 W=6u L=0.5u\nMN1 net011 A VSS VSS nmos4 W=6u L=0.5u\nMN2 Y C net011 VSS nmos4 W=6u L=0.5u\nMP0 Y C VDD VDD pmos4 W=6u L=0.5u\nMP1 net010 B VDD VDD pmos4 W=9u L=0.5u\nMP2 Y A net010 VDD pmos4 W=9u L=0.5u\n.ENDS OAI21X1\n",
+      "verilog": "module OAI21X1(input A, input B, input C, output Y); assign Y = ~((A | B) & C); endmodule\n",
+      "target_width": 16.0,
+      "notes": [
+        "NMOS C is 6 um series; PMOS C is 6 um parallel.",
+        "net011 uses M1 below the pins; net010 is diffusion-only.",
+        "16 um width is a routing-relaxed first pass."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "BUFX2",
+      "width": 12.8,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              10.4,
+              10.0,
+              12.2,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              13.7,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              13.7,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT BUFX2 A Y VDD VSS\nX1 A n1 VDD VSS INVX1\nX2 n1 Y VDD VSS INVX1\n.ENDS BUFX2\n",
+      "verilog": "module BUFX2(input A, output Y); assign Y = A; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Hierarchical two-INVX1 prototype; top pins at child pin shapes."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "BUFX4",
+      "width": 22.4,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              10.1,
+              10.0,
+              11.1,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              23.299999999999997,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              23.299999999999997,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT BUFX4 A Y VDD VSS\nMx1_0 n1 A VSS VSS nmos4 W=3u L=0.5u\nMx1_1 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx2_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_2 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_3 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_4 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_5 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_6 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_7 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS BUFX4\n",
+      "verilog": "module BUFX4(input A, output Y); assign Y = A; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Two-stage buffer sized for its drive strength."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "AND2X1",
+      "width": 16.0,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.6,
+              10.0,
+              15.4,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              16.9,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              16.9,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT AND2X1 A B Y VDD VSS\nMx1_0 x1_net08 B VSS VSS nmos4 W=6u L=0.5u\nMx1_1 n1 A x1_net08 VSS nmos4 W=6u L=0.5u\nMx1_2 n1 B VDD VDD pmos4 W=6u L=0.5u\nMx1_3 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx2_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS AND2X1\n",
+      "verilog": "module AND2X1(input A, input B, output Y); assign Y = A & B; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Flat NAND2X1 + INVX1."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "OR2X1",
+      "width": 16.0,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.6,
+              10.0,
+              15.4,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              16.9,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              16.9,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT OR2X1 A B Y VDD VSS\nMx1_0 n1 B VSS VSS nmos4 W=3u L=0.5u\nMx1_1 n1 A VSS VSS nmos4 W=3u L=0.5u\nMx1_2 x1_net05 A VDD VDD pmos4 W=9u L=0.5u\nMx1_3 n1 B x1_net05 VDD pmos4 W=9u L=0.5u\nMx2_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS OR2X1\n",
+      "verilog": "module OR2X1(input A, input B, output Y); assign Y = A | B; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Flat NOR2X1 + INVX1."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "CLKBUFX1",
+      "width": 12.8,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              10.4,
+              10.0,
+              12.2,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              13.700000000000001,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              13.700000000000001,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT CLKBUFX1 A Y VDD VSS\nMx1_0 n1 A VSS VSS nmos4 W=3u L=0.5u\nMx1_1 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx2_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS CLKBUFX1\n",
+      "verilog": "module CLKBUFX1(input A, output Y); assign Y = A; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Flat 2-stage INVX1 buffer."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "CLKBUFX2",
+      "width": 16.0,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              10.1,
+              10.0,
+              11.1,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              16.9,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              16.9,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT CLKBUFX2 A Y VDD VSS\nMx1_0 n1 A VSS VSS nmos4 W=3u L=0.5u\nMx1_1 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx2_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_2 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_3 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS CLKBUFX2\n",
+      "verilog": "module CLKBUFX2(input A, output Y); assign Y = A; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Two-stage buffer sized for its drive strength."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "CLKBUFX4",
+      "width": 25.6,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.4,
+              10.0,
+              2.2,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.3,
+              10.0,
+              14.3,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              26.5,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              26.5,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT CLKBUFX4 A Y VDD VSS\nMx1_0 n1 A VSS VSS nmos4 W=3u L=0.5u\nMx1_1 n1 A VSS VSS nmos4 W=3u L=0.5u\nMx1_2 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx1_3 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx2_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_2 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_3 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_4 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_5 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_6 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_7 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS CLKBUFX4\n",
+      "verilog": "module CLKBUFX4(input A, output Y); assign Y = A; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Two-stage buffer sized for its drive strength."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "NOR3X1",
+      "width": 16.0,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              16.9,
+              28.0
+            ],
+            [
+              0.6,
+              18,
+              2.4,
+              26
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              16.9,
+              1
+            ],
+            [
+              0.6,
+              1,
+              2.4,
+              6.1
+            ],
+            [
+              6.6,
+              1,
+              8.4,
+              6.1
+            ]
+          ]
+        },
+        "C": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.8,
+              9.9,
+              5.8,
+              12.9
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              10.4,
+              10.0,
+              12.2,
+              12.9
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT NOR3X1 A B C Y VDD VSS\nMN0 Y C VSS VSS nmos4 W=6u L=0.5u\nMN1 Y B VSS VSS nmos4 W=6u L=0.5u\nMN2 Y A VSS VSS nmos4 W=6u L=0.5u\nMP0 net01 C VDD VDD pmos4 W=6u L=0.5u\nMP1 net02 B net01 VDD pmos4 W=6u L=0.5u\nMP2 Y A net02 VDD pmos4 W=6u L=0.5u\n.ENDS NOR3X1\n",
+      "verilog": "module NOR3X1(input A, input B, input C, output Y); assign Y = ~(A | B | C); endmodule\n",
+      "target_width": 16.0,
+      "notes": [
+        "Native dual of NAND3X1: parallel NMOS, series PMOS.",
+        "PMOS middle nodes net01/net02 are diffusion-only."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "AND2X2",
+      "width": 19.2,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.3,
+              10.0,
+              14.3,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              20.099999999999998,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              20.099999999999998,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT AND2X2 A B Y VDD VSS\nMx1_0 x1_net08 B VSS VSS nmos4 W=6u L=0.5u\nMx1_1 n1 A x1_net08 VSS nmos4 W=6u L=0.5u\nMx1_2 n1 B VDD VDD pmos4 W=6u L=0.5u\nMx1_3 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx2_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_2 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_3 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS AND2X2\n",
+      "verilog": "module AND2X2(input A, input B, output Y); assign Y = A & B; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Flat NAND2X1 + INVX2 (parallel output stage)."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "OR2X2",
+      "width": 19.2,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.3,
+              10.0,
+              14.3,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              20.099999999999998,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              20.099999999999998,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT OR2X2 A B Y VDD VSS\nMx1_0 n1 B VSS VSS nmos4 W=3u L=0.5u\nMx1_1 n1 A VSS VSS nmos4 W=3u L=0.5u\nMx1_2 x1_net05 A VDD VDD pmos4 W=9u L=0.5u\nMx1_3 n1 B x1_net05 VDD pmos4 W=9u L=0.5u\nMx2_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx2_2 Y n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_3 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS OR2X2\n",
+      "verilog": "module OR2X2(input A, input B, output Y); assign Y = A | B; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Flat NOR2X1 + INVX2 (parallel output stage)."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "AOI22X1",
+      "width": 35.2,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              13.7
+            ]
+          ]
+        },
+        "C": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              19.8,
+              9.9,
+              21.8,
+              13.7
+            ]
+          ]
+        },
+        "D": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              26.2,
+              9.9,
+              28.2,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              32.8,
+              10.0,
+              34.6,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              36.1,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              36.1,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT AOI22X1 A B C D Y VDD VSS\nMx1_0 x1_net08 B VSS VSS nmos4 W=6u L=0.5u\nMx1_1 n1 A x1_net08 VSS nmos4 W=6u L=0.5u\nMx1_2 n1 B VDD VDD pmos4 W=6u L=0.5u\nMx1_3 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx2_0 x2_net08 D VSS VSS nmos4 W=6u L=0.5u\nMx2_1 n2 C x2_net08 VSS nmos4 W=6u L=0.5u\nMx2_2 n2 D VDD VDD pmos4 W=6u L=0.5u\nMx2_3 n2 C VDD VDD pmos4 W=6u L=0.5u\nMx3_0 x3_net08 n2 VSS VSS nmos4 W=6u L=0.5u\nMx3_1 n3 n1 x3_net08 VSS nmos4 W=6u L=0.5u\nMx3_2 n3 n2 VDD VDD pmos4 W=6u L=0.5u\nMx3_3 n3 n1 VDD VDD pmos4 W=6u L=0.5u\nMx4_0 Y n3 VSS VSS nmos4 W=3u L=0.5u\nMx4_1 Y n3 VDD VDD pmos4 W=6u L=0.5u\n.ENDS AOI22X1\n",
+      "verilog": "module AOI22X1(input A, input B, input C, input D, output Y); assign Y = ~((A & B) | (C & D)); endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Flat two-level NAND network plus output inverter."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "OAI22X1",
+      "width": 19.2,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              20.099999999999998,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              20.099999999999998,
+              1
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.4,
+              9.9,
+              2.2,
+              13.7
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              4.2,
+              9.9,
+              6.0,
+              13.7
+            ]
+          ]
+        },
+        "C": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              12.0,
+              9.9,
+              13.8,
+              13.7
+            ]
+          ]
+        },
+        "D": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              14.6,
+              9.9,
+              16.6,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.1,
+              9.9,
+              8.9,
+              13.7
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT OAI22X1 A B C D Y VDD VSS\nMN0 n3 A Y VSS nmos4 W=6u L=0.5u\nMN1 Y B n3 VSS nmos4 W=6u L=0.5u\nMN2 VSS C n3 VSS nmos4 W=6u L=0.5u\nMN3 n3 D VSS VSS nmos4 W=6u L=0.5u\nMP0 n1 A VDD VDD pmos4 W=6u L=0.5u\nMP1 Y B n1 VDD pmos4 W=6u L=0.5u\nMP2 n2 C Y VDD pmos4 W=6u L=0.5u\nMP3 VDD D n2 VDD pmos4 W=6u L=0.5u\n.ENDS OAI22X1\n",
+      "verilog": "module OAI22X1(input A, input B, input C, input D, output Y); assign Y = ~((A | B) & (C | D)); endmodule\n",
+      "target_width": 19.2,
+      "notes": [
+        "Native OAI22: PMOS single stripe of two series pairs, NMOS two islands."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "XOR2X1",
+      "width": 25.6,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              22.6,
+              10.0,
+              24.4,
+              12.9
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              26.5,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              26.5,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT XOR2X1 A B Y VDD VSS\nMx1_0 nx B VSS VSS nmos4 W=3u L=0.5u\nMx1_1 nx A VSS VSS nmos4 W=3u L=0.5u\nMx1_2 x1_net05 A VDD VDD pmos4 W=9u L=0.5u\nMx1_3 nx B x1_net05 VDD pmos4 W=9u L=0.5u\nMx2_0 Y nx VSS VSS nmos4 W=3u L=0.5u\nMx2_1 Y A x2_net18 VSS nmos4 W=6u L=0.5u\nMx2_2 x2_net18 B VSS VSS nmos4 W=6u L=0.5u\nMx2_3 Y nx x2_net17 VDD pmos4 W=9u L=0.5u\nMx2_4 x2_net17 B VDD VDD pmos4 W=9u L=0.5u\nMx2_5 x2_net17 A VDD VDD pmos4 W=9u L=0.5u\n.ENDS XOR2X1\n",
+      "verilog": "module XOR2X1(input A, input B, output Y); assign Y = A ^ B; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "AOI21(A,B,NOR2(A,B)) identity; three M2 buses between the gates."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "XNOR2X1",
+      "width": 32.0,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              29.6,
+              10.0,
+              31.4,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              32.9,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              32.9,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT XNOR2X1 A B Y VDD VSS\nMx1_0 nx B VSS VSS nmos4 W=3u L=0.5u\nMx1_1 nx A VSS VSS nmos4 W=3u L=0.5u\nMx1_2 x1_net05 A VDD VDD pmos4 W=9u L=0.5u\nMx1_3 nx B x1_net05 VDD pmos4 W=9u L=0.5u\nMx2_0 n1 nx VSS VSS nmos4 W=3u L=0.5u\nMx2_1 n1 A x2_net18 VSS nmos4 W=6u L=0.5u\nMx2_2 x2_net18 B VSS VSS nmos4 W=6u L=0.5u\nMx2_3 n1 nx x2_net17 VDD pmos4 W=9u L=0.5u\nMx2_4 x2_net17 B VDD VDD pmos4 W=9u L=0.5u\nMx2_5 x2_net17 A VDD VDD pmos4 W=9u L=0.5u\nMx3_0 Y n1 VSS VSS nmos4 W=3u L=0.5u\nMx3_1 Y n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS XNOR2X1\n",
+      "verilog": "module XNOR2X1(input A, input B, output Y); assign Y = ~(A ^ B); endmodule\n",
+      "target_width": null,
+      "notes": [
+        "XOR2X1 identity followed by an inverter."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "HAX1",
+      "width": 44.8,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              16.6,
+              9.9,
+              18.6,
+              13.7
+            ]
+          ]
+        },
+        "SUM": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              23.0,
+              10.0,
+              24.0,
+              13.7
+            ]
+          ]
+        },
+        "CO": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              43.2,
+              10.0,
+              44.2,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              45.699999999999996,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              45.699999999999996,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT HAX1 A B SUM CO VDD VSS\nMx1_0 x1_net08 n1 VSS VSS nmos4 W=6u L=0.5u\nMx1_1 n2 A x1_net08 VSS nmos4 W=6u L=0.5u\nMx1_2 n2 n1 VDD VDD pmos4 W=6u L=0.5u\nMx1_3 n2 A VDD VDD pmos4 W=6u L=0.5u\nMx2_0 x2_net08 B VSS VSS nmos4 W=6u L=0.5u\nMx2_1 n1 A x2_net08 VSS nmos4 W=6u L=0.5u\nMx2_2 n1 B VDD VDD pmos4 W=6u L=0.5u\nMx2_3 n1 A VDD VDD pmos4 W=6u L=0.5u\nMx3_0 x3_net08 n3 VSS VSS nmos4 W=6u L=0.5u\nMx3_1 SUM n2 x3_net08 VSS nmos4 W=6u L=0.5u\nMx3_2 SUM n3 VDD VDD pmos4 W=6u L=0.5u\nMx3_3 SUM n2 VDD VDD pmos4 W=6u L=0.5u\nMx4_0 x4_net08 B VSS VSS nmos4 W=6u L=0.5u\nMx4_1 n3 n1 x4_net08 VSS nmos4 W=6u L=0.5u\nMx4_2 n3 B VDD VDD pmos4 W=6u L=0.5u\nMx4_3 n3 n1 VDD VDD pmos4 W=6u L=0.5u\nMx5_0 CO n1 VSS VSS nmos4 W=3u L=0.5u\nMx5_1 CO n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS HAX1\n",
+      "verilog": "module HAX1(input A, input B, output SUM, output CO); assign SUM = A ^ B; assign CO = A & B; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Four-NAND XOR plus a shared NAND2/inverter carry; A, n1, B, n2 and n3 each own a MET3 band."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "FAX1",
+      "width": 89.6,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        },
+        "C": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              32.6,
+              9.9,
+              34.6,
+              12.9
+            ]
+          ]
+        },
+        "SUM": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              48.3,
+              10.9,
+              50.0,
+              13.7
+            ]
+          ]
+        },
+        "CO": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              87.2,
+              10.0,
+              89.0,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              90.5,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              90.5,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT FAX1 A B C SUM CO VDD VSS\nMx1_1_0 x1_nx B VSS VSS nmos4 W=3u L=0.5u\nMx1_1_1 x1_nx A VSS VSS nmos4 W=3u L=0.5u\nMx1_1_2 x1_1_net05 A VDD VDD pmos4 W=9u L=0.5u\nMx1_1_3 x1_nx B x1_1_net05 VDD pmos4 W=9u L=0.5u\nMx1_2_0 s1 x1_nx VSS VSS nmos4 W=3u L=0.5u\nMx1_2_1 s1 A x1_2_net18 VSS nmos4 W=6u L=0.5u\nMx1_2_2 x1_2_net18 B VSS VSS nmos4 W=6u L=0.5u\nMx1_2_3 s1 x1_nx x1_2_net17 VDD pmos4 W=9u L=0.5u\nMx1_2_4 x1_2_net17 B VDD VDD pmos4 W=9u L=0.5u\nMx1_2_5 x1_2_net17 A VDD VDD pmos4 W=9u L=0.5u\nMx2_1_0 x2_nx C VSS VSS nmos4 W=3u L=0.5u\nMx2_1_1 x2_nx s1 VSS VSS nmos4 W=3u L=0.5u\nMx2_1_2 x2_1_net05 s1 VDD VDD pmos4 W=9u L=0.5u\nMx2_1_3 x2_nx C x2_1_net05 VDD pmos4 W=9u L=0.5u\nMx2_2_0 SUM x2_nx VSS VSS nmos4 W=3u L=0.5u\nMx2_2_1 SUM s1 x2_2_net18 VSS nmos4 W=6u L=0.5u\nMx2_2_2 x2_2_net18 C VSS VSS nmos4 W=6u L=0.5u\nMx2_2_3 SUM x2_nx x2_2_net17 VDD pmos4 W=9u L=0.5u\nMx2_2_4 x2_2_net17 C VDD VDD pmos4 W=9u L=0.5u\nMx2_2_5 x2_2_net17 s1 VDD VDD pmos4 W=9u L=0.5u\nMx3_1_0 x3_n1 B VSS VSS nmos4 W=3u L=0.5u\nMx3_1_1 x3_n1 A VSS VSS nmos4 W=3u L=0.5u\nMx3_1_2 x3_1_net05 A VDD VDD pmos4 W=9u L=0.5u\nMx3_1_3 x3_n1 B x3_1_net05 VDD pmos4 W=9u L=0.5u\nMx3_2_0 o1 x3_n1 VSS VSS nmos4 W=3u L=0.5u\nMx3_2_1 o1 x3_n1 VDD VDD pmos4 W=6u L=0.5u\nMx4_1_0 x4_1_net08 o1 VSS VSS nmos4 W=6u L=0.5u\nMx4_1_1 x4_n1 s1 x4_1_net08 VSS nmos4 W=6u L=0.5u\nMx4_1_2 x4_n1 o1 VDD VDD pmos4 W=6u L=0.5u\nMx4_1_3 x4_n1 s1 VDD VDD pmos4 W=6u L=0.5u\nMx4_2_0 CO x4_n1 VSS VSS nmos4 W=3u L=0.5u\nMx4_2_1 CO x4_n1 VDD VDD pmos4 W=6u L=0.5u\n.ENDS FAX1\n",
+      "verilog": "module FAX1(input A, input B, input C, output SUM, output CO); assign SUM = A ^ B ^ C; assign CO = (A & B) | (C & (A ^ B)); endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Two XOR2X1 stages, an OR2X1 and an AND2X1; A/B/s1 on MET3."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "TBUFX1",
+      "width": 19.2,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              20.099999999999998,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              20.099999999999998,
+              1
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              9.3,
+              10.0,
+              11.3,
+              13.7
+            ]
+          ]
+        },
+        "EN": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              6.1,
+              10.0,
+              8.1,
+              13.7
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT TBUFX1 A EN Y VDD VSS\nX1 EN ENB VDD VSS INVX1\nMN0 Y EN A VSS nmos4 W=3u L=0.5u\nMP0 Y ENB A VDD pmos4 W=6u L=0.5u\n.ENDS TBUFX1\n",
+      "verilog": "module TBUFX1(input A, input EN, output Y); assign Y = EN ? A : 1'bz; endmodule\n",
+      "target_width": 19.2,
+      "notes": [
+        "CMOS transmission gate plus EN inverter; no static EN pull."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "TBUFX2",
+      "width": 19.2,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              20.099999999999998,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              20.099999999999998,
+              1
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.4,
+              10.0,
+              2.2,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.4,
+              10.0,
+              5.2,
+              13.7
+            ]
+          ]
+        },
+        "EN": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              9.1,
+              10.0,
+              10.9,
+              13.7
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT TBUFX2 A EN Y VDD VSS\nMN0 Y EN A VSS nmos4 W=3u L=0.5u\nMP0 Y ENB A VDD pmos4 W=6u L=0.5u\nMN1 A EN Y VSS nmos4 W=3u L=0.5u\nMP1 A ENB Y VDD pmos4 W=6u L=0.5u\nMN2 ENB EN VSS VSS nmos4 W=3u L=0.5u\nMP2 ENB EN VDD VDD pmos4 W=6u L=0.5u\n.ENDS TBUFX2\n",
+      "verilog": "module TBUFX2(input A, input EN, output Y); assign Y = EN ? A : 1'bz; endmodule\n",
+      "target_width": 19.2,
+      "notes": [
+        "Two pass gates on one diffusion stripe sharing EN/ENB."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "TGX1",
+      "width": 12.8,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              13.700000000000001,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              13.700000000000001,
+              1
+            ]
+          ]
+        },
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.4,
+              10.0,
+              2.4,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              9.9,
+              10.0,
+              11.7,
+              13.7
+            ]
+          ]
+        },
+        "EN": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.2,
+              10.0,
+              5.2,
+              13.7
+            ]
+          ]
+        },
+        "ENB": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              6.8,
+              14.9,
+              8.8,
+              16.9
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT TGX1 A EN ENB Y VDD VSS\nMN0 Y EN A VSS nmos4 W=3u L=0.5u\nMP0 Y ENB A VDD pmos4 W=6u L=0.5u\n.ENDS TGX1\n",
+      "verilog": "module TGX1(input A, input EN, input ENB, output Y); assign Y = EN ? A : 1'bz; endmodule\n",
+      "target_width": 12.8,
+      "notes": [
+        "Transmission gate helper; EN/ENB come from the shared clock inverter."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "MUX2X1",
+      "width": 32.0,
+      "height": 27.0,
+      "pins": {
+        "A": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.4,
+              10.0,
+              2.4,
+              13.7
+            ]
+          ]
+        },
+        "B": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.2,
+              10.0,
+              15.2,
+              13.7
+            ]
+          ]
+        },
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              22.7,
+              10.0,
+              24.5,
+              13.7
+            ]
+          ]
+        },
+        "S": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              26.2,
+              10.0,
+              28.2,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              32.9,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              32.9,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT MUX2X1 S A B Y VDD VSS\nMx1_0 Y S A VSS nmos4 W=3u L=0.5u\nMx1_1 Y SB A VDD pmos4 W=6u L=0.5u\nMx2_0 Y SB B VSS nmos4 W=3u L=0.5u\nMx2_1 Y S B VDD pmos4 W=6u L=0.5u\nMx3_0 SB S VSS VSS nmos4 W=3u L=0.5u\nMx3_1 SB S VDD VDD pmos4 W=6u L=0.5u\n.ENDS MUX2X1\n",
+      "verilog": "module MUX2X1(input S, input A, input B, output Y); assign Y = S ? A : B; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Two TGX1 pass gates sharing Y plus a select inverter; S, SB and Y each own a MET3 band."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "LATCHX1",
+      "width": 57.6,
+      "height": 27.0,
+      "pins": {
+        "D": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.4,
+              9.9,
+              15.4,
+              12.9
+            ]
+          ]
+        },
+        "EN": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              10.2,
+              9.9,
+              12.2,
+              12.9
+            ]
+          ]
+        },
+        "ENB": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.2,
+              13.7
+            ]
+          ]
+        },
+        "Q": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              42.2,
+              10.0,
+              43.2,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              58.5,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              58.5,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT LATCHX1 D EN ENB Q VDD VSS\nMx1_0 ENBn ENB VSS VSS nmos4 W=3u L=0.5u\nMx1_1 ENBn ENB VDD VDD pmos4 W=6u L=0.5u\nMx2_0 x2_net011 ENBn VSS VSS nmos4 W=6u L=0.5u\nMx2_1 x2_net08 EN x2_net011 VSS nmos4 W=6u L=0.5u\nMx2_2 n1 D x2_net08 VSS nmos4 W=6u L=0.5u\nMx2_3 n1 EN VDD VDD pmos4 W=6u L=0.5u\nMx2_4 n1 ENBn VDD VDD pmos4 W=6u L=0.5u\nMx2_5 n1 D VDD VDD pmos4 W=6u L=0.5u\nMx3_0 x3_net011 ENBn VSS VSS nmos4 W=6u L=0.5u\nMx3_1 x3_net08 EN x3_net011 VSS nmos4 W=6u L=0.5u\nMx3_2 n2 n1 x3_net08 VSS nmos4 W=6u L=0.5u\nMx3_3 n2 EN VDD VDD pmos4 W=6u L=0.5u\nMx3_4 n2 ENBn VDD VDD pmos4 W=6u L=0.5u\nMx3_5 n2 n1 VDD VDD pmos4 W=6u L=0.5u\nMx4_0 x4_net08 QB VSS VSS nmos4 W=6u L=0.5u\nMx4_1 Q n1 x4_net08 VSS nmos4 W=6u L=0.5u\nMx4_2 Q QB VDD VDD pmos4 W=6u L=0.5u\nMx4_3 Q n1 VDD VDD pmos4 W=6u L=0.5u\nMx5_0 x5_net08 Q VSS VSS nmos4 W=6u L=0.5u\nMx5_1 QB n2 x5_net08 VSS nmos4 W=6u L=0.5u\nMx5_2 QB Q VDD VDD pmos4 W=6u L=0.5u\nMx5_3 QB n2 VDD VDD pmos4 W=6u L=0.5u\n.ENDS LATCHX1\n",
+      "verilog": "module LATCHX1(input D, input EN, input ENB, output Q); assign Q = (EN & ~ENB) ? D : Q; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "NAND-loop latch; a TG keeper cannot be made weaker than the pass gate under 2.ACT.W1.",
+        "Both EN and ENB gate the loop, so either pin alone holds."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "LATCHSRX1",
+      "width": 57.6,
+      "height": 27.0,
+      "pins": {
+        "D": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              12.9
+            ]
+          ]
+        },
+        "EN": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              3.8,
+              9.9,
+              5.8,
+              12.9
+            ]
+          ]
+        },
+        "SB": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              26.2,
+              9.9,
+              28.2,
+              12.9
+            ]
+          ]
+        },
+        "RB": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              12.9
+            ]
+          ]
+        },
+        "Q": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              36.0,
+              10.0,
+              37.8,
+              12.9
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              58.5,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              58.5,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT LATCHSRX1 D EN Q SB RB VDD VSS\nMx1_0 x1_net011 RB VSS VSS nmos4 W=6u L=0.5u\nMx1_1 x1_net08 EN x1_net011 VSS nmos4 W=6u L=0.5u\nMx1_2 n1 D x1_net08 VSS nmos4 W=6u L=0.5u\nMx1_3 n1 EN VDD VDD pmos4 W=6u L=0.5u\nMx1_4 n1 RB VDD VDD pmos4 W=6u L=0.5u\nMx1_5 n1 D VDD VDD pmos4 W=6u L=0.5u\nMx2_0 x2_net08 EN VSS VSS nmos4 W=6u L=0.5u\nMx2_1 n2 n1 x2_net08 VSS nmos4 W=6u L=0.5u\nMx2_2 n2 EN VDD VDD pmos4 W=6u L=0.5u\nMx2_3 n2 n1 VDD VDD pmos4 W=6u L=0.5u\nMx3_0 x3_net011 SB VSS VSS nmos4 W=6u L=0.5u\nMx3_1 x3_net08 QB x3_net011 VSS nmos4 W=6u L=0.5u\nMx3_2 Q n1 x3_net08 VSS nmos4 W=6u L=0.5u\nMx3_3 Q QB VDD VDD pmos4 W=6u L=0.5u\nMx3_4 Q SB VDD VDD pmos4 W=6u L=0.5u\nMx3_5 Q n1 VDD VDD pmos4 W=6u L=0.5u\nMx4_0 x4_net011 RB VSS VSS nmos4 W=6u L=0.5u\nMx4_1 x4_net08 Q x4_net011 VSS nmos4 W=6u L=0.5u\nMx4_2 QB n2 x4_net08 VSS nmos4 W=6u L=0.5u\nMx4_3 QB Q VDD VDD pmos4 W=6u L=0.5u\nMx4_4 QB RB VDD VDD pmos4 W=6u L=0.5u\nMx4_5 QB n2 VDD VDD pmos4 W=6u L=0.5u\n.ENDS LATCHSRX1\n",
+      "verilog": "module LATCHSRX1(input D, input EN, input SB, input RB, output Q); assign Q = !SB ? 1'b1 : !RB ? 1'b0 : (EN ? D : Q); endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Five-gate latch: g1 is NAND3 so RB can force n1, which is what makes reset beat an active transparent write.",
+        "n2 rides a MET2 lane because six nets do not fit five MET3 bands at the 3.0 um via2 pitch."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "LATCHNAND1",
+      "width": 38.4,
+      "height": 27.0,
+      "pins": {
+        "D": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              9.9,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "EN": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              13.7
+            ]
+          ]
+        },
+        "Q": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              23.0,
+              10.0,
+              24.0,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              39.3,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              39.3,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT LATCHNAND1 D EN Q VDD VSS\nMx1_0 x1_net08 EN VSS VSS nmos4 W=6u L=0.5u\nMx1_1 n1 D x1_net08 VSS nmos4 W=6u L=0.5u\nMx1_2 n1 EN VDD VDD pmos4 W=6u L=0.5u\nMx1_3 n1 D VDD VDD pmos4 W=6u L=0.5u\nMx2_0 x2_net08 EN VSS VSS nmos4 W=6u L=0.5u\nMx2_1 n2 n1 x2_net08 VSS nmos4 W=6u L=0.5u\nMx2_2 n2 EN VDD VDD pmos4 W=6u L=0.5u\nMx2_3 n2 n1 VDD VDD pmos4 W=6u L=0.5u\nMx3_0 x3_net08 QB VSS VSS nmos4 W=6u L=0.5u\nMx3_1 Q n1 x3_net08 VSS nmos4 W=6u L=0.5u\nMx3_2 Q QB VDD VDD pmos4 W=6u L=0.5u\nMx3_3 Q n1 VDD VDD pmos4 W=6u L=0.5u\nMx4_0 x4_net08 Q VSS VSS nmos4 W=6u L=0.5u\nMx4_1 QB n2 x4_net08 VSS nmos4 W=6u L=0.5u\nMx4_2 QB Q VDD VDD pmos4 W=6u L=0.5u\nMx4_3 QB n2 VDD VDD pmos4 W=6u L=0.5u\n.ENDS LATCHNAND1\n",
+      "verilog": "module LATCHNAND1(input D, input EN, output Q); assign Q = EN ? D : Q; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "Cross-coupled NAND gated latch; no keeper ratio needed.",
+        "One MET3 band per inter-gate net (HAX1 pattern)."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "DFFSRX1",
+      "width": 102.4,
+      "height": 27.0,
+      "pins": {
+        "D": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              13.7
+            ]
+          ]
+        },
+        "CLK": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "S": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              71.0,
+              9.9,
+              73.0,
+              12.9
+            ]
+          ]
+        },
+        "R": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              45.4,
+              9.9,
+              47.4,
+              12.9
+            ]
+          ]
+        },
+        "Q": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              81.5,
+              10.0,
+              83.0,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              103.30000000000001,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              103.30000000000001,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT DFFSRX1 D CLK S R Q VDD VSS\nMx1_0 CLKB CLK VSS VSS nmos4 W=3u L=0.5u\nMx1_1 CLKB CLK VDD VDD pmos4 W=6u L=0.5u\nMx2_1_0 x2_1_net08 CLKB VSS VSS nmos4 W=6u L=0.5u\nMx2_1_1 x2_n1 D x2_1_net08 VSS nmos4 W=6u L=0.5u\nMx2_1_2 x2_n1 CLKB VDD VDD pmos4 W=6u L=0.5u\nMx2_1_3 x2_n1 D VDD VDD pmos4 W=6u L=0.5u\nMx2_2_0 x2_2_net08 CLKB VSS VSS nmos4 W=6u L=0.5u\nMx2_2_1 x2_n2 x2_n1 x2_2_net08 VSS nmos4 W=6u L=0.5u\nMx2_2_2 x2_n2 CLKB VDD VDD pmos4 W=6u L=0.5u\nMx2_2_3 x2_n2 x2_n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_3_0 x2_3_net08 x2_QB VSS VSS nmos4 W=6u L=0.5u\nMx2_3_1 m x2_n1 x2_3_net08 VSS nmos4 W=6u L=0.5u\nMx2_3_2 m x2_QB VDD VDD pmos4 W=6u L=0.5u\nMx2_3_3 m x2_n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_4_0 x2_4_net08 m VSS VSS nmos4 W=6u L=0.5u\nMx2_4_1 x2_QB x2_n2 x2_4_net08 VSS nmos4 W=6u L=0.5u\nMx2_4_2 x2_QB m VDD VDD pmos4 W=6u L=0.5u\nMx2_4_3 x2_QB x2_n2 VDD VDD pmos4 W=6u L=0.5u\nMx3_1_0 x3_1_net011 R VSS VSS nmos4 W=6u L=0.5u\nMx3_1_1 x3_1_net08 CLK x3_1_net011 VSS nmos4 W=6u L=0.5u\nMx3_1_2 x3_n1 m x3_1_net08 VSS nmos4 W=6u L=0.5u\nMx3_1_3 x3_n1 CLK VDD VDD pmos4 W=6u L=0.5u\nMx3_1_4 x3_n1 R VDD VDD pmos4 W=6u L=0.5u\nMx3_1_5 x3_n1 m VDD VDD pmos4 W=6u L=0.5u\nMx3_2_0 x3_2_net08 CLK VSS VSS nmos4 W=6u L=0.5u\nMx3_2_1 x3_n2 x3_n1 x3_2_net08 VSS nmos4 W=6u L=0.5u\nMx3_2_2 x3_n2 CLK VDD VDD pmos4 W=6u L=0.5u\nMx3_2_3 x3_n2 x3_n1 VDD VDD pmos4 W=6u L=0.5u\nMx3_3_0 x3_3_net011 S VSS VSS nmos4 W=6u L=0.5u\nMx3_3_1 x3_3_net08 x3_QB x3_3_net011 VSS nmos4 W=6u L=0.5u\nMx3_3_2 Q x3_n1 x3_3_net08 VSS nmos4 W=6u L=0.5u\nMx3_3_3 Q x3_QB VDD VDD pmos4 W=6u L=0.5u\nMx3_3_4 Q S VDD VDD pmos4 W=6u L=0.5u\nMx3_3_5 Q x3_n1 VDD VDD pmos4 W=6u L=0.5u\nMx3_4_0 x3_4_net011 R VSS VSS nmos4 W=6u L=0.5u\nMx3_4_1 x3_4_net08 Q x3_4_net011 VSS nmos4 W=6u L=0.5u\nMx3_4_2 x3_QB x3_n2 x3_4_net08 VSS nmos4 W=6u L=0.5u\nMx3_4_3 x3_QB Q VDD VDD pmos4 W=6u L=0.5u\nMx3_4_4 x3_QB R VDD VDD pmos4 W=6u L=0.5u\nMx3_4_5 x3_QB x3_n2 VDD VDD pmos4 W=6u L=0.5u\n.ENDS DFFSRX1\n",
+      "verilog": "module DFFSRX1(input D, input CLK, input S, input R, output reg Q); always @(posedge CLK or negedge S or negedge R) if (!S) Q <= 1'b1; else if (!R) Q <= 1'b0; else Q <= D; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "NAND gated-latch master plus a NAND3 set/reset slave; S and R are active low and now dominate an active transparent write."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "DFFPOSX1",
+      "width": 83.2,
+      "height": 27.0,
+      "pins": {
+        "D": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              7.0,
+              9.9,
+              9.0,
+              13.7
+            ]
+          ]
+        },
+        "CLK": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "Q": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              67.8,
+              10.0,
+              68.8,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              84.10000000000001,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              84.10000000000001,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT DFFPOSX1 D CLK Q VDD VSS\nMx1_0 CLKB CLK VSS VSS nmos4 W=3u L=0.5u\nMx1_1 CLKB CLK VDD VDD pmos4 W=6u L=0.5u\nMx2_1_0 x2_1_net08 CLKB VSS VSS nmos4 W=6u L=0.5u\nMx2_1_1 x2_n1 D x2_1_net08 VSS nmos4 W=6u L=0.5u\nMx2_1_2 x2_n1 CLKB VDD VDD pmos4 W=6u L=0.5u\nMx2_1_3 x2_n1 D VDD VDD pmos4 W=6u L=0.5u\nMx2_2_0 x2_2_net08 CLKB VSS VSS nmos4 W=6u L=0.5u\nMx2_2_1 x2_n2 x2_n1 x2_2_net08 VSS nmos4 W=6u L=0.5u\nMx2_2_2 x2_n2 CLKB VDD VDD pmos4 W=6u L=0.5u\nMx2_2_3 x2_n2 x2_n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_3_0 x2_3_net08 x2_QB VSS VSS nmos4 W=6u L=0.5u\nMx2_3_1 m x2_n1 x2_3_net08 VSS nmos4 W=6u L=0.5u\nMx2_3_2 m x2_QB VDD VDD pmos4 W=6u L=0.5u\nMx2_3_3 m x2_n1 VDD VDD pmos4 W=6u L=0.5u\nMx2_4_0 x2_4_net08 m VSS VSS nmos4 W=6u L=0.5u\nMx2_4_1 x2_QB x2_n2 x2_4_net08 VSS nmos4 W=6u L=0.5u\nMx2_4_2 x2_QB m VDD VDD pmos4 W=6u L=0.5u\nMx2_4_3 x2_QB x2_n2 VDD VDD pmos4 W=6u L=0.5u\nMx3_1_0 x3_1_net08 CLK VSS VSS nmos4 W=6u L=0.5u\nMx3_1_1 x3_n1 m x3_1_net08 VSS nmos4 W=6u L=0.5u\nMx3_1_2 x3_n1 CLK VDD VDD pmos4 W=6u L=0.5u\nMx3_1_3 x3_n1 m VDD VDD pmos4 W=6u L=0.5u\nMx3_2_0 x3_2_net08 CLK VSS VSS nmos4 W=6u L=0.5u\nMx3_2_1 x3_n2 x3_n1 x3_2_net08 VSS nmos4 W=6u L=0.5u\nMx3_2_2 x3_n2 CLK VDD VDD pmos4 W=6u L=0.5u\nMx3_2_3 x3_n2 x3_n1 VDD VDD pmos4 W=6u L=0.5u\nMx3_3_0 x3_3_net08 x3_QB VSS VSS nmos4 W=6u L=0.5u\nMx3_3_1 Q x3_n1 x3_3_net08 VSS nmos4 W=6u L=0.5u\nMx3_3_2 Q x3_QB VDD VDD pmos4 W=6u L=0.5u\nMx3_3_3 Q x3_n1 VDD VDD pmos4 W=6u L=0.5u\nMx3_4_0 x3_4_net08 Q VSS VSS nmos4 W=6u L=0.5u\nMx3_4_1 x3_QB x3_n2 x3_4_net08 VSS nmos4 W=6u L=0.5u\nMx3_4_2 x3_QB Q VDD VDD pmos4 W=6u L=0.5u\nMx3_4_3 x3_QB x3_n2 VDD VDD pmos4 W=6u L=0.5u\n.ENDS DFFPOSX1\n",
+      "verilog": "module DFFPOSX1(input D, input CLK, output reg Q); always @(posedge CLK) Q <= D; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "NAND gated-latch master/slave; no keeper ratio needed."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "DFFNEGX1",
+      "width": 89.6,
+      "height": 27.0,
+      "pins": {
+        "D": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              13.4,
+              9.9,
+              15.4,
+              13.7
+            ]
+          ]
+        },
+        "CLK": {
+          "direction": "INPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              0.6,
+              10.0,
+              2.6,
+              13.7
+            ]
+          ]
+        },
+        "Q": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              74.2,
+              10.0,
+              75.2,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              90.5,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              90.5,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT DFFNEGX1 D CLK Q VDD VSS\nMx1_0 CLKN CLK VSS VSS nmos4 W=3u L=0.5u\nMx1_1 CLKN CLK VDD VDD pmos4 W=6u L=0.5u\nMx2_0 CLKB CLKN VSS VSS nmos4 W=3u L=0.5u\nMx2_1 CLKB CLKN VDD VDD pmos4 W=6u L=0.5u\nMx3_1_0 x3_1_net08 CLKB VSS VSS nmos4 W=6u L=0.5u\nMx3_1_1 x3_n1 D x3_1_net08 VSS nmos4 W=6u L=0.5u\nMx3_1_2 x3_n1 CLKB VDD VDD pmos4 W=6u L=0.5u\nMx3_1_3 x3_n1 D VDD VDD pmos4 W=6u L=0.5u\nMx3_2_0 x3_2_net08 CLKB VSS VSS nmos4 W=6u L=0.5u\nMx3_2_1 x3_n2 x3_n1 x3_2_net08 VSS nmos4 W=6u L=0.5u\nMx3_2_2 x3_n2 CLKB VDD VDD pmos4 W=6u L=0.5u\nMx3_2_3 x3_n2 x3_n1 VDD VDD pmos4 W=6u L=0.5u\nMx3_3_0 x3_3_net08 x3_QB VSS VSS nmos4 W=6u L=0.5u\nMx3_3_1 m x3_n1 x3_3_net08 VSS nmos4 W=6u L=0.5u\nMx3_3_2 m x3_QB VDD VDD pmos4 W=6u L=0.5u\nMx3_3_3 m x3_n1 VDD VDD pmos4 W=6u L=0.5u\nMx3_4_0 x3_4_net08 m VSS VSS nmos4 W=6u L=0.5u\nMx3_4_1 x3_QB x3_n2 x3_4_net08 VSS nmos4 W=6u L=0.5u\nMx3_4_2 x3_QB m VDD VDD pmos4 W=6u L=0.5u\nMx3_4_3 x3_QB x3_n2 VDD VDD pmos4 W=6u L=0.5u\nMx4_1_0 x4_1_net08 CLKN VSS VSS nmos4 W=6u L=0.5u\nMx4_1_1 x4_n1 m x4_1_net08 VSS nmos4 W=6u L=0.5u\nMx4_1_2 x4_n1 CLKN VDD VDD pmos4 W=6u L=0.5u\nMx4_1_3 x4_n1 m VDD VDD pmos4 W=6u L=0.5u\nMx4_2_0 x4_2_net08 CLKN VSS VSS nmos4 W=6u L=0.5u\nMx4_2_1 x4_n2 x4_n1 x4_2_net08 VSS nmos4 W=6u L=0.5u\nMx4_2_2 x4_n2 CLKN VDD VDD pmos4 W=6u L=0.5u\nMx4_2_3 x4_n2 x4_n1 VDD VDD pmos4 W=6u L=0.5u\nMx4_3_0 x4_3_net08 x4_QB VSS VSS nmos4 W=6u L=0.5u\nMx4_3_1 Q x4_n1 x4_3_net08 VSS nmos4 W=6u L=0.5u\nMx4_3_2 Q x4_QB VDD VDD pmos4 W=6u L=0.5u\nMx4_3_3 Q x4_n1 VDD VDD pmos4 W=6u L=0.5u\nMx4_4_0 x4_4_net08 Q VSS VSS nmos4 W=6u L=0.5u\nMx4_4_1 x4_QB x4_n2 x4_4_net08 VSS nmos4 W=6u L=0.5u\nMx4_4_2 x4_QB Q VDD VDD pmos4 W=6u L=0.5u\nMx4_4_3 x4_QB x4_n2 VDD VDD pmos4 W=6u L=0.5u\n.ENDS DFFNEGX1\n",
+      "verilog": "module DFFNEGX1(input D, input CLK, output reg Q); always @(negedge CLK) Q <= D; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "NAND gated-latch master/slave; no keeper ratio needed."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "TIEHIX1",
+      "width": 6.4,
+      "height": 27.0,
+      "pins": {
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              4.0,
+              10.0,
+              5.8,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              7.300000000000001,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              7.300000000000001,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT TIEHIX1 VDD VSS Y\nMx1_0 Y VSS VSS VSS nmos4 W=3u L=0.5u\nMx1_1 Y VSS VDD VDD pmos4 W=6u L=0.5u\n.ENDS TIEHIX1\n",
+      "verilog": "module TIEHIX1(output Y); assign Y = 1'b1; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "INVX1 with A tied to VSS."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "TIELOX1",
+      "width": 6.4,
+      "height": 27.0,
+      "pins": {
+        "Y": {
+          "direction": "OUTPUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              4.0,
+              10.0,
+              5.8,
+              13.7
+            ]
+          ]
+        },
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26,
+              7.300000000000001,
+              28
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              7.300000000000001,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT TIELOX1 VDD VSS Y\nMx1_0 Y VDD VSS VSS nmos4 W=3u L=0.5u\nMx1_1 Y VDD VDD VDD pmos4 W=6u L=0.5u\n.ENDS TIELOX1\n",
+      "verilog": "module TIELOX1(output Y); assign Y = 1'b0; endmodule\n",
+      "target_width": null,
+      "notes": [
+        "INVX1 with A tied to VDD."
+      ],
+      "physical_only": false
+    },
+    {
+      "name": "FILLX1",
+      "width": 3.2,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              4.1000000000000005,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              4.1000000000000005,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT FILLX1 VDD VSS\n.ENDS FILLX1\n",
+      "verilog": "module FILLX1 (); endmodule\n",
+      "target_width": 3.2,
+      "notes": [
+        "Physical-only fill; no devices; electrical checks skipped."
+      ],
+      "physical_only": true
+    },
+    {
+      "name": "FILLX2",
+      "width": 6.4,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              7.300000000000001,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              7.300000000000001,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT FILLX2 VDD VSS\n.ENDS FILLX2\n",
+      "verilog": "module FILLX2 (); endmodule\n",
+      "target_width": 6.4,
+      "notes": [
+        "Physical-only fill; no devices; electrical checks skipped."
+      ],
+      "physical_only": true
+    },
+    {
+      "name": "FILLX3",
+      "width": 9.6,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              10.5,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              10.5,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT FILLX3 VDD VSS\n.ENDS FILLX3\n",
+      "verilog": "module FILLX3 (); endmodule\n",
+      "target_width": 9.6,
+      "notes": [
+        "Physical-only fill; no devices; electrical checks skipped."
+      ],
+      "physical_only": true
+    },
+    {
+      "name": "FILLX4",
+      "width": 12.8,
+      "height": 27.0,
+      "pins": {
+        "VDD": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              26.0,
+              13.700000000000001,
+              28.0
+            ]
+          ]
+        },
+        "VSS": {
+          "direction": "INOUT",
+          "layer": "MET1",
+          "rects": [
+            [
+              -0.9,
+              -1,
+              13.700000000000001,
+              1
+            ]
+          ]
+        }
+      },
+      "cdl": ".SUBCKT FILLX4 VDD VSS\n.ENDS FILLX4\n",
+      "verilog": "module FILLX4 (); endmodule\n",
+      "target_width": 12.8,
+      "notes": [
+        "Physical-only fill; no devices; electrical checks skipped."
+      ],
+      "physical_only": true
+    }
+  ],
+  "source_sha256": {
+    "tools/gen_sc_9t.py": "f80b25a23d2f2a8c64e082d65315819bc892821d62445d5a1ebcd6d797456a2f",
+    "tools/sc9t_geometry.py": "a9f6b9c48f190ee5e391f76107fab1ab8a6400f1d44693ac2986f87872fa8408",
+    "tools/sc9t_combinational.py": "5088dd821aa3fee2ec0984b4b6721941e08545a5bd59d735fda496467910fb57",
+    "tools/sc9t_sequential.py": "040078f1dcf97b7c56cd57ade7c80e52ed519f14ecd2166fed65950124e6fc86",
+    "_analysis/factory/LEF/NSPL_0p5um_Digital_CMOS_2P3M_5V_V1p1_12T_tech.lef": "5a145336772553d3c5378a9490502796515fd59a2d99165a4b98b0c7c0c63f7a"
+  }
+}

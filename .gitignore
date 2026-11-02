@@ -1,0 +1,19 @@
+# Local audit/characterization evidence. Large and machine-specific; kept on
+# disk only. Cleanup record: audit/sc9t_storage_native_20261028/CLEANUP_20261102.md
+/audit/
+
+# Build and run outputs
+/build/
+/out/
+*.lyrdb
+*.lvsdb
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors / OS
+.DS_Store
+*.swp
+*~

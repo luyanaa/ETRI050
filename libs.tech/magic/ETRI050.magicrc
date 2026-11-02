@@ -1,0 +1,2 @@
+# Minimal Magic startup for LibreLane bring-up.
+tech load $env(PDK_ROOT)/$env(PDK)/libs.tech/magic/SCN3ME_SUBM.10.ETRI.tech

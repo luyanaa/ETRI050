@@ -1,0 +1,44 @@
+# =======================================================================
+#  ETRI 0.5um NSPL - KLayout antenna checks
+#  Conservative translation of Calibre/ANT:
+#    ANT_01 poly 200:1, ANT_02 metal 400:1, ANT_04 contact 10:1,
+#    ANT_05 via 20:1.
+#  Calibre's diode-protected ANT_03/ANT_06 ratios are not weakened here:
+#  this deck ignores the protection diode, so it is equal-or-stricter.
+# =======================================================================
+if $topcell
+  source($gdsfile ? $gdsfile : "layout.gds", $topcell)
+else
+  source($gdsfile ? $gdsfile : "layout.gds")
+end
+report("ETRI 0.5um ANT", $resultsfile ? $resultsfile : "etri_ant.lyrdb")
+
+ACT   = input(11,0)
+POLY1 = input(12,0)
+POLY2 = input(13,0)
+NSD   = input(14,0)
+PSD   = input(15,0)
+CONT  = input(31,0)
+MET1  = input(32,0)
+VIA1  = input(33,0)
+MET2  = input(34,0)
+VIA2  = input(35,0)
+MET3  = input(36,0)
+CAP   = input(53,0)
+BJT   = input(56,0)
+DIODE = input(57,0)
+NODRC = input(58,0)
+
+EXTLAYER = CAP.or(BJT).or(DIODE)
+ACTIVE = (ACT.and(NSD)).or(ACT.and(PSD)).not(EXTLAYER)
+GATE = ACTIVE.and(POLY1)
+POLY = POLY1.or(POLY2)
+CONT_ANT = CONT.and(POLY1)
+
+antenna_check(POLY, GATE, 200.0).output("ANT_01", "ANT_01: Poly antenna ratio <= 200:1.")
+antenna_check(MET1, GATE, 400.0).output("ANT_02_met1", "ANT_02: MET1 antenna ratio <= 400:1.")
+antenna_check(MET2, GATE, 400.0).output("ANT_02_met2", "ANT_02: MET2 antenna ratio <= 400:1.")
+antenna_check(MET3, GATE, 400.0).output("ANT_02_met3", "ANT_02: MET3 antenna ratio <= 400:1.")
+antenna_check(CONT_ANT, GATE, 10.0).output("ANT_04", "ANT_04: Contact antenna ratio <= 10:1.")
+antenna_check(VIA1, GATE, 20.0).output("ANT_05_via1", "ANT_05: VIA1 antenna ratio <= 20:1.")
+antenna_check(VIA2, GATE, 20.0).output("ANT_05_via2", "ANT_05: VIA2 antenna ratio <= 20:1.")

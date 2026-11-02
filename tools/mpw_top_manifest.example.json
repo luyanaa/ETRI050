@@ -1,0 +1,44 @@
+{
+  "format_version": 1,
+  "top_cell": "ETRI050_MPW_REFERENCE_SMOKE",
+  "scope_note": "Reference-only smoke using the small 28-pin MPW pad/frame GDS; it has no complete seal ring and is not a complete MPW assembly.",
+  "assets": [
+    {
+      "role": "frame",
+      "cell": "PAD_REFERENCE",
+      "source": {
+        "path": "../libs.ref/ETRI050/MPW_PAD_28pin.gds",
+        "cell": "MPW_PAD_28pin"
+      }
+    },
+    {
+      "role": "pad",
+      "cell": "PAD80",
+      "source": {
+        "path": "../libs.ref/ETRI050/MPW_PAD_28pin.gds",
+        "cell": "PAD80"
+      }
+    },
+    {
+      "role": "via_array",
+      "cell": "via1_array",
+      "source": {
+        "path": "../libs.ref/ETRI050/MPW_PAD_28pin.gds",
+        "cell": "via1_array"
+      }
+    },
+    {
+      "role": "via_array",
+      "cell": "via2_array",
+      "source": {
+        "path": "../libs.ref/ETRI050/MPW_PAD_28pin.gds",
+        "cell": "via2_array"
+      }
+    },
+    {
+      "role": "seal_ring",
+      "cell": "sealring_unit",
+      "required": false
+    }
+  ]
+}

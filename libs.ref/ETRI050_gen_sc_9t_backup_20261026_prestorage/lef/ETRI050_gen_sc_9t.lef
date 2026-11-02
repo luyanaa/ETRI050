@@ -1,0 +1,6294 @@
+VERSION 5.8 ;
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+UNITS
+  DATABASE MICRONS 1000 ;
+END UNITS
+MANUFACTURINGGRID 0.01 ;
+
+MACRO INVX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVX1 0 0 ;
+  SIZE 6.4 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.95 18 2.75 26 ;
+        RECT -0.9 26 7.3 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 7.3 1 ;
+        RECT 0.95 1 2.75 4.9 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.5 2.6 13.7 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 4 1.9 5.8 12.5 ;
+        RECT 3.8 12.5 5.8 14.5 ;
+        RECT 4 14.5 5.8 22.4 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.8 -0.3 5.4 0.3 ;
+      RECT 4.8 26.7 5.4 27.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+  END
+END INVX1
+
+MACRO NAND2X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NAND2X1 0 0 ;
+  SIZE 9.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT 1 18 2.8 26 ;
+        RECT 6.8 18 8.6 26 ;
+        RECT -0.9 26 10.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 10.5 1 ;
+        RECT 6.8 1 8.6 6.1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 14.5 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 14.5 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 1 3.7 3.9 6.9 ;
+        RECT 1 6.9 4.8 7.9 ;
+        RECT 3.8 7.9 4.8 10 ;
+        RECT 3.8 10 5.8 14.5 ;
+        RECT 3.8 14.5 4.8 18 ;
+        RECT 3.8 18 5.8 22.2 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 8 -0.3 8.6 0.3 ;
+      RECT 8 26.7 8.6 27.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 4.3 2.2 4.9 ;
+      RECT 1.6 5.5 2.2 6.1 ;
+      RECT 1.6 6.7 2.2 7.3 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 7.4 4.9 8 5.5 ;
+      RECT 1.6 18.6 2.2 19.2 ;
+      RECT 1.6 19.8 2.2 20.4 ;
+      RECT 1.6 21 2.2 21.6 ;
+      RECT 7.4 18.6 8 19.2 ;
+      RECT 7.4 19.8 8 20.4 ;
+      RECT 7.4 21 8 21.6 ;
+      RECT 4.5 18.6 5.1 19.2 ;
+      RECT 4.5 19.8 5.1 20.4 ;
+      RECT 4.5 21 5.1 21.6 ;
+  END
+END NAND2X1
+
+MACRO NOR2X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NOR2X1 0 0 ;
+  SIZE 9.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT 1 15 2.8 26 ;
+        RECT -0.9 26 10.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 10.5 1 ;
+        RECT 1 1 2.8 4.9 ;
+        RECT 6.8 1 8.6 4.9 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 13.1 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.9 1.9 5.7 10 ;
+        RECT 3.8 10 5.8 13.9 ;
+        RECT 3.8 13.9 8.6 14.5 ;
+        RECT 3.9 14.5 8.6 14.9 ;
+        RECT 6.8 14.9 8.6 20.4 ;
+    END
+  END Y
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END B
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 8 -0.3 8.6 0.3 ;
+      RECT 8 26.7 8.6 27.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 2.5 2.2 3.1 ;
+      RECT 4.5 2.5 5.1 3.1 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 1.6 3.7 2.2 4.3 ;
+      RECT 4.5 3.7 5.1 4.3 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 1.6 16.7 2.2 17.3 ;
+      RECT 7.4 16.7 8 17.3 ;
+      RECT 1.6 17.9 2.2 18.5 ;
+      RECT 7.4 17.9 8 18.5 ;
+      RECT 1.6 19.1 2.2 19.7 ;
+      RECT 7.4 19.1 8 19.7 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+  END
+END NOR2X1
+
+MACRO NAND3X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NAND3X1 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 18 2.4 26 ;
+        RECT 6.5 18 8.5 26 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+        RECT 0.6 1 2.4 6.1 ;
+    END
+  END VSS
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 14.5 ;
+    END
+  END C
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.8 9.9 5.8 13.1 ;
+      LAYER MET2 ;
+        RECT 3.8 7 5.8 13.1 ;
+    END
+  END B
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 11.1 1.9 12.9 10 ;
+        RECT 10.4 10 12.9 12.5 ;
+        RECT 10.2 12.5 12.9 13.9 ;
+        RECT 3.6 13.9 12.9 14.9 ;
+        RECT 3.6 14.9 5.4 22.3 ;
+        RECT 11.1 14.9 12.9 22.3 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 4.6 10.5 5.2 11.1 ;
+      RECT 7.8 10.5 8.4 11.1 ;
+      RECT 1.2 2.5 1.8 3.1 ;
+      RECT 11.7 2.5 12.3 3.1 ;
+      RECT 1.2 3.7 1.8 4.3 ;
+      RECT 11.7 3.7 12.3 4.3 ;
+      RECT 1.2 4.9 1.8 5.5 ;
+      RECT 11.7 4.9 12.3 5.5 ;
+      RECT 1.2 18.7 1.8 19.3 ;
+      RECT 4.2 18.7 4.8 19.3 ;
+      RECT 7.2 18.7 7.8 19.3 ;
+      RECT 11.7 18.7 12.3 19.3 ;
+      RECT 1.2 19.9 1.8 20.5 ;
+      RECT 4.2 19.9 4.8 20.5 ;
+      RECT 7.2 19.9 7.8 20.5 ;
+      RECT 11.7 19.9 12.3 20.5 ;
+      RECT 1.2 21.1 1.8 21.7 ;
+      RECT 4.2 21.1 4.8 21.7 ;
+      RECT 7.2 21.1 7.8 21.7 ;
+      RECT 11.7 21.1 12.3 21.7 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+  END
+END NAND3X1
+
+MACRO INVX2
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVX2 0 0 ;
+  SIZE 9.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 10.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 10.5 1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.4 5.7 2.2 11.1 ;
+        RECT 0.4 11.1 2.6 13.1 ;
+        RECT 0.4 13.1 2.2 13.7 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3 1.9 4.8 7.5 ;
+        RECT 3 7.5 7.4 8.5 ;
+        RECT 3.7 8.5 4.7 10 ;
+        RECT 3.4 10 5.2 12.5 ;
+        RECT 3.4 12.5 5.8 13.7 ;
+        RECT 3.7 13.7 5.8 14.5 ;
+        RECT 3.7 14.5 4.7 15.5 ;
+        RECT 3 15.5 7.4 16.5 ;
+        RECT 3 16.5 4.8 24.1 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 8 -0.3 8.6 0.3 ;
+      RECT 8 26.7 8.6 27.3 ;
+      RECT 1 3.1 1.6 3.7 ;
+      RECT 1 19.7 1.6 20.3 ;
+      RECT 3.6 3.1 4.2 3.7 ;
+      RECT 3.6 19.7 4.2 20.3 ;
+      RECT 6.2 3.1 6.8 3.7 ;
+      RECT 6.2 19.7 6.8 20.3 ;
+      RECT 1 6.3 1.6 6.9 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.4 1 0.4 4.9 2.2 4.9 2.2 1 ;
+      POLYGON 5.6 1 5.6 4.9 7.4 4.9 7.4 1 ;
+      POLYGON 0.4 18.1 0.4 26 2.2 26 2.2 18.1 ;
+      POLYGON 5.6 18.1 5.6 26 7.4 26 7.4 18.1 ;
+  END
+END INVX2
+
+MACRO INVX4
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVX4 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.4 5.7 2.2 11.1 ;
+        RECT 0.4 11.1 2.6 13.1 ;
+        RECT 0.4 13.1 2.2 13.7 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3 1.9 4.8 7.5 ;
+        RECT 8.2 1.9 10 7.5 ;
+        RECT 3 7.5 12.6 8.5 ;
+        RECT 3.7 8.5 4.7 10 ;
+        RECT 3.4 10 5.2 12.5 ;
+        RECT 3.4 12.5 5.8 13.7 ;
+        RECT 3.7 13.7 5.8 14.5 ;
+        RECT 3.7 14.5 4.7 15.5 ;
+        RECT 3 15.5 12.6 16.5 ;
+        RECT 3 16.5 4.8 24.1 ;
+        RECT 8.2 16.5 10 24.1 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 1 3.1 1.6 3.7 ;
+      RECT 1 19.7 1.6 20.3 ;
+      RECT 3.6 3.1 4.2 3.7 ;
+      RECT 3.6 19.7 4.2 20.3 ;
+      RECT 6.2 3.1 6.8 3.7 ;
+      RECT 6.2 19.7 6.8 20.3 ;
+      RECT 8.8 3.1 9.4 3.7 ;
+      RECT 8.8 19.7 9.4 20.3 ;
+      RECT 11.4 3.1 12 3.7 ;
+      RECT 11.4 19.7 12 20.3 ;
+      RECT 1 6.3 1.6 6.9 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.4 1 0.4 4.9 2.2 4.9 2.2 1 ;
+      POLYGON 5.6 1 5.6 4.9 7.4 4.9 7.4 1 ;
+      POLYGON 10.8 1 10.8 4.9 12.6 4.9 12.6 1 ;
+      POLYGON 0.4 18.1 0.4 26 2.2 26 2.2 18.1 ;
+      POLYGON 5.6 18.1 5.6 26 7.4 26 7.4 18.1 ;
+      POLYGON 10.8 18.1 10.8 26 12.6 26 12.6 18.1 ;
+  END
+END INVX4
+
+MACRO INVX8
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN INVX8 0 0 ;
+  SIZE 25.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 26.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 26.5 1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.4 5.7 2.2 11.1 ;
+        RECT 0.4 11.1 2.6 13.1 ;
+        RECT 0.4 13.1 2.2 13.7 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3 1.9 4.8 7.5 ;
+        RECT 8.2 1.9 10 7.5 ;
+        RECT 13.4 1.9 15.2 7.5 ;
+        RECT 18.6 1.9 20.4 7.5 ;
+        RECT 3 7.5 23 8.5 ;
+        RECT 3.7 8.5 4.7 10 ;
+        RECT 3.4 10 5.2 12.5 ;
+        RECT 3.4 12.5 5.8 13.7 ;
+        RECT 3.7 13.7 5.8 14.5 ;
+        RECT 3.7 14.5 4.7 15.5 ;
+        RECT 3 15.5 23 16.5 ;
+        RECT 3 16.5 4.8 24.1 ;
+        RECT 8.2 16.5 10 24.1 ;
+        RECT 13.4 16.5 15.2 24.1 ;
+        RECT 18.6 16.5 20.4 24.1 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 24 -0.3 24.6 0.3 ;
+      RECT 24 26.7 24.6 27.3 ;
+      RECT 1 3.1 1.6 3.7 ;
+      RECT 1 19.7 1.6 20.3 ;
+      RECT 3.6 3.1 4.2 3.7 ;
+      RECT 3.6 19.7 4.2 20.3 ;
+      RECT 6.2 3.1 6.8 3.7 ;
+      RECT 6.2 19.7 6.8 20.3 ;
+      RECT 8.8 3.1 9.4 3.7 ;
+      RECT 8.8 19.7 9.4 20.3 ;
+      RECT 11.4 3.1 12 3.7 ;
+      RECT 11.4 19.7 12 20.3 ;
+      RECT 14 3.1 14.6 3.7 ;
+      RECT 14 19.7 14.6 20.3 ;
+      RECT 16.6 3.1 17.2 3.7 ;
+      RECT 16.6 19.7 17.2 20.3 ;
+      RECT 19.2 3.1 19.8 3.7 ;
+      RECT 19.2 19.7 19.8 20.3 ;
+      RECT 21.8 3.1 22.4 3.7 ;
+      RECT 21.8 19.7 22.4 20.3 ;
+      RECT 1 6.3 1.6 6.9 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.4 1 0.4 4.9 2.2 4.9 2.2 1 ;
+      POLYGON 5.6 1 5.6 4.9 7.4 4.9 7.4 1 ;
+      POLYGON 10.8 1 10.8 4.9 12.6 4.9 12.6 1 ;
+      POLYGON 16 1 16 4.9 17.8 4.9 17.8 1 ;
+      POLYGON 21.2 1 21.2 4.9 23 4.9 23 1 ;
+      POLYGON 0.4 18.1 0.4 26 2.2 26 2.2 18.1 ;
+      POLYGON 5.6 18.1 5.6 26 7.4 26 7.4 18.1 ;
+      POLYGON 10.8 18.1 10.8 26 12.6 26 12.6 18.1 ;
+      POLYGON 16 18.1 16 26 17.8 26 17.8 18.1 ;
+      POLYGON 21.2 18.1 21.2 26 23 26 23 18.1 ;
+  END
+END INVX8
+
+MACRO AOI21X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI21X1 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 15 2.4 26 ;
+        RECT 6.5 15.9 8.3 26 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+        RECT 13.1 1 14.9 4.9 ;
+        RECT 0.6 1 2.4 6.1 ;
+    END
+  END VSS
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 13.1 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END B
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.8 9.9 5.8 13.1 ;
+      LAYER MET2 ;
+        RECT 3.8 7 5.8 13.1 ;
+    END
+  END A
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9.1 12.9 ;
+        RECT 7 12.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END C
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 6.6 1.9 8.4 7.9 ;
+        RECT 9.6 1.9 11.4 7.9 ;
+        RECT 6.6 7.9 11.4 8.9 ;
+        RECT 10.4 8.9 11.4 9.9 ;
+        RECT 10.4 9.9 15.6 10.9 ;
+        RECT 13 10.9 14.9 12.5 ;
+        RECT 13 12.5 15.4 12.9 ;
+        RECT 13.1 12.9 15.4 14.5 ;
+        RECT 13.1 14.5 14.9 20.4 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 4.6 10.5 5.2 11.1 ;
+      RECT 7.9 10.5 8.5 11.1 ;
+      RECT 1.2 2.5 1.8 3.1 ;
+      RECT 7.2 2.5 7.8 3.1 ;
+      RECT 1.2 3.7 1.8 4.3 ;
+      RECT 7.2 3.7 7.8 4.3 ;
+      RECT 1.2 4.9 1.8 5.5 ;
+      RECT 7.2 4.9 7.8 5.5 ;
+      RECT 10.2 2.5 10.8 3.1 ;
+      RECT 13.7 2.5 14.3 3.1 ;
+      RECT 10.2 3.7 10.8 4.3 ;
+      RECT 13.7 3.7 14.3 4.3 ;
+      RECT 1.2 16.7 1.8 17.3 ;
+      RECT 4.4 16.7 5 17.3 ;
+      RECT 7.1 16.7 7.7 17.3 ;
+      RECT 10.2 16.7 10.8 17.3 ;
+      RECT 13.7 16.7 14.3 17.3 ;
+      RECT 1.2 17.9 1.8 18.5 ;
+      RECT 4.4 17.9 5 18.5 ;
+      RECT 7.1 17.9 7.7 18.5 ;
+      RECT 10.2 17.9 10.8 18.5 ;
+      RECT 13.7 17.9 14.3 18.5 ;
+      RECT 1.2 19.1 1.8 19.7 ;
+      RECT 4.4 19.1 5 19.7 ;
+      RECT 7.1 19.1 7.7 19.7 ;
+      RECT 10.2 19.1 10.8 19.7 ;
+      RECT 13.7 19.1 14.3 19.7 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 3.8 13.9 3.8 14.9 11.4 14.9 11.4 13.9 ;
+      POLYGON 3.8 14.9 3.8 20.4 5.6 20.4 5.6 14.9 ;
+      POLYGON 9.6 14.9 9.6 20.4 11.4 20.4 11.4 14.9 ;
+  END
+END AOI21X1
+
+MACRO OAI21X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI21X1 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 15 2.4 26 ;
+        RECT 9.6 18 11.4 26 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+        RECT 0.6 1 2.4 6.1 ;
+        RECT 6.5 1 8.3 6.1 ;
+    END
+  END VSS
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 13.1 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END B
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.8 9.9 5.8 13.1 ;
+      LAYER MET2 ;
+        RECT 3.8 7 5.8 13.1 ;
+    END
+  END A
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9.1 12.9 ;
+        RECT 7 12.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END C
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 13.1 1.9 14.9 10 ;
+        RECT 13 10 14.9 12.5 ;
+        RECT 13 12.5 15.4 12.9 ;
+        RECT 13.1 12.9 15.4 13.9 ;
+        RECT 6.5 13.9 15.4 14.5 ;
+        RECT 6.5 14.5 14.9 14.9 ;
+        RECT 6.5 14.9 8.3 22.3 ;
+        RECT 13.1 14.9 14.9 22.3 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 4.6 10.5 5.2 11.1 ;
+      RECT 7.9 10.5 8.5 11.1 ;
+      RECT 1.2 2.5 1.8 3.1 ;
+      RECT 4.4 2.5 5 3.1 ;
+      RECT 7.1 2.5 7.7 3.1 ;
+      RECT 10.2 2.5 10.8 3.1 ;
+      RECT 13.7 2.5 14.3 3.1 ;
+      RECT 1.2 3.7 1.8 4.3 ;
+      RECT 4.4 3.7 5 4.3 ;
+      RECT 7.1 3.7 7.7 4.3 ;
+      RECT 10.2 3.7 10.8 4.3 ;
+      RECT 13.7 3.7 14.3 4.3 ;
+      RECT 1.2 4.9 1.8 5.5 ;
+      RECT 4.4 4.9 5 5.5 ;
+      RECT 7.1 4.9 7.7 5.5 ;
+      RECT 10.2 4.9 10.8 5.5 ;
+      RECT 13.7 4.9 14.3 5.5 ;
+      RECT 1.2 18.7 1.8 19.3 ;
+      RECT 7.1 18.7 7.7 19.3 ;
+      RECT 10.2 18.7 10.8 19.3 ;
+      RECT 13.7 18.7 14.3 19.3 ;
+      RECT 1.2 19.9 1.8 20.5 ;
+      RECT 7.1 19.9 7.7 20.5 ;
+      RECT 10.2 19.9 10.8 20.5 ;
+      RECT 13.7 19.9 14.3 20.5 ;
+      RECT 1.2 21.1 1.8 21.7 ;
+      RECT 7.1 21.1 7.7 21.7 ;
+      RECT 10.2 21.1 10.8 21.7 ;
+      RECT 13.7 21.1 14.3 21.7 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 3.8 1.9 3.8 7.9 5.6 7.9 5.6 1.9 ;
+      POLYGON 9.6 1.9 9.6 7.9 11.4 7.9 11.4 1.9 ;
+      POLYGON 3.8 7.9 3.8 8.9 11.4 8.9 11.4 7.9 ;
+  END
+END OAI21X1
+
+MACRO BUFX2
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFX2 0 0 ;
+  SIZE 12.8 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.5 2.6 13.7 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 10.4 1.9 12.2 12.5 ;
+        RECT 10.2 12.5 12.2 14.5 ;
+        RECT 10.4 14.5 12.2 22.4 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 13.7 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 13.7 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.8 -0.3 5.4 0.3 ;
+      RECT 4.8 26.7 5.4 27.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 11.2 -0.3 11.8 0.3 ;
+      RECT 11.2 26.7 11.8 27.3 ;
+      RECT 7.8 12.5 8.4 13.1 ;
+      RECT 7.95 2.5 8.55 3.1 ;
+      RECT 7.95 3.7 8.55 4.3 ;
+      RECT 7.95 18.6 8.55 19.2 ;
+      RECT 7.95 19.8 8.55 20.4 ;
+      RECT 7.95 21 8.55 21.6 ;
+      RECT 11 2.5 11.6 3.1 ;
+      RECT 11 3.7 11.6 4.3 ;
+      RECT 11 18.6 11.6 19.2 ;
+      RECT 11 19.8 11.6 20.4 ;
+      RECT 11 21 11.6 21.6 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 7.35 1 7.35 4.9 9.15 4.9 9.15 1 ;
+      POLYGON 7 10 7 13.2 9 13.2 9 10 ;
+      POLYGON 6.9 13.2 6.9 13.7 9 13.7 9 13.2 ;
+      POLYGON 4 1.9 4 14.7 5.8 14.7 5.8 1.9 ;
+      POLYGON 6.9 13.7 6.9 14.7 7.9 14.7 7.9 13.7 ;
+      POLYGON 4 14.7 4 15.7 7.9 15.7 7.9 14.7 ;
+      POLYGON 4 15.7 4 22.4 5.8 22.4 5.8 15.7 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+      POLYGON 7.35 18 7.35 26 9.15 26 9.15 18 ;
+  END
+END BUFX2
+
+MACRO BUFX4
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN BUFX4 0 0 ;
+  SIZE 22.4 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.5 2.6 13.7 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 9.4 1.9 11.2 7.5 ;
+        RECT 14.6 1.9 16.4 7.5 ;
+        RECT 9.4 7.5 19 8.5 ;
+        RECT 10.1 8.5 11.1 10 ;
+        RECT 9.8 10 11.6 12.5 ;
+        RECT 9.8 12.5 12.2 13.7 ;
+        RECT 10.1 13.7 12.2 14.5 ;
+        RECT 10.1 14.5 11.1 15.5 ;
+        RECT 9.4 15.5 19 16.5 ;
+        RECT 9.4 16.5 11.2 24.1 ;
+        RECT 14.6 16.5 16.4 24.1 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 23.3 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 23.3 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 7.4 3.1 8 3.7 ;
+      RECT 7.4 19.7 8 20.3 ;
+      RECT 10 3.1 10.6 3.7 ;
+      RECT 10 19.7 10.6 20.3 ;
+      RECT 12.6 3.1 13.2 3.7 ;
+      RECT 12.6 19.7 13.2 20.3 ;
+      RECT 15.2 3.1 15.8 3.7 ;
+      RECT 15.2 19.7 15.8 20.3 ;
+      RECT 17.8 3.1 18.4 3.7 ;
+      RECT 17.8 19.7 18.4 20.3 ;
+      RECT 7.4 6.3 8 6.9 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 6.8 1 6.8 4.9 8.6 4.9 8.6 1 ;
+      POLYGON 12 1 12 4.9 13.8 4.9 13.8 1 ;
+      POLYGON 17.2 1 17.2 4.9 19 4.9 19 1 ;
+      POLYGON 4 1.9 4 7.9 5.8 7.9 5.8 1.9 ;
+      POLYGON 6.8 5.7 6.8 7.9 8.6 7.9 8.6 5.7 ;
+      POLYGON 4 7.9 4 8.9 8.6 8.9 8.6 7.9 ;
+      POLYGON 6.8 8.9 6.8 13.7 8.6 13.7 8.6 8.9 ;
+      POLYGON 4 8.9 4 22.4 5.8 22.4 5.8 8.9 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+      POLYGON 6.8 18.1 6.8 26 8.6 26 8.6 18.1 ;
+      POLYGON 12 18.1 12 26 13.8 26 13.8 18.1 ;
+      POLYGON 17.2 18.1 17.2 26 19 26 19 18.1 ;
+  END
+END BUFX4
+
+MACRO AND2X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AND2X1 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 14.5 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 14.5 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 13.6 1.9 15.4 12.5 ;
+        RECT 13.4 12.5 15.4 14.5 ;
+        RECT 13.6 14.5 15.4 22.4 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 4.3 2.2 4.9 ;
+      RECT 1.6 5.5 2.2 6.1 ;
+      RECT 1.6 6.7 2.2 7.3 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 7.4 4.9 8 5.5 ;
+      RECT 1.6 18.6 2.2 19.2 ;
+      RECT 1.6 19.8 2.2 20.4 ;
+      RECT 1.6 21 2.2 21.6 ;
+      RECT 7.4 18.6 8 19.2 ;
+      RECT 7.4 19.8 8 20.4 ;
+      RECT 7.4 21 8 21.6 ;
+      RECT 4.5 18.6 5.1 19.2 ;
+      RECT 4.5 19.8 5.1 20.4 ;
+      RECT 4.5 21 5.1 21.6 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 11 12.5 11.6 13.1 ;
+      RECT 11.15 2.5 11.75 3.1 ;
+      RECT 11.15 3.7 11.75 4.3 ;
+      RECT 11.15 18.6 11.75 19.2 ;
+      RECT 11.15 19.8 11.75 20.4 ;
+      RECT 11.15 21 11.75 21.6 ;
+      RECT 14.2 2.5 14.8 3.1 ;
+      RECT 14.2 3.7 14.8 4.3 ;
+      RECT 14.2 18.6 14.8 19.2 ;
+      RECT 14.2 19.8 14.8 20.4 ;
+      RECT 14.2 21 14.8 21.6 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 10.55 1 10.55 4.9 12.35 4.9 12.35 1 ;
+      POLYGON 6.8 1 6.8 6.1 8.6 6.1 8.6 1 ;
+      POLYGON 1 3.7 1 6.9 3.9 6.9 3.9 3.7 ;
+      POLYGON 1 6.9 1 7.9 4.8 7.9 4.8 6.9 ;
+      POLYGON 3.8 7.9 3.8 8.9 12.2 8.9 12.2 7.9 ;
+      POLYGON 3.8 8.9 3.8 13.7 5.8 13.7 5.8 8.9 ;
+      POLYGON 10.2 8.9 10.2 13.7 12.2 13.7 12.2 8.9 ;
+      POLYGON 3.8 13.7 3.8 18 4.8 18 4.8 13.7 ;
+      POLYGON 3.8 18 3.8 22.2 5.8 22.2 5.8 18 ;
+      POLYGON 1 18 1 26 2.8 26 2.8 18 ;
+      POLYGON 6.8 18 6.8 26 8.6 26 8.6 18 ;
+      POLYGON 10.55 18 10.55 26 12.35 26 12.35 18 ;
+  END
+END AND2X1
+
+MACRO OR2X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OR2X1 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 13.1 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 13.6 1.9 15.4 12.5 ;
+        RECT 13.4 12.5 15.4 14.5 ;
+        RECT 13.6 14.5 15.4 22.4 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 2.5 2.2 3.1 ;
+      RECT 4.5 2.5 5.1 3.1 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 1.6 3.7 2.2 4.3 ;
+      RECT 4.5 3.7 5.1 4.3 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 1.6 16.7 2.2 17.3 ;
+      RECT 7.4 16.7 8 17.3 ;
+      RECT 1.6 17.9 2.2 18.5 ;
+      RECT 7.4 17.9 8 18.5 ;
+      RECT 1.6 19.1 2.2 19.7 ;
+      RECT 7.4 19.1 8 19.7 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 11 12.5 11.6 13.1 ;
+      RECT 11.15 2.5 11.75 3.1 ;
+      RECT 11.15 3.7 11.75 4.3 ;
+      RECT 11.15 18.6 11.75 19.2 ;
+      RECT 11.15 19.8 11.75 20.4 ;
+      RECT 11.15 21 11.75 21.6 ;
+      RECT 14.2 2.5 14.8 3.1 ;
+      RECT 14.2 3.7 14.8 4.3 ;
+      RECT 14.2 18.6 14.8 19.2 ;
+      RECT 14.2 19.8 14.8 20.4 ;
+      RECT 14.2 21 14.8 21.6 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 1 1 1 4.9 2.8 4.9 2.8 1 ;
+      POLYGON 6.8 1 6.8 4.9 8.6 4.9 8.6 1 ;
+      POLYGON 10.55 1 10.55 4.9 12.35 4.9 12.35 1 ;
+      POLYGON 3.9 1.9 3.9 7.9 5.7 7.9 5.7 1.9 ;
+      POLYGON 3.8 7.9 3.8 8.9 12.2 8.9 12.2 7.9 ;
+      POLYGON 3.8 8.9 3.8 12.9 5.8 12.9 5.8 8.9 ;
+      POLYGON 10.2 8.9 10.2 13.7 12.2 13.7 12.2 8.9 ;
+      POLYGON 3.9 12.9 3.9 13.9 5.7 13.9 5.7 12.9 ;
+      POLYGON 3.9 13.9 3.9 14.9 8.6 14.9 8.6 13.9 ;
+      POLYGON 6.8 14.9 6.8 20.4 8.6 20.4 8.6 14.9 ;
+      POLYGON 1 15 1 26 2.8 26 2.8 15 ;
+      POLYGON 10.55 18 10.55 26 12.35 26 12.35 18 ;
+  END
+END OR2X1
+
+MACRO CLKBUFX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN CLKBUFX1 0 0 ;
+  SIZE 12.8 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.5 2.6 13.7 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 10.4 1.9 12.2 12.5 ;
+        RECT 10.2 12.5 12.2 14.5 ;
+        RECT 10.4 14.5 12.2 22.4 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 13.7 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 13.7 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 7.8 12.5 8.4 13.1 ;
+      RECT 7.95 2.5 8.55 3.1 ;
+      RECT 7.95 3.7 8.55 4.3 ;
+      RECT 7.95 18.6 8.55 19.2 ;
+      RECT 7.95 19.8 8.55 20.4 ;
+      RECT 7.95 21 8.55 21.6 ;
+      RECT 11 2.5 11.6 3.1 ;
+      RECT 11 3.7 11.6 4.3 ;
+      RECT 11 18.6 11.6 19.2 ;
+      RECT 11 19.8 11.6 20.4 ;
+      RECT 11 21 11.6 21.6 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 7.35 1 7.35 4.9 9.15 4.9 9.15 1 ;
+      POLYGON 4 1.9 4 7.9 5.8 7.9 5.8 1.9 ;
+      POLYGON 3.8 7.9 3.8 8.9 9 8.9 9 7.9 ;
+      POLYGON 3.8 8.9 3.8 10.1 5.8 10.1 5.8 8.9 ;
+      POLYGON 7 8.9 7 13.7 9 13.7 9 8.9 ;
+      POLYGON 4 10.1 4 22.4 5.8 22.4 5.8 10.1 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+      POLYGON 7.35 18 7.35 26 9.15 26 9.15 18 ;
+  END
+END CLKBUFX1
+
+MACRO CLKBUFX2
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN CLKBUFX2 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.5 2.6 13.7 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 9.4 1.9 11.2 7.5 ;
+        RECT 9.4 7.5 13.8 8.5 ;
+        RECT 10.1 8.5 11.1 10 ;
+        RECT 9.8 10 11.6 12.5 ;
+        RECT 9.8 12.5 12.2 13.7 ;
+        RECT 10.1 13.7 12.2 14.5 ;
+        RECT 10.1 14.5 11.1 15.5 ;
+        RECT 9.4 15.5 13.8 16.5 ;
+        RECT 9.4 16.5 11.2 24.1 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 7.4 3.1 8 3.7 ;
+      RECT 7.4 19.7 8 20.3 ;
+      RECT 10 3.1 10.6 3.7 ;
+      RECT 10 19.7 10.6 20.3 ;
+      RECT 12.6 3.1 13.2 3.7 ;
+      RECT 12.6 19.7 13.2 20.3 ;
+      RECT 7.4 6.3 8 6.9 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 6.8 1 6.8 4.9 8.6 4.9 8.6 1 ;
+      POLYGON 12 1 12 4.9 13.8 4.9 13.8 1 ;
+      POLYGON 4 1.9 4 7.9 5.8 7.9 5.8 1.9 ;
+      POLYGON 6.8 5.7 6.8 7.9 8.6 7.9 8.6 5.7 ;
+      POLYGON 4 7.9 4 8.9 8.6 8.9 8.6 7.9 ;
+      POLYGON 6.8 8.9 6.8 13.7 8.6 13.7 8.6 8.9 ;
+      POLYGON 4 8.9 4 22.4 5.8 22.4 5.8 8.9 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+      POLYGON 6.8 18.1 6.8 26 8.6 26 8.6 18.1 ;
+      POLYGON 12 18.1 12 26 13.8 26 13.8 18.1 ;
+  END
+END CLKBUFX2
+
+MACRO CLKBUFX4
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN CLKBUFX4 0 0 ;
+  SIZE 25.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.4 5.7 2.2 11.1 ;
+        RECT 0.4 11.1 2.6 13.1 ;
+        RECT 0.4 13.1 2.2 13.7 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 12.6 1.9 14.4 7.5 ;
+        RECT 17.8 1.9 19.6 7.5 ;
+        RECT 12.6 7.5 22.2 8.5 ;
+        RECT 13.3 8.5 14.3 10 ;
+        RECT 13 10 14.8 12.5 ;
+        RECT 13 12.5 15.4 13.7 ;
+        RECT 13.3 13.7 15.4 14.5 ;
+        RECT 13.3 14.5 14.3 15.5 ;
+        RECT 12.6 15.5 22.2 16.5 ;
+        RECT 12.6 16.5 14.4 24.1 ;
+        RECT 17.8 16.5 19.6 24.1 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 26.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 26.5 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1 3.1 1.6 3.7 ;
+      RECT 1 19.7 1.6 20.3 ;
+      RECT 3.6 3.1 4.2 3.7 ;
+      RECT 3.6 19.7 4.2 20.3 ;
+      RECT 6.2 3.1 6.8 3.7 ;
+      RECT 6.2 19.7 6.8 20.3 ;
+      RECT 1 6.3 1.6 6.9 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 10.6 3.1 11.2 3.7 ;
+      RECT 10.6 19.7 11.2 20.3 ;
+      RECT 13.2 3.1 13.8 3.7 ;
+      RECT 13.2 19.7 13.8 20.3 ;
+      RECT 15.8 3.1 16.4 3.7 ;
+      RECT 15.8 19.7 16.4 20.3 ;
+      RECT 18.4 3.1 19 3.7 ;
+      RECT 18.4 19.7 19 20.3 ;
+      RECT 21 3.1 21.6 3.7 ;
+      RECT 21 19.7 21.6 20.3 ;
+      RECT 10.6 6.3 11.2 6.9 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.4 1 0.4 4.9 2.2 4.9 2.2 1 ;
+      POLYGON 5.6 1 5.6 4.9 7.4 4.9 7.4 1 ;
+      POLYGON 10 1 10 4.9 11.8 4.9 11.8 1 ;
+      POLYGON 15.2 1 15.2 4.9 17 4.9 17 1 ;
+      POLYGON 20.4 1 20.4 4.9 22.2 4.9 22.2 1 ;
+      POLYGON 3 1.9 3 7.5 4.8 7.5 4.8 1.9 ;
+      POLYGON 3 7.5 3 7.9 7.4 7.9 7.4 7.5 ;
+      POLYGON 10 5.7 10 7.9 11.8 7.9 11.8 5.7 ;
+      POLYGON 3 7.9 3 8.5 11.8 8.5 11.8 7.9 ;
+      POLYGON 3.4 8.5 3.4 8.9 11.8 8.9 11.8 8.5 ;
+      POLYGON 3.7 8.9 3.7 10 4.7 10 4.7 8.9 ;
+      POLYGON 3.4 10 3.4 13.7 5.2 13.7 5.2 10 ;
+      POLYGON 10 8.9 10 13.7 11.8 13.7 11.8 8.9 ;
+      POLYGON 3.7 13.7 3.7 15.5 4.7 15.5 4.7 13.7 ;
+      POLYGON 3 15.5 3 16.5 7.4 16.5 7.4 15.5 ;
+      POLYGON 3 16.5 3 24.1 4.8 24.1 4.8 16.5 ;
+      POLYGON 0.4 18.1 0.4 26 2.2 26 2.2 18.1 ;
+      POLYGON 5.6 18.1 5.6 26 7.4 26 7.4 18.1 ;
+      POLYGON 10 18.1 10 26 11.8 26 11.8 18.1 ;
+      POLYGON 15.2 18.1 15.2 26 17 26 17 18.1 ;
+      POLYGON 20.4 18.1 20.4 26 22.2 26 22.2 18.1 ;
+  END
+END CLKBUFX4
+
+MACRO NOR3X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN NOR3X1 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 18 2.4 26 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+        RECT 0.6 1 2.4 6.1 ;
+        RECT 6.6 1 8.4 6.1 ;
+    END
+  END VSS
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 14.5 ;
+    END
+  END C
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.8 9.9 5.8 14.5 ;
+    END
+  END B
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 14.5 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.6 1.9 5.4 7.9 ;
+        RECT 11.1 1.9 12.9 7.9 ;
+        RECT 3.6 7.9 12.9 8.9 ;
+        RECT 10.4 8.9 12.9 12.5 ;
+        RECT 10.2 12.5 12.9 14.5 ;
+        RECT 11.1 14.5 12.9 22.3 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 4.6 10.5 5.2 11.1 ;
+      RECT 7.8 10.5 8.4 11.1 ;
+      RECT 1.2 2.5 1.8 3.1 ;
+      RECT 4.2 2.5 4.8 3.1 ;
+      RECT 7.2 2.5 7.8 3.1 ;
+      RECT 11.7 2.5 12.3 3.1 ;
+      RECT 1.2 3.7 1.8 4.3 ;
+      RECT 4.2 3.7 4.8 4.3 ;
+      RECT 7.2 3.7 7.8 4.3 ;
+      RECT 11.7 3.7 12.3 4.3 ;
+      RECT 1.2 4.9 1.8 5.5 ;
+      RECT 4.2 4.9 4.8 5.5 ;
+      RECT 7.2 4.9 7.8 5.5 ;
+      RECT 11.7 4.9 12.3 5.5 ;
+      RECT 4.2 6.7 4.8 7.3 ;
+      RECT 11.7 6.7 12.3 7.3 ;
+      RECT 1.2 18.7 1.8 19.3 ;
+      RECT 11.7 18.7 12.3 19.3 ;
+      RECT 1.2 19.9 1.8 20.5 ;
+      RECT 11.7 19.9 12.3 20.5 ;
+      RECT 1.2 21.1 1.8 21.7 ;
+      RECT 11.7 21.1 12.3 21.7 ;
+  END
+END NOR3X1
+
+MACRO AND2X2
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AND2X2 0 0 ;
+  SIZE 19.2 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 14.5 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 14.5 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 12.6 1.9 14.4 7.5 ;
+        RECT 12.6 7.5 17 8.5 ;
+        RECT 13.3 8.5 14.3 10 ;
+        RECT 13 10 14.8 12.5 ;
+        RECT 13 12.5 15.4 13.7 ;
+        RECT 13.3 13.7 15.4 14.5 ;
+        RECT 13.3 14.5 14.3 15.5 ;
+        RECT 12.6 15.5 17 16.5 ;
+        RECT 12.6 16.5 14.4 24.1 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 20.1 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 20.1 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 4.3 2.2 4.9 ;
+      RECT 1.6 5.5 2.2 6.1 ;
+      RECT 1.6 6.7 2.2 7.3 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 7.4 4.9 8 5.5 ;
+      RECT 1.6 18.6 2.2 19.2 ;
+      RECT 1.6 19.8 2.2 20.4 ;
+      RECT 1.6 21 2.2 21.6 ;
+      RECT 7.4 18.6 8 19.2 ;
+      RECT 7.4 19.8 8 20.4 ;
+      RECT 7.4 21 8 21.6 ;
+      RECT 4.5 18.6 5.1 19.2 ;
+      RECT 4.5 19.8 5.1 20.4 ;
+      RECT 4.5 21 5.1 21.6 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 10.6 3.1 11.2 3.7 ;
+      RECT 10.6 19.7 11.2 20.3 ;
+      RECT 13.2 3.1 13.8 3.7 ;
+      RECT 13.2 19.7 13.8 20.3 ;
+      RECT 15.8 3.1 16.4 3.7 ;
+      RECT 15.8 19.7 16.4 20.3 ;
+      RECT 10.6 6.3 11.2 6.9 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 10 1 10 4.9 11.8 4.9 11.8 1 ;
+      POLYGON 15.2 1 15.2 4.9 17 4.9 17 1 ;
+      POLYGON 6.8 1 6.8 6.1 8.6 6.1 8.6 1 ;
+      POLYGON 1 3.7 1 6.9 3.9 6.9 3.9 3.7 ;
+      POLYGON 1 6.9 1 7.9 4.8 7.9 4.8 6.9 ;
+      POLYGON 10 5.7 10 7.9 11.8 7.9 11.8 5.7 ;
+      POLYGON 3.8 7.9 3.8 8.9 11.8 8.9 11.8 7.9 ;
+      POLYGON 3.8 8.9 3.8 10 4.8 10 4.8 8.9 ;
+      POLYGON 9.8 8.9 9.8 10.1 11.8 10.1 11.8 8.9 ;
+      POLYGON 3.8 10 3.8 13.7 5.8 13.7 5.8 10 ;
+      POLYGON 10 10.1 10 13.7 11.8 13.7 11.8 10.1 ;
+      POLYGON 3.8 13.7 3.8 18 4.8 18 4.8 13.7 ;
+      POLYGON 3.8 18 3.8 22.2 5.8 22.2 5.8 18 ;
+      POLYGON 1 18 1 26 2.8 26 2.8 18 ;
+      POLYGON 6.8 18 6.8 26 8.6 26 8.6 18 ;
+      POLYGON 10 18.1 10 26 11.8 26 11.8 18.1 ;
+      POLYGON 15.2 18.1 15.2 26 17 26 17 18.1 ;
+  END
+END AND2X2
+
+MACRO OR2X2
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OR2X2 0 0 ;
+  SIZE 19.2 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 13.1 ;
+      LAYER MET2 ;
+        RECT 0.6 7 2.6 13.1 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 12.6 1.9 14.4 7.5 ;
+        RECT 12.6 7.5 17 8.5 ;
+        RECT 13.3 8.5 14.3 10 ;
+        RECT 13 10 14.8 12.5 ;
+        RECT 13 12.5 15.4 13.7 ;
+        RECT 13.3 13.7 15.4 14.5 ;
+        RECT 13.3 14.5 14.3 15.5 ;
+        RECT 12.6 15.5 17 16.5 ;
+        RECT 12.6 16.5 14.4 24.1 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 20.1 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 20.1 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 2.5 2.2 3.1 ;
+      RECT 4.5 2.5 5.1 3.1 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 1.6 3.7 2.2 4.3 ;
+      RECT 4.5 3.7 5.1 4.3 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 1.6 16.7 2.2 17.3 ;
+      RECT 7.4 16.7 8 17.3 ;
+      RECT 1.6 17.9 2.2 18.5 ;
+      RECT 7.4 17.9 8 18.5 ;
+      RECT 1.6 19.1 2.2 19.7 ;
+      RECT 7.4 19.1 8 19.7 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 10.6 3.1 11.2 3.7 ;
+      RECT 10.6 19.7 11.2 20.3 ;
+      RECT 13.2 3.1 13.8 3.7 ;
+      RECT 13.2 19.7 13.8 20.3 ;
+      RECT 15.8 3.1 16.4 3.7 ;
+      RECT 15.8 19.7 16.4 20.3 ;
+      RECT 10.6 6.3 11.2 6.9 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 1 1 1 4.9 2.8 4.9 2.8 1 ;
+      POLYGON 6.8 1 6.8 4.9 8.6 4.9 8.6 1 ;
+      POLYGON 10 1 10 4.9 11.8 4.9 11.8 1 ;
+      POLYGON 15.2 1 15.2 4.9 17 4.9 17 1 ;
+      POLYGON 3.9 1.9 3.9 7.9 5.7 7.9 5.7 1.9 ;
+      POLYGON 10 5.7 10 7.9 11.8 7.9 11.8 5.7 ;
+      POLYGON 3.8 7.9 3.8 8.9 11.8 8.9 11.8 7.9 ;
+      POLYGON 3.9 8.9 3.9 10 5.7 10 5.7 8.9 ;
+      POLYGON 9.8 8.9 9.8 10.1 11.8 10.1 11.8 8.9 ;
+      POLYGON 3.8 10 3.8 12.9 5.8 12.9 5.8 10 ;
+      POLYGON 10 10.1 10 13.7 11.8 13.7 11.8 10.1 ;
+      POLYGON 3.9 12.9 3.9 13.9 5.7 13.9 5.7 12.9 ;
+      POLYGON 3.9 13.9 3.9 14.9 8.6 14.9 8.6 13.9 ;
+      POLYGON 6.8 14.9 6.8 20.4 8.6 20.4 8.6 14.9 ;
+      POLYGON 1 15 1 26 2.8 26 2.8 15 ;
+      POLYGON 10 18.1 10 26 11.8 26 11.8 18.1 ;
+      POLYGON 15.2 18.1 15.2 26 17 26 17 18.1 ;
+  END
+END OR2X2
+
+MACRO AOI22X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN AOI22X1 0 0 ;
+  SIZE 19.2 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.9 18.1 2.9 26 ;
+        RECT 7.1 18.1 8.9 26 ;
+        RECT -0.9 26 20.1 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 20.1 1 ;
+        RECT 0.9 1 2.7 8.5 ;
+        RECT 9.9 1 11.9 8.5 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.4 9.9 2.2 12.5 ;
+        RECT 0.4 12.5 2.6 13.7 ;
+        RECT 0.6 13.7 2.6 14.5 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 4.2 9.9 6 12.5 ;
+        RECT 3.8 12.5 6 13.7 ;
+        RECT 3.8 13.7 5.8 14.5 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 10.2 9.5 12.2 9.9 ;
+        RECT 10.2 9.9 13.8 11.5 ;
+        RECT 12 11.5 13.8 13.1 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 14.6 9.9 18.6 13.1 ;
+        RECT 16.6 13.1 18.6 14.5 ;
+    END
+  END D
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 15.9 1.9 17.9 7.3 ;
+        RECT 7.1 1.9 8.9 5.3 ;
+        RECT 7 5.3 9 7.3 ;
+        RECT 7.1 7.3 8.9 14.1 ;
+        RECT 7 14.1 9 16.1 ;
+        RECT 12.8 14.1 14.9 16.1 ;
+        RECT 12.9 16.1 14.9 23.3 ;
+      LAYER MET2 ;
+        RECT 7 5.3 9 5.8 ;
+        RECT 15.9 5.3 17.9 5.8 ;
+        RECT 7 5.8 17.9 6.8 ;
+        RECT 7 6.8 9 7.3 ;
+        RECT 15.9 6.8 17.9 7.3 ;
+        RECT 7 14.1 14.8 16.1 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 17.6 -0.3 18.2 0.3 ;
+      RECT 17.6 26.7 18.2 27.3 ;
+      RECT 1 10.5 1.6 11.1 ;
+      RECT 4.8 10.5 5.4 11.1 ;
+      RECT 12.6 10.5 13.2 11.1 ;
+      RECT 15.3 10.5 15.9 11.1 ;
+      RECT 1.5 3.1 2.1 3.7 ;
+      RECT 7.7 3.1 8.3 3.7 ;
+      RECT 10.6 3.1 11.2 3.7 ;
+      RECT 16.6 3.1 17.2 3.7 ;
+      RECT 1.5 19.7 2.1 20.3 ;
+      RECT 1.5 20.9 2.1 21.5 ;
+      RECT 1.5 22.1 2.1 22.7 ;
+      RECT 4.7 19.7 5.3 20.3 ;
+      RECT 4.7 20.9 5.3 21.5 ;
+      RECT 4.7 22.1 5.3 22.7 ;
+      RECT 7.7 19.7 8.3 20.3 ;
+      RECT 7.7 20.9 8.3 21.5 ;
+      RECT 7.7 22.1 8.3 22.7 ;
+      RECT 10.6 19.7 11.2 20.3 ;
+      RECT 10.6 20.9 11.2 21.5 ;
+      RECT 10.6 22.1 11.2 22.7 ;
+      RECT 13.5 19.7 14.1 20.3 ;
+      RECT 13.5 20.9 14.1 21.5 ;
+      RECT 13.5 22.1 14.1 22.7 ;
+      RECT 16.6 19.7 17.2 20.3 ;
+      RECT 16.6 20.9 17.2 21.5 ;
+      RECT 16.6 22.1 17.2 22.7 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 5.9 8.4 6.7 ;
+      RECT 16.5 5.9 17.3 6.7 ;
+      RECT 7.6 14.7 8.4 15.5 ;
+      RECT 13.4 14.7 14.2 15.5 ;
+      RECT 4.6 23.6 5.4 24.4 ;
+      RECT 10.5 23.6 11.3 24.4 ;
+      RECT 16.5 23.6 17.3 24.4 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 5.9 8.4 6.7 ;
+      RECT 16.5 5.9 17.3 6.7 ;
+      RECT 7.6 14.7 8.4 15.5 ;
+      RECT 13.4 14.7 14.2 15.5 ;
+      RECT 4.6 23.6 5.4 24.4 ;
+      RECT 10.5 23.6 11.3 24.4 ;
+      RECT 16.5 23.6 17.3 24.4 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 4 17 4 25 6 25 6 17 ;
+      POLYGON 9.9 17 9.9 25 11.9 25 11.9 17 ;
+      POLYGON 15.9 17 15.9 25 17.9 25 17.9 17 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 4 23 4 25 17.9 25 17.9 23 ;
+  END
+END AOI22X1
+
+MACRO OAI22X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN OAI22X1 0 0 ;
+  SIZE 19.2 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 20.1 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 20.1 1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.4 9.9 2.2 12.5 ;
+        RECT 0.4 12.5 2.6 13.7 ;
+        RECT 0.6 13.7 2.6 14.5 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 4.2 9.9 6 12.5 ;
+        RECT 3.8 12.5 6 13.7 ;
+        RECT 3.8 13.7 5.8 14.5 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 12 9.9 13.8 12.5 ;
+        RECT 10.2 12.5 13.8 13.7 ;
+        RECT 10.2 13.7 12.2 14.5 ;
+    END
+  END C
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 14.6 9.9 16.6 13.7 ;
+    END
+  END D
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.9 1.9 2.7 8.1 ;
+        RECT 7.1 1.9 8.9 8.1 ;
+        RECT 0.9 8.1 8.9 9.1 ;
+        RECT 7.1 9.1 8.9 12.5 ;
+        RECT 7 12.5 9 14.5 ;
+        RECT 7.1 14.5 8.9 22.4 ;
+    END
+  END Y
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 17.6 -0.3 18.2 0.3 ;
+      RECT 17.6 26.7 18.2 27.3 ;
+      RECT 1 10.5 1.6 11.1 ;
+      RECT 4.8 10.5 5.4 11.1 ;
+      RECT 12.6 10.5 13.2 11.1 ;
+      RECT 15.3 10.5 15.9 11.1 ;
+      RECT 1.5 3.1 2.1 3.7 ;
+      RECT 4.7 3.1 5.3 3.7 ;
+      RECT 7.7 3.1 8.3 3.7 ;
+      RECT 10.6 3.1 11.2 3.7 ;
+      RECT 13.5 3.1 14.1 3.7 ;
+      RECT 16.6 3.1 17.2 3.7 ;
+      RECT 1.6 19.7 2.2 20.3 ;
+      RECT 7.7 19.7 8.3 20.3 ;
+      RECT 16.6 19.7 17.2 20.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 4.6 5.9 5.4 6.7 ;
+      RECT 10.5 5.9 11.3 6.7 ;
+      RECT 16.5 5.9 17.3 6.7 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 4.6 5.9 5.4 6.7 ;
+      RECT 10.5 5.9 11.3 6.7 ;
+      RECT 16.5 5.9 17.3 6.7 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 4 1.9 4 7.3 6 7.3 6 1.9 ;
+      POLYGON 9.9 1.9 9.9 7.3 11.9 7.3 11.9 1.9 ;
+      POLYGON 12.9 1 12.9 7.3 14.7 7.3 14.7 1 ;
+      POLYGON 15.9 1.9 15.9 7.3 17.9 7.3 17.9 1.9 ;
+      POLYGON 0.9 18.1 0.9 26 2.9 26 2.9 18.1 ;
+      POLYGON 15.9 18.1 15.9 26 17.9 26 17.9 18.1 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 4 5.3 4 5.8 6 5.8 6 5.3 ;
+      POLYGON 9.9 5.3 9.9 5.8 11.9 5.8 11.9 5.3 ;
+      POLYGON 15.9 5.3 15.9 5.8 17.9 5.8 17.9 5.3 ;
+      POLYGON 4 5.8 4 6.8 17.9 6.8 17.9 5.8 ;
+      POLYGON 4 6.8 4 7.3 6 7.3 6 6.8 ;
+      POLYGON 9.9 6.8 9.9 7.3 11.9 7.3 11.9 6.8 ;
+      POLYGON 15.9 6.8 15.9 7.3 17.9 7.3 17.9 6.8 ;
+  END
+END OAI22X1
+
+MACRO XOR2X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN XOR2X1 0 0 ;
+  SIZE 25.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 8.4 2.6 12.9 ;
+        RECT 13.4 8.4 15.4 12.9 ;
+      LAYER MET2 ;
+        RECT 0.6 8.4 2.6 8.9 ;
+        RECT 13.4 8.4 15.4 8.9 ;
+        RECT 0.6 8.9 15.4 9.9 ;
+        RECT 0.6 9.9 2.6 10.4 ;
+        RECT 13.4 9.9 15.4 10.4 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 7.9 12.2 8.9 ;
+        RECT 10.2 8.9 12.2 12.9 ;
+        RECT 7 8.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 11.1 9 17.2 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 16.2 1.9 18 7.9 ;
+        RECT 19.2 1.9 21 7.9 ;
+        RECT 16.2 7.9 21 8.9 ;
+        RECT 20 8.9 21 9.9 ;
+        RECT 20 9.9 25.2 10.9 ;
+        RECT 22.6 10.9 24.5 12.5 ;
+        RECT 22.6 12.5 25 12.9 ;
+        RECT 22.7 12.9 25 14.5 ;
+        RECT 22.7 14.5 24.5 20.4 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 26.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 26.5 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 2.5 2.2 3.1 ;
+      RECT 4.5 2.5 5.1 3.1 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 1.6 3.7 2.2 4.3 ;
+      RECT 4.5 3.7 5.1 4.3 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 1.6 16.7 2.2 17.3 ;
+      RECT 7.4 16.7 8 17.3 ;
+      RECT 1.6 17.9 2.2 18.5 ;
+      RECT 7.4 17.9 8 18.5 ;
+      RECT 1.6 19.1 2.2 19.7 ;
+      RECT 7.4 19.1 8 19.7 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 11 10.5 11.6 11.1 ;
+      RECT 14.2 10.5 14.8 11.1 ;
+      RECT 17.5 10.5 18.1 11.1 ;
+      RECT 10.8 2.5 11.4 3.1 ;
+      RECT 16.8 2.5 17.4 3.1 ;
+      RECT 10.8 3.7 11.4 4.3 ;
+      RECT 16.8 3.7 17.4 4.3 ;
+      RECT 10.8 4.9 11.4 5.5 ;
+      RECT 16.8 4.9 17.4 5.5 ;
+      RECT 19.8 2.5 20.4 3.1 ;
+      RECT 23.3 2.5 23.9 3.1 ;
+      RECT 19.8 3.7 20.4 4.3 ;
+      RECT 23.3 3.7 23.9 4.3 ;
+      RECT 10.8 16.7 11.4 17.3 ;
+      RECT 14 16.7 14.6 17.3 ;
+      RECT 16.7 16.7 17.3 17.3 ;
+      RECT 19.8 16.7 20.4 17.3 ;
+      RECT 23.3 16.7 23.9 17.3 ;
+      RECT 10.8 17.9 11.4 18.5 ;
+      RECT 14 17.9 14.6 18.5 ;
+      RECT 16.7 17.9 17.3 18.5 ;
+      RECT 19.8 17.9 20.4 18.5 ;
+      RECT 23.3 17.9 23.9 18.5 ;
+      RECT 10.8 19.1 11.4 19.7 ;
+      RECT 14 19.1 14.6 19.7 ;
+      RECT 16.7 19.1 17.3 19.7 ;
+      RECT 19.8 19.1 20.4 19.7 ;
+      RECT 23.3 19.1 23.9 19.7 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 1.2 9 2 9.8 ;
+      RECT 14 9 14.8 9.8 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 1.2 9 2 9.8 ;
+      RECT 14 9 14.8 9.8 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 1 1 1 4.9 2.8 4.9 2.8 1 ;
+      POLYGON 6.8 1 6.8 4.9 8.6 4.9 8.6 1 ;
+      POLYGON 22.7 1 22.7 4.9 24.5 4.9 24.5 1 ;
+      POLYGON 10.2 1 10.2 6.1 12 6.1 12 1 ;
+      POLYGON 16.6 9.9 16.6 12.9 18.7 12.9 18.7 9.9 ;
+      POLYGON 16.6 12.9 16.6 13.1 18.6 13.1 18.6 12.9 ;
+      POLYGON 3.9 1.9 3.9 10 5.7 10 5.7 1.9 ;
+      POLYGON 3.8 10 3.8 13.1 5.8 13.1 5.8 10 ;
+      POLYGON 3.9 13.1 3.9 13.9 5.7 13.9 5.7 13.1 ;
+      POLYGON 3.9 13.9 3.9 14.9 8.6 14.9 8.6 13.9 ;
+      POLYGON 6.8 14.9 6.8 20.4 8.6 20.4 8.6 14.9 ;
+      POLYGON 13.4 13.9 13.4 14.9 21 14.9 21 13.9 ;
+      POLYGON 13.4 14.9 13.4 20.4 15.2 20.4 15.2 14.9 ;
+      POLYGON 19.2 14.9 19.2 20.4 21 20.4 21 14.9 ;
+      POLYGON 1 15 1 26 2.8 26 2.8 15 ;
+      POLYGON 10.2 15 10.2 26 12 26 12 15 ;
+      POLYGON 16.1 15.9 16.1 26 17.9 26 17.9 15.9 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 3.8 11.1 3.8 13.1 5.8 13.1 5.8 11.1 ;
+      POLYGON 16.6 11.1 16.6 13.1 18.6 13.1 18.6 11.1 ;
+      POLYGON 4.3 13.1 4.3 19 5.3 19 5.3 13.1 ;
+      POLYGON 17.1 13.1 17.1 19 18.1 19 18.1 13.1 ;
+      POLYGON 4.3 19 4.3 20 18.1 20 18.1 19 ;
+  END
+END XOR2X1
+
+MACRO XNOR2X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN XNOR2X1 0 0 ;
+  SIZE 25.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 16.1 ;
+        RECT 13.4 9.9 15.4 12.9 ;
+        RECT 13.2 12.9 15.2 16.1 ;
+      LAYER MET2 ;
+        RECT 0.6 14.1 15.2 16.1 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 7.9 12.2 8.9 ;
+        RECT 10.2 8.9 12.2 12.9 ;
+        RECT 7 8.9 9 13.7 ;
+      LAYER MET2 ;
+        RECT 7 3.8 9 9.9 ;
+    END
+  END B
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 22.7 1.9 24.5 10 ;
+        RECT 22.6 10 24.5 12.5 ;
+        RECT 22.6 12.5 25 12.9 ;
+        RECT 22.7 12.9 25 13.9 ;
+        RECT 16.1 13.9 25 14.5 ;
+        RECT 16.1 14.5 24.5 14.9 ;
+        RECT 16.1 14.9 17.9 22.3 ;
+        RECT 22.7 14.9 24.5 22.3 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 26.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 26.5 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 4.3 2.2 4.9 ;
+      RECT 1.6 5.5 2.2 6.1 ;
+      RECT 1.6 6.7 2.2 7.3 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 7.4 4.9 8 5.5 ;
+      RECT 1.6 18.6 2.2 19.2 ;
+      RECT 1.6 19.8 2.2 20.4 ;
+      RECT 1.6 21 2.2 21.6 ;
+      RECT 7.4 18.6 8 19.2 ;
+      RECT 7.4 19.8 8 20.4 ;
+      RECT 7.4 21 8 21.6 ;
+      RECT 4.5 18.6 5.1 19.2 ;
+      RECT 4.5 19.8 5.1 20.4 ;
+      RECT 4.5 21 5.1 21.6 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 11 10.5 11.6 11.1 ;
+      RECT 14.2 10.5 14.8 11.1 ;
+      RECT 17.5 10.5 18.1 11.1 ;
+      RECT 10.8 2.5 11.4 3.1 ;
+      RECT 14 2.5 14.6 3.1 ;
+      RECT 16.7 2.5 17.3 3.1 ;
+      RECT 19.8 2.5 20.4 3.1 ;
+      RECT 23.3 2.5 23.9 3.1 ;
+      RECT 10.8 3.7 11.4 4.3 ;
+      RECT 14 3.7 14.6 4.3 ;
+      RECT 16.7 3.7 17.3 4.3 ;
+      RECT 19.8 3.7 20.4 4.3 ;
+      RECT 23.3 3.7 23.9 4.3 ;
+      RECT 10.8 4.9 11.4 5.5 ;
+      RECT 14 4.9 14.6 5.5 ;
+      RECT 16.7 4.9 17.3 5.5 ;
+      RECT 19.8 4.9 20.4 5.5 ;
+      RECT 23.3 4.9 23.9 5.5 ;
+      RECT 10.8 18.7 11.4 19.3 ;
+      RECT 16.7 18.7 17.3 19.3 ;
+      RECT 19.8 18.7 20.4 19.3 ;
+      RECT 23.3 18.7 23.9 19.3 ;
+      RECT 10.8 19.9 11.4 20.5 ;
+      RECT 16.7 19.9 17.3 20.5 ;
+      RECT 19.8 19.9 20.4 20.5 ;
+      RECT 23.3 19.9 23.9 20.5 ;
+      RECT 10.8 21.1 11.4 21.7 ;
+      RECT 16.7 21.1 17.3 21.7 ;
+      RECT 19.8 21.1 20.4 21.7 ;
+      RECT 23.3 21.1 23.9 21.7 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 8.5 8.4 9.3 ;
+      RECT 1.2 14.7 2 15.5 ;
+      RECT 13.8 14.7 14.6 15.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 8.5 8.4 9.3 ;
+      RECT 1.2 14.7 2 15.5 ;
+      RECT 13.8 14.7 14.6 15.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 6.8 1 6.8 6.1 8.6 6.1 8.6 1 ;
+      POLYGON 10.2 1 10.2 6.1 12 6.1 12 1 ;
+      POLYGON 16.1 1 16.1 6.1 17.9 6.1 17.9 1 ;
+      POLYGON 13.4 1.9 13.4 7.9 15.2 7.9 15.2 1.9 ;
+      POLYGON 19.2 1.9 19.2 7.9 21 7.9 21 1.9 ;
+      POLYGON 13.4 7.9 13.4 8.9 21 8.9 21 7.9 ;
+      POLYGON 16.6 9.9 16.6 12.9 18.7 12.9 18.7 9.9 ;
+      POLYGON 16.6 12.9 16.6 13.1 18.6 13.1 18.6 12.9 ;
+      POLYGON 1 3.7 1 6.9 3.9 6.9 3.9 3.7 ;
+      POLYGON 1 6.9 1 7.9 4.8 7.9 4.8 6.9 ;
+      POLYGON 3.8 7.9 3.8 10 4.8 10 4.8 7.9 ;
+      POLYGON 3.8 10 3.8 13.7 5.8 13.7 5.8 10 ;
+      POLYGON 3.8 13.7 3.8 18 4.8 18 4.8 13.7 ;
+      POLYGON 3.8 18 3.8 22.2 5.8 22.2 5.8 18 ;
+      POLYGON 1 18 1 26 2.8 26 2.8 18 ;
+      POLYGON 6.8 18 6.8 26 8.6 26 8.6 18 ;
+      POLYGON 10.2 15 10.2 26 12 26 12 15 ;
+      POLYGON 19.2 18 19.2 26 21 26 21 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 3.8 11.1 3.8 13.1 18.6 13.1 18.6 11.1 ;
+  END
+END XNOR2X1
+
+MACRO HAX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN HAX1 0 0 ;
+  SIZE 38.4 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 16.1 ;
+        RECT 13.4 9.9 15.4 12.9 ;
+        RECT 13.2 12.9 15.2 16.1 ;
+      LAYER MET2 ;
+        RECT 0.6 14.1 15.2 16.1 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 7.9 12.2 8.9 ;
+        RECT 10.2 8.9 12.2 12.9 ;
+        RECT 7 8.9 9 13.7 ;
+      LAYER MET2 ;
+        RECT 7 3.8 9 9.9 ;
+    END
+  END B
+  PIN SUM
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 29.6 1.9 31.4 15.5 ;
+        RECT 29.4 15.5 31.4 17.5 ;
+        RECT 29.6 17.5 31.4 22.4 ;
+    END
+  END SUM
+  PIN CO
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 36 1.9 37.8 12.5 ;
+        RECT 35.8 12.5 37.8 14.5 ;
+        RECT 36 14.5 37.8 22.4 ;
+    END
+  END CO
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 39.3 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 39.3 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 4.3 2.2 4.9 ;
+      RECT 1.6 5.5 2.2 6.1 ;
+      RECT 1.6 6.7 2.2 7.3 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 7.4 4.9 8 5.5 ;
+      RECT 1.6 18.6 2.2 19.2 ;
+      RECT 1.6 19.8 2.2 20.4 ;
+      RECT 1.6 21 2.2 21.6 ;
+      RECT 7.4 18.6 8 19.2 ;
+      RECT 7.4 19.8 8 20.4 ;
+      RECT 7.4 21 8 21.6 ;
+      RECT 4.5 18.6 5.1 19.2 ;
+      RECT 4.5 19.8 5.1 20.4 ;
+      RECT 4.5 21 5.1 21.6 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 11 10.5 11.6 11.1 ;
+      RECT 14.2 10.5 14.8 11.1 ;
+      RECT 17.5 10.5 18.1 11.1 ;
+      RECT 10.8 2.5 11.4 3.1 ;
+      RECT 14 2.5 14.6 3.1 ;
+      RECT 16.7 2.5 17.3 3.1 ;
+      RECT 19.8 2.5 20.4 3.1 ;
+      RECT 23.3 2.5 23.9 3.1 ;
+      RECT 10.8 3.7 11.4 4.3 ;
+      RECT 14 3.7 14.6 4.3 ;
+      RECT 16.7 3.7 17.3 4.3 ;
+      RECT 19.8 3.7 20.4 4.3 ;
+      RECT 23.3 3.7 23.9 4.3 ;
+      RECT 10.8 4.9 11.4 5.5 ;
+      RECT 14 4.9 14.6 5.5 ;
+      RECT 16.7 4.9 17.3 5.5 ;
+      RECT 19.8 4.9 20.4 5.5 ;
+      RECT 23.3 4.9 23.9 5.5 ;
+      RECT 10.8 18.7 11.4 19.3 ;
+      RECT 16.7 18.7 17.3 19.3 ;
+      RECT 19.8 18.7 20.4 19.3 ;
+      RECT 23.3 18.7 23.9 19.3 ;
+      RECT 10.8 19.9 11.4 20.5 ;
+      RECT 16.7 19.9 17.3 20.5 ;
+      RECT 19.8 19.9 20.4 20.5 ;
+      RECT 23.3 19.9 23.9 20.5 ;
+      RECT 10.8 21.1 11.4 21.7 ;
+      RECT 16.7 21.1 17.3 21.7 ;
+      RECT 19.8 21.1 20.4 21.7 ;
+      RECT 23.3 21.1 23.9 21.7 ;
+      RECT 26.6 -0.3 27.2 0.3 ;
+      RECT 29.8 -0.3 30.4 0.3 ;
+      RECT 33 -0.3 33.6 0.3 ;
+      RECT 36.2 -0.3 36.8 0.3 ;
+      RECT 27 12.5 27.6 13.1 ;
+      RECT 27.15 2.5 27.75 3.1 ;
+      RECT 27.15 3.7 27.75 4.3 ;
+      RECT 27.15 18.6 27.75 19.2 ;
+      RECT 27.15 19.8 27.75 20.4 ;
+      RECT 27.15 21 27.75 21.6 ;
+      RECT 30.2 2.5 30.8 3.1 ;
+      RECT 30.2 3.7 30.8 4.3 ;
+      RECT 30.2 18.6 30.8 19.2 ;
+      RECT 30.2 19.8 30.8 20.4 ;
+      RECT 30.2 21 30.8 21.6 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 33.4 12.5 34 13.1 ;
+      RECT 33.55 2.5 34.15 3.1 ;
+      RECT 33.55 3.7 34.15 4.3 ;
+      RECT 33.55 18.6 34.15 19.2 ;
+      RECT 33.55 19.8 34.15 20.4 ;
+      RECT 33.55 21 34.15 21.6 ;
+      RECT 36.6 2.5 37.2 3.1 ;
+      RECT 36.6 3.7 37.2 4.3 ;
+      RECT 36.6 18.6 37.2 19.2 ;
+      RECT 36.6 19.8 37.2 20.4 ;
+      RECT 36.6 21 37.2 21.6 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+      RECT 26.6 26.7 27.2 27.3 ;
+      RECT 29.8 26.7 30.4 27.3 ;
+      RECT 33 26.7 33.6 27.3 ;
+      RECT 36.2 26.7 36.8 27.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 8.5 8.4 9.3 ;
+      RECT 1.2 14.7 2 15.5 ;
+      RECT 13.8 14.7 14.6 15.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+      RECT 33.2 11 34 11.8 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 8.5 8.4 9.3 ;
+      RECT 1.2 14.7 2 15.5 ;
+      RECT 13.8 14.7 14.6 15.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+      RECT 33.2 11 34 11.8 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 26.55 1 26.55 4.9 28.35 4.9 28.35 1 ;
+      POLYGON 32.95 1 32.95 4.9 34.75 4.9 34.75 1 ;
+      POLYGON 6.8 1 6.8 6.1 8.6 6.1 8.6 1 ;
+      POLYGON 10.2 1 10.2 6.1 12 6.1 12 1 ;
+      POLYGON 16.1 1 16.1 6.1 17.9 6.1 17.9 1 ;
+      POLYGON 13.4 1.9 13.4 7.9 15.2 7.9 15.2 1.9 ;
+      POLYGON 19.2 1.9 19.2 7.9 21 7.9 21 1.9 ;
+      POLYGON 13.4 7.9 13.4 8.9 21 8.9 21 7.9 ;
+      POLYGON 16.6 9.9 16.6 12.9 18.7 12.9 18.7 9.9 ;
+      POLYGON 16.6 12.9 16.6 13.1 18.6 13.1 18.6 12.9 ;
+      POLYGON 32.6 10 32.6 13.7 34.6 13.7 34.6 10 ;
+      POLYGON 1 3.7 1 6.9 3.9 6.9 3.9 3.7 ;
+      POLYGON 1 6.9 1 7.9 4.8 7.9 4.8 6.9 ;
+      POLYGON 3.8 7.9 3.8 10 4.8 10 4.8 7.9 ;
+      POLYGON 3.8 10 3.8 13.7 5.8 13.7 5.8 10 ;
+      POLYGON 3.8 13.7 3.8 18 4.8 18 4.8 13.7 ;
+      POLYGON 3.8 18 3.8 22.2 5.8 22.2 5.8 18 ;
+      POLYGON 22.7 1.9 22.7 7.9 24.5 7.9 24.5 1.9 ;
+      POLYGON 22.6 7.9 22.6 8.9 28.2 8.9 28.2 7.9 ;
+      POLYGON 22.6 8.9 22.6 12.9 24.5 12.9 24.5 8.9 ;
+      POLYGON 26.2 8.9 26.2 13.7 28.2 13.7 28.2 8.9 ;
+      POLYGON 22.7 12.9 22.7 13.9 24.5 13.9 24.5 12.9 ;
+      POLYGON 16.1 13.9 16.1 14.9 24.5 14.9 24.5 13.9 ;
+      POLYGON 16.1 14.9 16.1 22.3 17.9 22.3 17.9 14.9 ;
+      POLYGON 22.7 14.9 22.7 22.3 24.5 22.3 24.5 14.9 ;
+      POLYGON 1 18 1 26 2.8 26 2.8 18 ;
+      POLYGON 6.8 18 6.8 26 8.6 26 8.6 18 ;
+      POLYGON 10.2 15 10.2 26 12 26 12 15 ;
+      POLYGON 19.2 18 19.2 26 21 26 21 18 ;
+      POLYGON 26.55 18 26.55 26 28.35 26 28.35 18 ;
+      POLYGON 32.95 18 32.95 26 34.75 26 34.75 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 32.6 10.4 32.6 11.1 34.6 11.1 34.6 10.4 ;
+      POLYGON 3.8 11.1 3.8 13.1 34.6 13.1 34.6 11.1 ;
+  END
+END HAX1
+
+MACRO FAX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN FAX1 0 0 ;
+  SIZE 83.2 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 13.4 8.4 15.4 12.9 ;
+        RECT 0.6 8.4 2.6 13.1 ;
+        RECT 61.8 9.9 63.6 11.1 ;
+        RECT 61.4 11.1 63.6 13.1 ;
+        RECT 61.8 13.1 63.6 13.7 ;
+      LAYER MET2 ;
+        RECT 0.6 8.4 2.6 8.9 ;
+        RECT 13.4 8.4 15.4 8.9 ;
+        RECT 0.6 8.9 15.4 9.9 ;
+        RECT 13.4 9.9 15.4 10.4 ;
+        RECT 0.6 9.9 2.6 17.7 ;
+        RECT 61.4 11.1 63.4 17.7 ;
+      LAYER MET3 ;
+        RECT 0.6 15.7 63.4 17.7 ;
+    END
+  END A
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 7.9 12.2 8.9 ;
+        RECT 10.2 8.9 12.2 12.9 ;
+        RECT 7 8.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 11.1 9 17.2 ;
+    END
+  END B
+  PIN C
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 32.6 7.9 37.8 8.9 ;
+        RECT 35.8 8.9 37.8 12.9 ;
+        RECT 32.6 8.9 34.6 13.1 ;
+        RECT 72.2 9.9 76.2 13.1 ;
+      LAYER MET2 ;
+        RECT 32.6 11.1 34.6 14.5 ;
+        RECT 73.6 11.1 75.6 14.5 ;
+      LAYER MET3 ;
+        RECT 32.6 12.5 75.6 14.5 ;
+    END
+  END C
+  PIN SUM
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 41.8 1.9 43.6 7.9 ;
+        RECT 44.8 1.9 46.6 7.9 ;
+        RECT 41.8 7.9 46.6 8.9 ;
+        RECT 45.6 8.9 46.6 9.9 ;
+        RECT 45.6 9.9 50.8 10.9 ;
+        RECT 48.2 10.9 50.1 12.5 ;
+        RECT 48.2 12.5 50.6 12.9 ;
+        RECT 48.3 12.9 50.6 14.5 ;
+        RECT 48.3 14.5 50.1 20.4 ;
+    END
+  END SUM
+  PIN CO
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 80.8 1.9 82.6 12.5 ;
+        RECT 80.6 12.5 82.6 14.5 ;
+        RECT 80.8 14.5 82.6 22.4 ;
+    END
+  END CO
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 84.1 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 84.1 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 42.3 16.7 42.9 17.3 ;
+      RECT 45.4 16.7 46 17.3 ;
+      RECT 48.9 16.7 49.5 17.3 ;
+      RECT 42.3 17.9 42.9 18.5 ;
+      RECT 45.4 17.9 46 18.5 ;
+      RECT 48.9 17.9 49.5 18.5 ;
+      RECT 42.3 19.1 42.9 19.7 ;
+      RECT 45.4 19.1 46 19.7 ;
+      RECT 48.9 19.1 49.5 19.7 ;
+      RECT 52.75 18.6 53.35 19.2 ;
+      RECT 52.75 19.8 53.35 20.4 ;
+      RECT 52.75 21 53.35 21.6 ;
+      RECT 55.8 18.6 56.4 19.2 ;
+      RECT 55.8 19.8 56.4 20.4 ;
+      RECT 55.8 21 56.4 21.6 ;
+      RECT 42.6 26.7 43.2 27.3 ;
+      RECT 59.1 19.7 59.7 20.3 ;
+      RECT 59.1 20.9 59.7 21.5 ;
+      RECT 59.1 22.1 59.7 22.7 ;
+      RECT 62.3 19.7 62.9 20.3 ;
+      RECT 62.3 20.9 62.9 21.5 ;
+      RECT 62.3 22.1 62.9 22.7 ;
+      RECT 65.3 19.7 65.9 20.3 ;
+      RECT 65.3 20.9 65.9 21.5 ;
+      RECT 65.3 22.1 65.9 22.7 ;
+      RECT 68.2 19.7 68.8 20.3 ;
+      RECT 68.2 20.9 68.8 21.5 ;
+      RECT 68.2 22.1 68.8 22.7 ;
+      RECT 71.1 19.7 71.7 20.3 ;
+      RECT 71.1 20.9 71.7 21.5 ;
+      RECT 71.1 22.1 71.7 22.7 ;
+      RECT 74.2 19.7 74.8 20.3 ;
+      RECT 74.2 20.9 74.8 21.5 ;
+      RECT 74.2 22.1 74.8 22.7 ;
+      RECT 45.8 26.7 46.4 27.3 ;
+      RECT 49 26.7 49.6 27.3 ;
+      RECT 52.2 26.7 52.8 27.3 ;
+      RECT 55.4 26.7 56 27.3 ;
+      RECT 78.35 18.6 78.95 19.2 ;
+      RECT 78.35 19.8 78.95 20.4 ;
+      RECT 78.35 21 78.95 21.6 ;
+      RECT 81.4 18.6 82 19.2 ;
+      RECT 81.4 19.8 82 20.4 ;
+      RECT 81.4 21 82 21.6 ;
+      RECT 58.6 26.7 59.2 27.3 ;
+      RECT 61.8 26.7 62.4 27.3 ;
+      RECT 65 26.7 65.6 27.3 ;
+      RECT 68.2 26.7 68.8 27.3 ;
+      RECT 71.4 26.7 72 27.3 ;
+      RECT 74.6 26.7 75.2 27.3 ;
+      RECT 77.8 26.7 78.4 27.3 ;
+      RECT 81 26.7 81.6 27.3 ;
+      RECT 19.8 16.7 20.4 17.3 ;
+      RECT 23.3 16.7 23.9 17.3 ;
+      RECT 10.8 17.9 11.4 18.5 ;
+      RECT 14 17.9 14.6 18.5 ;
+      RECT 16.7 17.9 17.3 18.5 ;
+      RECT 19.8 17.9 20.4 18.5 ;
+      RECT 33 26.7 33.6 27.3 ;
+      RECT 36.2 26.7 36.8 27.3 ;
+      RECT 39.4 26.7 40 27.3 ;
+      RECT 23.3 17.9 23.9 18.5 ;
+      RECT 10.8 19.1 11.4 19.7 ;
+      RECT 14 19.1 14.6 19.7 ;
+      RECT 16.7 19.1 17.3 19.7 ;
+      RECT 19.8 19.1 20.4 19.7 ;
+      RECT 23.3 19.1 23.9 19.7 ;
+      RECT 27.2 16.7 27.8 17.3 ;
+      RECT 33 16.7 33.6 17.3 ;
+      RECT 27.2 17.9 27.8 18.5 ;
+      RECT 33 17.9 33.6 18.5 ;
+      RECT 27.2 19.1 27.8 19.7 ;
+      RECT 33 19.1 33.6 19.7 ;
+      RECT 36.4 16.7 37 17.3 ;
+      RECT 39.6 16.7 40.2 17.3 ;
+      RECT 1.6 16.7 2.2 17.3 ;
+      RECT 7.4 16.7 8 17.3 ;
+      RECT 1.6 17.9 2.2 18.5 ;
+      RECT 36.4 17.9 37 18.5 ;
+      RECT 39.6 17.9 40.2 18.5 ;
+      RECT 7.4 17.9 8 18.5 ;
+      RECT 1.6 19.1 2.2 19.7 ;
+      RECT 7.4 19.1 8 19.7 ;
+      RECT 36.4 19.1 37 19.7 ;
+      RECT 39.6 19.1 40.2 19.7 ;
+      RECT 10.8 16.7 11.4 17.3 ;
+      RECT 14 16.7 14.6 17.3 ;
+      RECT 16.7 16.7 17.3 17.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+      RECT 26.6 26.7 27.2 27.3 ;
+      RECT 29.8 26.7 30.4 27.3 ;
+      RECT 29.8 -0.3 30.4 0.3 ;
+      RECT 33 -0.3 33.6 0.3 ;
+      RECT 36.2 -0.3 36.8 0.3 ;
+      RECT 39.4 -0.3 40 0.3 ;
+      RECT 27 10.5 27.6 11.1 ;
+      RECT 33.2 10.5 33.8 11.1 ;
+      RECT 27.2 2.5 27.8 3.1 ;
+      RECT 30.1 2.5 30.7 3.1 ;
+      RECT 33 2.5 33.6 3.1 ;
+      RECT 27.2 3.7 27.8 4.3 ;
+      RECT 30.1 3.7 30.7 4.3 ;
+      RECT 33 3.7 33.6 4.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 11 10.5 11.6 11.1 ;
+      RECT 14.2 10.5 14.8 11.1 ;
+      RECT 17.5 10.5 18.1 11.1 ;
+      RECT 10.8 2.5 11.4 3.1 ;
+      RECT 16.8 2.5 17.4 3.1 ;
+      RECT 36.6 10.5 37.2 11.1 ;
+      RECT 39.8 10.5 40.4 11.1 ;
+      RECT 36.4 2.5 37 3.1 ;
+      RECT 36.4 3.7 37 4.3 ;
+      RECT 36.4 4.9 37 5.5 ;
+      RECT 10.8 3.7 11.4 4.3 ;
+      RECT 16.8 3.7 17.4 4.3 ;
+      RECT 10.8 4.9 11.4 5.5 ;
+      RECT 16.8 4.9 17.4 5.5 ;
+      RECT 19.8 2.5 20.4 3.1 ;
+      RECT 23.3 2.5 23.9 3.1 ;
+      RECT 19.8 3.7 20.4 4.3 ;
+      RECT 23.3 3.7 23.9 4.3 ;
+      RECT 1.6 2.5 2.2 3.1 ;
+      RECT 4.5 2.5 5.1 3.1 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 1.6 3.7 2.2 4.3 ;
+      RECT 4.5 3.7 5.1 4.3 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 26.6 -0.3 27.2 0.3 ;
+      RECT 48.9 2.5 49.5 3.1 ;
+      RECT 45.4 3.7 46 4.3 ;
+      RECT 48.9 3.7 49.5 4.3 ;
+      RECT 58.6 -0.3 59.2 0.3 ;
+      RECT 61.8 -0.3 62.4 0.3 ;
+      RECT 65 -0.3 65.6 0.3 ;
+      RECT 68.2 -0.3 68.8 0.3 ;
+      RECT 71.4 -0.3 72 0.3 ;
+      RECT 74.6 -0.3 75.2 0.3 ;
+      RECT 52.6 12.5 53.2 13.1 ;
+      RECT 52.75 2.5 53.35 3.1 ;
+      RECT 52.75 3.7 53.35 4.3 ;
+      RECT 42.6 -0.3 43.2 0.3 ;
+      RECT 45.8 -0.3 46.4 0.3 ;
+      RECT 43.1 10.5 43.7 11.1 ;
+      RECT 55.8 2.5 56.4 3.1 ;
+      RECT 55.8 3.7 56.4 4.3 ;
+      RECT 49 -0.3 49.6 0.3 ;
+      RECT 42.4 2.5 43 3.1 ;
+      RECT 52.2 -0.3 52.8 0.3 ;
+      RECT 78.2 12.5 78.8 13.1 ;
+      RECT 78.35 2.5 78.95 3.1 ;
+      RECT 78.35 3.7 78.95 4.3 ;
+      RECT 42.4 3.7 43 4.3 ;
+      RECT 55.4 -0.3 56 0.3 ;
+      RECT 42.4 4.9 43 5.5 ;
+      RECT 81.4 2.5 82 3.1 ;
+      RECT 81.4 3.7 82 4.3 ;
+      RECT 77.8 -0.3 78.4 0.3 ;
+      RECT 58.6 10.5 59.2 11.1 ;
+      RECT 62.4 10.5 63 11.1 ;
+      RECT 70.2 10.5 70.8 11.1 ;
+      RECT 72.9 10.5 73.5 11.1 ;
+      RECT 59.1 3.1 59.7 3.7 ;
+      RECT 65.3 3.1 65.9 3.7 ;
+      RECT 68.2 3.1 68.8 3.7 ;
+      RECT 74.2 3.1 74.8 3.7 ;
+      RECT 81 -0.3 81.6 0.3 ;
+      RECT 45.4 2.5 46 3.1 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 1.2 9 2 9.8 ;
+      RECT 14 9 14.8 9.8 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 39.6 9 40.4 9.8 ;
+      RECT 30 11.7 30.8 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 65.2 5.9 66 6.7 ;
+      RECT 74.1 5.9 74.9 6.7 ;
+      RECT 65.2 14.7 66 15.5 ;
+      RECT 71 14.7 71.8 15.5 ;
+      RECT 62.2 23.6 63 24.4 ;
+      RECT 68.1 23.6 68.9 24.4 ;
+      RECT 74.1 23.6 74.9 24.4 ;
+      RECT 65.2 8.5 66 9.3 ;
+      RECT 78 11 78.8 11.8 ;
+      RECT 62 11.7 62.8 12.5 ;
+      RECT 33.2 11.7 34 12.5 ;
+      RECT 74.2 11.7 75 12.5 ;
+      RECT 23.1 11.7 23.9 12.5 ;
+      RECT 26.8 11.7 27.6 12.5 ;
+      RECT 69.8 11.7 70.6 12.5 ;
+      RECT 52.4 11 53.2 11.8 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 1.2 9 2 9.8 ;
+      RECT 14 9 14.8 9.8 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 39.6 9 40.4 9.8 ;
+      RECT 30 11.7 30.8 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 65.2 5.9 66 6.7 ;
+      RECT 74.1 5.9 74.9 6.7 ;
+      RECT 65.2 14.7 66 15.5 ;
+      RECT 71 14.7 71.8 15.5 ;
+      RECT 62.2 23.6 63 24.4 ;
+      RECT 68.1 23.6 68.9 24.4 ;
+      RECT 74.1 23.6 74.9 24.4 ;
+      RECT 65.2 8.5 66 9.3 ;
+      RECT 78 11 78.8 11.8 ;
+      RECT 62 11.7 62.8 12.5 ;
+      RECT 33.2 11.7 34 12.5 ;
+      RECT 74.2 11.7 75 12.5 ;
+      RECT 23.1 11.7 23.9 12.5 ;
+      RECT 26.8 11.7 27.6 12.5 ;
+      RECT 69.8 11.7 70.6 12.5 ;
+      RECT 52.4 11 53.2 11.8 ;
+    LAYER VIA2 SPACING 0.8 ;
+      RECT 1.2 16.3 2 17.1 ;
+      RECT 62 16.3 62.8 17.1 ;
+      RECT 33.2 13.1 34 13.9 ;
+      RECT 74.2 13.1 75 13.9 ;
+      RECT 23.1 9.9 23.9 10.7 ;
+      RECT 26.8 9.9 27.6 10.7 ;
+      RECT 69.8 9.9 70.6 10.7 ;
+      RECT 54 9.9 54.8 10.7 ;
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1.2 16.3 2 17.1 ;
+      RECT 62 16.3 62.8 17.1 ;
+      RECT 33.2 13.1 34 13.9 ;
+      RECT 74.2 13.1 75 13.9 ;
+      RECT 23.1 9.9 23.9 10.7 ;
+      RECT 26.8 9.9 27.6 10.7 ;
+      RECT 69.8 9.9 70.6 10.7 ;
+      RECT 54 9.9 54.8 10.7 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 1 1 1 4.9 2.8 4.9 2.8 1 ;
+      POLYGON 6.8 1 6.8 4.9 8.6 4.9 8.6 1 ;
+      POLYGON 22.7 1 22.7 4.9 24.5 4.9 24.5 1 ;
+      POLYGON 26.6 1 26.6 4.9 28.4 4.9 28.4 1 ;
+      POLYGON 32.4 1 32.4 4.9 34.2 4.9 34.2 1 ;
+      POLYGON 48.3 1 48.3 4.9 50.1 4.9 50.1 1 ;
+      POLYGON 52.15 1 52.15 4.9 53.95 4.9 53.95 1 ;
+      POLYGON 77.75 1 77.75 4.9 79.55 4.9 79.55 1 ;
+      POLYGON 10.2 1 10.2 6.1 12 6.1 12 1 ;
+      POLYGON 35.8 1 35.8 6.1 37.6 6.1 37.6 1 ;
+      POLYGON 73.5 1.9 73.5 7.3 75.5 7.3 75.5 1.9 ;
+      POLYGON 58.5 1 58.5 8.5 60.3 8.5 60.3 1 ;
+      POLYGON 67.5 1 67.5 8.5 69.5 8.5 69.5 1 ;
+      POLYGON 39 8.4 39 12.9 41 12.9 41 8.4 ;
+      POLYGON 16.6 9.9 16.6 12.9 18.7 12.9 18.7 9.9 ;
+      POLYGON 16.6 12.9 16.6 13.1 18.6 13.1 18.6 12.9 ;
+      POLYGON 26.2 8.4 26.2 13.1 28.2 13.1 28.2 8.4 ;
+      POLYGON 42.2 9.9 42.2 12.9 44.3 12.9 44.3 9.9 ;
+      POLYGON 42.2 12.9 42.2 13.1 44.2 13.1 44.2 12.9 ;
+      POLYGON 69.6 9.9 69.6 11.1 71.4 11.1 71.4 9.9 ;
+      POLYGON 69.2 11.1 69.2 13.1 71.4 13.1 71.4 11.1 ;
+      POLYGON 51.8 10 51.8 13.7 53.8 13.7 53.8 10 ;
+      POLYGON 77.4 10 77.4 13.7 79.4 13.7 79.4 10 ;
+      POLYGON 64.7 1.9 64.7 5.3 66.5 5.3 66.5 1.9 ;
+      POLYGON 64.6 5.3 64.6 9.9 66.6 9.9 66.6 5.3 ;
+      POLYGON 64.7 9.9 64.7 14.1 66.5 14.1 66.5 9.9 ;
+      POLYGON 64.6 14.1 64.6 16.1 66.6 16.1 66.6 14.1 ;
+      POLYGON 3.9 1.9 3.9 10 5.7 10 5.7 1.9 ;
+      POLYGON 3.8 10 3.8 13.1 5.8 13.1 5.8 10 ;
+      POLYGON 3.9 13.1 3.9 13.9 5.7 13.9 5.7 13.1 ;
+      POLYGON 3.9 13.9 3.9 14.9 8.6 14.9 8.6 13.9 ;
+      POLYGON 6.8 14.9 6.8 20.4 8.6 20.4 8.6 14.9 ;
+      POLYGON 13.4 13.9 13.4 14.9 21 14.9 21 13.9 ;
+      POLYGON 13.4 14.9 13.4 20.4 15.2 20.4 15.2 14.9 ;
+      POLYGON 19.2 14.9 19.2 20.4 21 20.4 21 14.9 ;
+      POLYGON 16.2 1.9 16.2 7.9 18 7.9 18 1.9 ;
+      POLYGON 19.2 1.9 19.2 7.9 21 7.9 21 1.9 ;
+      POLYGON 16.2 7.9 16.2 8.9 21 8.9 21 7.9 ;
+      POLYGON 20 8.9 20 9.9 21 9.9 21 8.9 ;
+      POLYGON 20 9.9 20 10.9 25.2 10.9 25.2 9.9 ;
+      POLYGON 22.5 10.9 22.5 13.1 24.5 13.1 24.5 10.9 ;
+      POLYGON 22.7 13.1 22.7 20.4 24.5 20.4 24.5 13.1 ;
+      POLYGON 29.5 1.9 29.5 10 31.3 10 31.3 1.9 ;
+      POLYGON 29.4 10 29.4 13.1 31.4 13.1 31.4 10 ;
+      POLYGON 29.5 13.1 29.5 13.9 31.3 13.9 31.3 13.1 ;
+      POLYGON 29.5 13.9 29.5 14.9 34.2 14.9 34.2 13.9 ;
+      POLYGON 32.4 14.9 32.4 20.4 34.2 20.4 34.2 14.9 ;
+      POLYGON 39 13.9 39 14.9 46.6 14.9 46.6 13.9 ;
+      POLYGON 39 14.9 39 20.4 40.8 20.4 40.8 14.9 ;
+      POLYGON 44.8 14.9 44.8 20.4 46.6 20.4 46.6 14.9 ;
+      POLYGON 55.2 1.9 55.2 10.3 57 10.3 57 1.9 ;
+      POLYGON 58 9.9 58 10.3 59.8 10.3 59.8 9.9 ;
+      POLYGON 55.2 10.3 55.2 11.2 59.8 11.2 59.8 10.3 ;
+      POLYGON 58 11.2 58 13.7 59.8 13.7 59.8 11.2 ;
+      POLYGON 55.2 11.2 55.2 22.4 57 22.4 57 11.2 ;
+      POLYGON 70.4 14.1 70.4 16.1 72.5 16.1 72.5 14.1 ;
+      POLYGON 70.5 16.1 70.5 23.3 72.5 23.3 72.5 16.1 ;
+      POLYGON 61.6 17 61.6 25 63.6 25 63.6 17 ;
+      POLYGON 67.5 17 67.5 25 69.5 25 69.5 17 ;
+      POLYGON 73.5 17 73.5 25 75.5 25 75.5 17 ;
+      POLYGON 1 15 1 26 2.8 26 2.8 15 ;
+      POLYGON 10.2 15 10.2 26 12 26 12 15 ;
+      POLYGON 16.1 15.9 16.1 26 17.9 26 17.9 15.9 ;
+      POLYGON 26.6 15 26.6 26 28.4 26 28.4 15 ;
+      POLYGON 35.8 15 35.8 26 37.6 26 37.6 15 ;
+      POLYGON 41.7 15.9 41.7 26 43.5 26 43.5 15.9 ;
+      POLYGON 52.15 18 52.15 26 53.95 26 53.95 18 ;
+      POLYGON 58.5 18.1 58.5 26 60.5 26 60.5 18.1 ;
+      POLYGON 64.7 18.1 64.7 26 66.5 26 66.5 18.1 ;
+      POLYGON 77.75 18 77.75 26 79.55 26 79.55 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 51.8 9.3 51.8 12.4 55.4 12.4 55.4 9.3 ;
+      POLYGON 64.6 5.3 64.6 5.8 66.6 5.8 66.6 5.3 ;
+      POLYGON 73.5 5.3 73.5 5.8 75.5 5.8 75.5 5.3 ;
+      POLYGON 64.6 5.8 64.6 6.1 75.5 6.1 75.5 5.8 ;
+      POLYGON 64.6 6.1 64.6 8.1 79.4 8.1 79.4 6.1 ;
+      POLYGON 64.6 8.1 64.6 9.9 66.6 9.9 66.6 8.1 ;
+      POLYGON 77.4 8.1 77.4 12.4 79.4 12.4 79.4 8.1 ;
+      POLYGON 22.5 9.3 22.5 13.1 24.5 13.1 24.5 9.3 ;
+      POLYGON 26.2 8.4 26.2 8.9 28.2 8.9 28.2 8.4 ;
+      POLYGON 39 8.4 39 8.9 41 8.9 41 8.4 ;
+      POLYGON 26.2 8.9 26.2 9.9 41 9.9 41 8.9 ;
+      POLYGON 39 9.9 39 10.4 41 10.4 41 9.9 ;
+      POLYGON 26.2 9.9 26.2 13.1 28.2 13.1 28.2 9.9 ;
+      POLYGON 69.2 9.3 69.2 13.1 71.2 13.1 71.2 9.3 ;
+      POLYGON 64.6 14.1 64.6 16.1 72.4 16.1 72.4 14.1 ;
+      POLYGON 3.8 11.1 3.8 13.1 5.8 13.1 5.8 11.1 ;
+      POLYGON 16.6 11.1 16.6 13.1 18.6 13.1 18.6 11.1 ;
+      POLYGON 4.3 13.1 4.3 19 5.3 19 5.3 13.1 ;
+      POLYGON 17.1 13.1 17.1 19 18.1 19 18.1 13.1 ;
+      POLYGON 4.3 19 4.3 20 18.1 20 18.1 19 ;
+      POLYGON 29.4 11.1 29.4 13.1 31.4 13.1 31.4 11.1 ;
+      POLYGON 42.2 11.1 42.2 13.1 44.2 13.1 44.2 11.1 ;
+      POLYGON 29.9 13.1 29.9 19 30.9 19 30.9 13.1 ;
+      POLYGON 42.7 13.1 42.7 19 43.7 19 43.7 13.1 ;
+      POLYGON 29.9 19 29.9 20 43.7 20 43.7 19 ;
+      POLYGON 61.6 23 61.6 25 75.5 25 75.5 23 ;
+    LAYER MET3 SPACING 1 ;
+      POLYGON 22.5 9.3 22.5 11.3 71.2 11.3 71.2 9.3 ;
+  END
+END FAX1
+
+MACRO TBUFX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN TBUFX1 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.7 2.5 2.5 10 ;
+        RECT 0.6 10 2.6 14.5 ;
+        RECT 0.7 14.5 2.5 20.9 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7.1 2.5 8.9 9.5 ;
+        RECT 7 9.5 9 13.7 ;
+        RECT 7.1 13.7 8.9 20.9 ;
+    END
+  END Y
+  PIN EN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.8 6 5.8 13.7 ;
+        RECT 10.2 9.5 12.2 13.7 ;
+      LAYER MET2 ;
+        RECT 10.2 9.5 12.2 11.5 ;
+        RECT 3.8 11.1 5.8 13.1 ;
+        RECT 4.3 13.1 5.3 14.6 ;
+        RECT 10.7 11.5 11.7 14.6 ;
+        RECT 4.3 14.6 11.7 15.6 ;
+    END
+  END EN
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 1.3 3.1 1.9 3.7 ;
+      RECT 1.3 19.7 1.9 20.3 ;
+      RECT 7.7 3.1 8.3 3.7 ;
+      RECT 7.7 19.7 8.3 20.3 ;
+      RECT 4.5 6.6 5.1 7.2 ;
+      RECT 4.5 15.6 5.1 16.2 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 11 12.5 11.6 13.1 ;
+      RECT 11.15 2.5 11.75 3.1 ;
+      RECT 11.15 3.7 11.75 4.3 ;
+      RECT 11.15 18.6 11.75 19.2 ;
+      RECT 11.15 19.8 11.75 20.4 ;
+      RECT 11.15 21 11.75 21.6 ;
+      RECT 14.2 2.5 14.8 3.1 ;
+      RECT 14.2 3.7 14.8 4.3 ;
+      RECT 14.2 18.6 14.8 19.2 ;
+      RECT 14.2 19.8 14.8 20.4 ;
+      RECT 14.2 21 14.8 21.6 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 10.8 10.1 11.6 10.9 ;
+      RECT 2.8 22.4 3.6 23.2 ;
+      RECT 14 15.6 14.8 16.4 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 10.8 10.1 11.6 10.9 ;
+      RECT 2.8 22.4 3.6 23.2 ;
+      RECT 14 15.6 14.8 16.4 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 10.55 1 10.55 4.9 12.35 4.9 12.35 1 ;
+      POLYGON 13.6 1.9 13.6 15 15.4 15 15.4 1.9 ;
+      POLYGON 13.4 15 13.4 17 15.4 17 15.4 15 ;
+      POLYGON 13.6 17 13.6 22.4 15.4 22.4 15.4 17 ;
+      POLYGON 3.8 14.9 3.8 21.8 5.8 21.8 5.8 14.9 ;
+      POLYGON 2.2 21.8 2.2 23.8 5.8 23.8 5.8 21.8 ;
+      POLYGON 10.55 18 10.55 26 12.35 26 12.35 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 13.4 15 13.4 17 15.4 17 15.4 15 ;
+      POLYGON 2.2 21.8 2.2 22.8 4.2 22.8 4.2 21.8 ;
+      POLYGON 13.9 17 13.9 22.8 14.9 22.8 14.9 17 ;
+      POLYGON 2.2 22.8 2.2 23.8 14.9 23.8 14.9 22.8 ;
+  END
+END TBUFX1
+
+MACRO TBUFX2
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN TBUFX2 0 0 ;
+  SIZE 16 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 16.9 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 16.9 1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 1.9 2.6 24.1 ;
+        RECT 7 1.9 9 24.1 ;
+      LAYER MET2 ;
+        RECT 0.6 5 2.6 5.5 ;
+        RECT 7 5 9 5.5 ;
+        RECT 0.6 5.5 9 6.5 ;
+        RECT 0.6 6.5 2.6 7 ;
+        RECT 7 6.5 9 7 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.8 1.9 5.8 24.1 ;
+    END
+  END Y
+  PIN EN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 10.2 9.5 12.2 13.7 ;
+    END
+  END EN
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 1.3 3.1 1.9 3.7 ;
+      RECT 1.3 19.7 1.9 20.3 ;
+      RECT 4.5 3.1 5.1 3.7 ;
+      RECT 4.5 19.7 5.1 20.3 ;
+      RECT 7.7 3.1 8.3 3.7 ;
+      RECT 7.7 19.7 8.3 20.3 ;
+      RECT 10.5 15.1 11.1 15.7 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 14.4 -0.3 15 0.3 ;
+      RECT 14.4 26.7 15 27.3 ;
+      RECT 11 12.5 11.6 13.1 ;
+      RECT 11.15 2.5 11.75 3.1 ;
+      RECT 11.15 3.7 11.75 4.3 ;
+      RECT 11.15 18.6 11.75 19.2 ;
+      RECT 11.15 19.8 11.75 20.4 ;
+      RECT 11.15 21 11.75 21.6 ;
+      RECT 14.2 2.5 14.8 3.1 ;
+      RECT 14.2 3.7 14.8 4.3 ;
+      RECT 14.2 18.6 14.8 19.2 ;
+      RECT 14.2 19.8 14.8 20.4 ;
+      RECT 14.2 21 14.8 21.6 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 1.2 5.6 2 6.4 ;
+      RECT 7.6 5.6 8.4 6.4 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 1.2 5.6 2 6.4 ;
+      RECT 7.6 5.6 8.4 6.4 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 10.55 1 10.55 4.9 12.35 4.9 12.35 1 ;
+      POLYGON 9.9 14.5 9.9 16 11.7 16 11.7 14.5 ;
+      POLYGON 13.6 1.9 13.6 16 15.4 16 15.4 1.9 ;
+      POLYGON 9.9 16 9.9 17.2 15.4 17.2 15.4 16 ;
+      POLYGON 13.6 17.2 13.6 22.4 15.4 22.4 15.4 17.2 ;
+      POLYGON 10.55 18 10.55 26 12.35 26 12.35 18 ;
+  END
+END TBUFX2
+
+MACRO TGX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN TGX1 0 0 ;
+  SIZE 12.8 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 13.7 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 13.7 1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.4 2.5 2.4 15.5 ;
+        RECT 0.4 15.5 2.6 17.5 ;
+        RECT 0.4 17.5 2.4 20.9 ;
+    END
+  END A
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 9.9 2.5 11.7 12.5 ;
+        RECT 9.9 12.5 12.2 14.5 ;
+        RECT 9.9 14.5 11.7 20.9 ;
+    END
+  END Y
+  PIN EN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.2 6 5.2 12.5 ;
+        RECT 3.2 12.5 5.8 13.7 ;
+        RECT 3.8 13.7 5.8 14.5 ;
+    END
+  END EN
+  PIN ENB
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 11.6 9 13.5 ;
+        RECT 6.8 13.5 9 13.6 ;
+        RECT 6.8 13.6 8.8 18.7 ;
+      LAYER MET2 ;
+        RECT 7 7.5 9 13.6 ;
+    END
+  END ENB
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 11.2 -0.3 11.8 0.3 ;
+      RECT 11.2 26.7 11.8 27.3 ;
+      RECT 1.1 3.1 1.7 3.7 ;
+      RECT 1.1 19.7 1.7 20.3 ;
+      RECT 10.5 3.1 11.1 3.7 ;
+      RECT 10.5 19.7 11.1 20.3 ;
+      RECT 3.9 6.6 4.5 7.2 ;
+      RECT 7.5 15.6 8.1 16.2 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 12.2 8.4 13 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 12.2 8.4 13 ;
+  END
+END TGX1
+
+MACRO MUX2X1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN MUX2X1 0 0 ;
+  SIZE 22.4 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 23.3 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 23.3 1 ;
+    END
+  END VSS
+  PIN A
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.5 2.5 2.3 4.3 ;
+        RECT 0.6 4.3 1.4 9.5 ;
+        RECT 0.6 9.5 2.6 13.7 ;
+        RECT 0.6 13.7 1.4 19.1 ;
+        RECT 0.5 19.1 2.3 20.9 ;
+    END
+  END A
+  PIN S
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 4.2 6 6.2 10 ;
+        RECT 3.8 10 6.2 13.7 ;
+        RECT 16.6 9.5 18.6 13.7 ;
+        RECT 10.2 12.2 12.2 18.5 ;
+      LAYER MET2 ;
+        RECT 16.6 9.5 18.6 11.5 ;
+        RECT 3.8 11.1 5.8 13.1 ;
+        RECT 4.3 13.1 5.3 14.1 ;
+        RECT 10.2 12.2 12.2 14.1 ;
+        RECT 17.1 11.5 18.1 14.1 ;
+        RECT 4.3 14.1 18.1 15.1 ;
+    END
+  END S
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7.1 2.5 8.9 10 ;
+        RECT 7 10 9 13.7 ;
+        RECT 7.1 13.7 8.9 20.9 ;
+      LAYER MET2 ;
+        RECT 7 6.8 9 12.9 ;
+    END
+  END Y
+  PIN B
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 13.5 2.5 15.3 9.5 ;
+        RECT 13.4 9.5 15.4 13.7 ;
+        RECT 13.5 13.7 15.3 20.9 ;
+    END
+  END B
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 20.8 -0.3 21.4 0.3 ;
+      RECT 20.8 26.7 21.4 27.3 ;
+      RECT 1.1 3.1 1.7 3.7 ;
+      RECT 1.1 19.7 1.7 20.3 ;
+      RECT 7.7 3.1 8.3 3.7 ;
+      RECT 7.7 19.7 8.3 20.3 ;
+      RECT 14.1 3.1 14.7 3.7 ;
+      RECT 14.1 19.7 14.7 20.3 ;
+      RECT 4.9 6.6 5.5 7.2 ;
+      RECT 4.9 15.6 5.5 16.2 ;
+      RECT 10.9 6.6 11.5 7.2 ;
+      RECT 10.9 15.6 11.5 16.2 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.8 -0.3 21.4 0.3 ;
+      RECT 20.8 26.7 21.4 27.3 ;
+      RECT 17.4 12.5 18 13.1 ;
+      RECT 17.55 2.5 18.15 3.1 ;
+      RECT 17.55 3.7 18.15 4.3 ;
+      RECT 17.55 18.6 18.15 19.2 ;
+      RECT 17.55 19.8 18.15 20.4 ;
+      RECT 17.55 21 18.15 21.6 ;
+      RECT 20.6 2.5 21.2 3.1 ;
+      RECT 20.6 3.7 21.2 4.3 ;
+      RECT 20.6 18.6 21.2 19.2 ;
+      RECT 20.6 19.8 21.2 20.4 ;
+      RECT 20.6 21 21.2 21.6 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 11.5 8.4 12.3 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 10.8 12.8 11.6 13.6 ;
+      RECT 17.2 10.1 18 10.9 ;
+      RECT 10.8 7.8 11.6 8.6 ;
+      RECT 2.8 16.8 3.6 17.6 ;
+      RECT 20.4 15.6 21.2 16.4 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 11.5 8.4 12.3 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 10.8 12.8 11.6 13.6 ;
+      RECT 17.2 10.1 18 10.9 ;
+      RECT 10.8 7.8 11.6 8.6 ;
+      RECT 2.8 16.8 3.6 17.6 ;
+      RECT 20.4 15.6 21.2 16.4 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 16.95 1 16.95 4.9 18.75 4.9 18.75 1 ;
+      POLYGON 10.2 6 10.2 9.4 12.2 9.4 12.2 6 ;
+      POLYGON 3.2 15 3.2 16.2 6.2 16.2 6.2 15 ;
+      POLYGON 2.2 16.2 2.2 18.2 6.2 18.2 6.2 16.2 ;
+      POLYGON 3.2 18.2 3.2 18.5 6.2 18.5 6.2 18.2 ;
+      POLYGON 20 1.9 20 15 21.8 15 21.8 1.9 ;
+      POLYGON 19.8 15 19.8 17 21.8 17 21.8 15 ;
+      POLYGON 20 17 20 22.4 21.8 22.4 21.8 17 ;
+      POLYGON 16.95 18 16.95 26 18.75 26 18.75 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 10.2 6.5 10.2 7.5 21.3 7.5 21.3 6.5 ;
+      POLYGON 10.2 7.5 10.2 9.2 12.2 9.2 12.2 7.5 ;
+      POLYGON 20.3 7.5 20.3 15 21.3 15 21.3 7.5 ;
+      POLYGON 19.8 15 19.8 17 21.8 17 21.8 15 ;
+      POLYGON 2.2 16.2 2.2 18.2 4.2 18.2 4.2 16.2 ;
+      POLYGON 2.7 18.2 2.7 22.5 3.7 22.5 3.7 18.2 ;
+      POLYGON 20.3 17 20.3 22.5 21.3 22.5 21.3 17 ;
+      POLYGON 2.7 22.5 2.7 23.5 21.3 23.5 21.3 22.5 ;
+  END
+END MUX2X1
+
+MACRO LATCHX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN LATCHX1 0 0 ;
+  SIZE 57.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 13.4 9.9 15.4 13.1 ;
+      LAYER MET2 ;
+        RECT 13.4 7 15.4 13.1 ;
+    END
+  END D
+  PIN EN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 10.2 9.9 12.2 13.1 ;
+        RECT 26.2 9.9 28.2 13.1 ;
+      LAYER MET2 ;
+        RECT 10.2 11.1 12.2 17.5 ;
+        RECT 26.2 11.1 28.2 17.5 ;
+      LAYER MET3 ;
+        RECT 10.2 15.5 28.2 17.5 ;
+    END
+  END EN
+  PIN ENB
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 10 2.6 13.7 ;
+    END
+  END ENB
+  PIN Q
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 55 9.9 57 13.7 ;
+        RECT 39.4 3.7 42.3 6.9 ;
+        RECT 39.4 6.9 43.8 7.9 ;
+        RECT 41.8 7.9 43.8 8.9 ;
+        RECT 42.2 8.9 43.2 10 ;
+        RECT 42.2 10 44.2 13.7 ;
+        RECT 42.2 13.7 43.2 18 ;
+        RECT 42.2 18 44.2 22.2 ;
+      LAYER MET2 ;
+        RECT 41.2 6.9 57 8.9 ;
+        RECT 55 8.9 57 13.1 ;
+    END
+  END Q
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 58.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 58.5 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 29.6 18.7 30.2 19.3 ;
+      RECT 34.1 18.7 34.7 19.3 ;
+      RECT 29.6 19.9 30.2 20.5 ;
+      RECT 34.1 19.9 34.7 20.5 ;
+      RECT 29.6 21.1 30.2 21.7 ;
+      RECT 34.1 21.1 34.7 21.7 ;
+      RECT 40 18.6 40.6 19.2 ;
+      RECT 40 19.8 40.6 20.4 ;
+      RECT 40 21 40.6 21.6 ;
+      RECT 45.8 18.6 46.4 19.2 ;
+      RECT 45.8 19.8 46.4 20.4 ;
+      RECT 45.8 21 46.4 21.6 ;
+      RECT 42.9 18.6 43.5 19.2 ;
+      RECT 42.9 19.8 43.5 20.4 ;
+      RECT 42.9 21 43.5 21.6 ;
+      RECT 49.6 18.6 50.2 19.2 ;
+      RECT 49.6 19.8 50.2 20.4 ;
+      RECT 49.6 21 50.2 21.6 ;
+      RECT 55.4 18.6 56 19.2 ;
+      RECT 55.4 19.8 56 20.4 ;
+      RECT 55.4 21 56 21.6 ;
+      RECT 52.5 18.6 53.1 19.2 ;
+      RECT 52.5 19.8 53.1 20.4 ;
+      RECT 52.5 21 53.1 21.6 ;
+      RECT 29.8 26.7 30.4 27.3 ;
+      RECT 33 26.7 33.6 27.3 ;
+      RECT 36.2 26.7 36.8 27.3 ;
+      RECT 39.4 26.7 40 27.3 ;
+      RECT 42.6 26.7 43.2 27.3 ;
+      RECT 45.8 26.7 46.4 27.3 ;
+      RECT 49 26.7 49.6 27.3 ;
+      RECT 52.2 26.7 52.8 27.3 ;
+      RECT 55.4 26.7 56 27.3 ;
+      RECT 18.1 18.7 18.7 19.3 ;
+      RECT 7.6 19.9 8.2 20.5 ;
+      RECT 10.6 19.9 11.2 20.5 ;
+      RECT 13.6 19.9 14.2 20.5 ;
+      RECT 18.1 19.9 18.7 20.5 ;
+      RECT 7.6 21.1 8.2 21.7 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 10.6 21.1 11.2 21.7 ;
+      RECT 13.6 21.1 14.2 21.7 ;
+      RECT 18.1 21.1 18.7 21.7 ;
+      RECT 23.6 18.7 24.2 19.3 ;
+      RECT 26.6 18.7 27.2 19.3 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 23.6 19.9 24.2 20.5 ;
+      RECT 26.6 19.9 27.2 20.5 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+      RECT 26.6 26.7 27.2 27.3 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 23.6 21.1 24.2 21.7 ;
+      RECT 26.6 21.1 27.2 21.7 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+      RECT 7.6 18.7 8.2 19.3 ;
+      RECT 10.6 18.7 11.2 19.3 ;
+      RECT 13.6 18.7 14.2 19.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 26.6 -0.3 27.2 0.3 ;
+      RECT 23.8 10.5 24.4 11.1 ;
+      RECT 27 10.5 27.6 11.1 ;
+      RECT 23.6 2.5 24.2 3.1 ;
+      RECT 23.6 3.7 24.2 4.3 ;
+      RECT 23.6 4.9 24.2 5.5 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 7.8 10.5 8.4 11.1 ;
+      RECT 11 10.5 11.6 11.1 ;
+      RECT 14.2 10.5 14.8 11.1 ;
+      RECT 7.6 2.5 8.2 3.1 ;
+      RECT 18.1 2.5 18.7 3.1 ;
+      RECT 7.6 3.7 8.2 4.3 ;
+      RECT 18.1 3.7 18.7 4.3 ;
+      RECT 7.6 4.9 8.2 5.5 ;
+      RECT 18.1 4.9 18.7 5.5 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 49.6 6.7 50.2 7.3 ;
+      RECT 55.4 2.5 56 3.1 ;
+      RECT 55.4 3.7 56 4.3 ;
+      RECT 55.4 4.9 56 5.5 ;
+      RECT 39.8 10.5 40.4 11.1 ;
+      RECT 46 10.5 46.6 11.1 ;
+      RECT 40 4.3 40.6 4.9 ;
+      RECT 40 5.5 40.6 6.1 ;
+      RECT 40 6.7 40.6 7.3 ;
+      RECT 45.8 2.5 46.4 3.1 ;
+      RECT 45.8 3.7 46.4 4.3 ;
+      RECT 45.8 4.9 46.4 5.5 ;
+      RECT 33 -0.3 33.6 0.3 ;
+      RECT 34.1 4.9 34.7 5.5 ;
+      RECT 30.2 10.5 30.8 11.1 ;
+      RECT 36.2 -0.3 36.8 0.3 ;
+      RECT 34.1 2.5 34.7 3.1 ;
+      RECT 29.8 -0.3 30.4 0.3 ;
+      RECT 34.1 3.7 34.7 4.3 ;
+      RECT 39.4 -0.3 40 0.3 ;
+      RECT 42.6 -0.3 43.2 0.3 ;
+      RECT 52.2 -0.3 52.8 0.3 ;
+      RECT 55.4 -0.3 56 0.3 ;
+      RECT 45.8 -0.3 46.4 0.3 ;
+      RECT 49 -0.3 49.6 0.3 ;
+      RECT 49.4 10.5 50 11.1 ;
+      RECT 55.6 10.5 56.2 11.1 ;
+      RECT 49.6 4.3 50.2 4.9 ;
+      RECT 49.6 5.5 50.2 6.1 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 14 11.7 14.8 12.5 ;
+      RECT 4 11.7 4.8 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 23.6 11.7 24.4 12.5 ;
+      RECT 10.8 11.7 11.6 12.5 ;
+      RECT 26.8 11.7 27.6 12.5 ;
+      RECT 17.3 11.7 18.1 12.5 ;
+      RECT 30 11.7 30.8 12.5 ;
+      RECT 39.6 11.7 40.4 12.5 ;
+      RECT 33.3 11.7 34.1 12.5 ;
+      RECT 49.2 11.7 50 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 52.2 11.7 53 12.5 ;
+      RECT 42.4 7.5 43.2 8.3 ;
+      RECT 55.6 11.7 56.4 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 14 11.7 14.8 12.5 ;
+      RECT 4 11.7 4.8 12.5 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 23.6 11.7 24.4 12.5 ;
+      RECT 10.8 11.7 11.6 12.5 ;
+      RECT 26.8 11.7 27.6 12.5 ;
+      RECT 17.3 11.7 18.1 12.5 ;
+      RECT 30 11.7 30.8 12.5 ;
+      RECT 39.6 11.7 40.4 12.5 ;
+      RECT 33.3 11.7 34.1 12.5 ;
+      RECT 49.2 11.7 50 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 52.2 11.7 53 12.5 ;
+      RECT 42.4 7.5 43.2 8.3 ;
+      RECT 55.6 11.7 56.4 12.5 ;
+    LAYER VIA2 SPACING 0.8 ;
+      RECT 4 13.1 4.8 13.9 ;
+      RECT 7.6 13.1 8.4 13.9 ;
+      RECT 23.6 13.1 24.4 13.9 ;
+      RECT 10.8 16.1 11.6 16.9 ;
+      RECT 26.8 16.1 27.6 16.9 ;
+      RECT 17.3 19.1 18.1 19.9 ;
+      RECT 30 19.1 30.8 19.9 ;
+      RECT 39.6 19.1 40.4 19.9 ;
+      RECT 33.3 22.1 34.1 22.9 ;
+      RECT 49.2 22.1 50 22.9 ;
+      RECT 46 25.1 46.8 25.9 ;
+      RECT 52.2 25.1 53 25.9 ;
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 4 13.1 4.8 13.9 ;
+      RECT 7.6 13.1 8.4 13.9 ;
+      RECT 23.6 13.1 24.4 13.9 ;
+      RECT 10.8 16.1 11.6 16.9 ;
+      RECT 26.8 16.1 27.6 16.9 ;
+      RECT 17.3 19.1 18.1 19.9 ;
+      RECT 30 19.1 30.8 19.9 ;
+      RECT 39.6 19.1 40.4 19.9 ;
+      RECT 33.3 22.1 34.1 22.9 ;
+      RECT 49.2 22.1 50 22.9 ;
+      RECT 46 25.1 46.8 25.9 ;
+      RECT 52.2 25.1 53 25.9 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 7 1 7 6.1 8.8 6.1 8.8 1 ;
+      POLYGON 23 1 23 6.1 24.8 6.1 24.8 1 ;
+      POLYGON 45.2 1 45.2 6.1 47 6.1 47 1 ;
+      POLYGON 54.8 1 54.8 6.1 56.6 6.1 56.6 1 ;
+      POLYGON 7 9.9 7 13.1 9 13.1 9 9.9 ;
+      POLYGON 23 9.9 23 13.1 25 13.1 25 9.9 ;
+      POLYGON 29.4 9.9 29.4 13.1 31.4 13.1 31.4 9.9 ;
+      POLYGON 39 9.9 39 13.7 41 13.7 41 9.9 ;
+      POLYGON 45.4 9.9 45.4 13.7 47.4 13.7 47.4 9.9 ;
+      POLYGON 48.6 9.9 48.6 13.7 50.6 13.7 50.6 9.9 ;
+      POLYGON 49 3.7 49 6.9 51.9 6.9 51.9 3.7 ;
+      POLYGON 49 6.9 49 7.9 52.8 7.9 52.8 6.9 ;
+      POLYGON 51.8 7.9 51.8 10 52.8 10 52.8 7.9 ;
+      POLYGON 51.8 10 51.8 11.1 53.8 11.1 53.8 10 ;
+      POLYGON 51.6 11.1 51.6 13.1 53.8 13.1 53.8 11.1 ;
+      POLYGON 51.8 13.1 51.8 13.7 53.8 13.7 53.8 13.1 ;
+      POLYGON 51.8 13.7 51.8 18 52.8 18 52.8 13.7 ;
+      POLYGON 51.8 18 51.8 22.2 53.8 22.2 53.8 18 ;
+      POLYGON 17.5 1.9 17.5 10 19.3 10 19.3 1.9 ;
+      POLYGON 16.8 10 16.8 11.1 19.3 11.1 19.3 10 ;
+      POLYGON 16.7 11.1 16.7 13.1 19.3 13.1 19.3 11.1 ;
+      POLYGON 17.5 13.1 17.5 13.9 19.3 13.9 19.3 13.1 ;
+      POLYGON 10 13.9 10 14.9 19.3 14.9 19.3 13.9 ;
+      POLYGON 10 14.9 10 22.3 11.8 22.3 11.8 14.9 ;
+      POLYGON 17.5 14.9 17.5 22.3 19.3 22.3 19.3 14.9 ;
+      POLYGON 33.5 1.9 33.5 10 35.3 10 35.3 1.9 ;
+      POLYGON 32.8 10 32.8 11.1 35.3 11.1 35.3 10 ;
+      POLYGON 32.7 11.1 32.7 13.1 35.3 13.1 35.3 11.1 ;
+      POLYGON 33.5 13.1 33.5 13.9 35.3 13.9 35.3 13.1 ;
+      POLYGON 26 13.9 26 14.9 35.3 14.9 35.3 13.9 ;
+      POLYGON 26 14.9 26 22.3 27.8 22.3 27.8 14.9 ;
+      POLYGON 33.5 14.9 33.5 22.3 35.3 22.3 35.3 14.9 ;
+      POLYGON 4 1.9 4 11.1 5.8 11.1 5.8 1.9 ;
+      POLYGON 3.4 11.1 3.4 13.1 5.8 13.1 5.8 11.1 ;
+      POLYGON 4 13.1 4 22.4 5.8 22.4 5.8 13.1 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+      POLYGON 7 18 7 26 8.8 26 8.8 18 ;
+      POLYGON 12.9 18 12.9 26 14.9 26 14.9 18 ;
+      POLYGON 23 18 23 26 24.8 26 24.8 18 ;
+      POLYGON 28.9 18 28.9 26 30.9 26 30.9 18 ;
+      POLYGON 39.4 18 39.4 26 41.2 26 41.2 18 ;
+      POLYGON 45.2 18 45.2 26 47 26 47 18 ;
+      POLYGON 49 18 49 26 50.8 26 50.8 18 ;
+      POLYGON 54.8 18 54.8 26 56.6 26 56.6 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 3.4 11.1 3.4 14.5 5.4 14.5 5.4 11.1 ;
+      POLYGON 7 11.1 7 14.5 9 14.5 9 11.1 ;
+      POLYGON 23 11.1 23 14.5 25 14.5 25 11.1 ;
+      POLYGON 16.7 11.1 16.7 20.5 18.7 20.5 18.7 11.1 ;
+      POLYGON 29.4 11.1 29.4 20.5 31.4 20.5 31.4 11.1 ;
+      POLYGON 39 11.1 39 20.5 41 20.5 41 11.1 ;
+      POLYGON 32.7 11.1 32.7 23.5 34.7 23.5 34.7 11.1 ;
+      POLYGON 48.6 11.1 48.6 23.5 50.6 23.5 50.6 11.1 ;
+      POLYGON 45.4 11.1 45.4 26.5 47.4 26.5 47.4 11.1 ;
+      POLYGON 51.6 11.1 51.6 26.5 53.6 26.5 53.6 11.1 ;
+    LAYER MET3 SPACING 1 ;
+      POLYGON 3.4 12.5 3.4 14.5 25 14.5 25 12.5 ;
+      POLYGON 16.7 18.5 16.7 20.5 41 20.5 41 18.5 ;
+      POLYGON 32.7 21.5 32.7 23.5 50.6 23.5 50.6 21.5 ;
+      POLYGON 45.4 24.5 45.4 26.5 54.6 26.5 54.6 24.5 ;
+  END
+END LATCHX1
+
+MACRO LATCHSRX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN LATCHSRX1 0 0 ;
+  SIZE 57.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 13.1 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END D
+  PIN EN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 3.8 9.9 5.8 13.1 ;
+        RECT 23 9.9 25 13.7 ;
+      LAYER MET2 ;
+        RECT 3.8 11.1 5.8 14.5 ;
+        RECT 23 11.1 25 14.5 ;
+      LAYER MET3 ;
+        RECT 3.8 12.5 25 14.5 ;
+    END
+  END EN
+  PIN SB
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 26.2 9.9 28.2 14.5 ;
+    END
+  END SB
+  PIN RB
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 13.1 ;
+        RECT 42.2 9.9 44.2 13.1 ;
+      LAYER MET2 ;
+        RECT 0.6 11.1 2.6 17.5 ;
+        RECT 42.2 11.1 44.2 17.5 ;
+      LAYER MET3 ;
+        RECT 0.6 15.5 44.2 17.5 ;
+    END
+  END RB
+  PIN Q
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 45.4 9.9 47.4 13.1 ;
+        RECT 36.7 1.9 38.5 10 ;
+        RECT 36 10 38.5 11.1 ;
+        RECT 35.9 11.1 38.5 13.1 ;
+        RECT 36.7 13.1 38.5 13.9 ;
+        RECT 29.2 13.9 38.5 14.9 ;
+        RECT 29.2 14.9 31 22.3 ;
+        RECT 36.7 14.9 38.5 22.3 ;
+      LAYER MET2 ;
+        RECT 35.9 11.1 37.9 23.5 ;
+        RECT 45.4 11.1 47.4 23.5 ;
+      LAYER MET3 ;
+        RECT 35.9 21.5 47.4 23.5 ;
+    END
+  END Q
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 58.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 58.5 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 29.8 18.7 30.4 19.3 ;
+      RECT 32.8 18.7 33.4 19.3 ;
+      RECT 37.3 18.7 37.9 19.3 ;
+      RECT 29.8 19.9 30.4 20.5 ;
+      RECT 32.8 19.9 33.4 20.5 ;
+      RECT 37.3 19.9 37.9 20.5 ;
+      RECT 29.8 21.1 30.4 21.7 ;
+      RECT 32.8 21.1 33.4 21.7 ;
+      RECT 37.3 21.1 37.9 21.7 ;
+      RECT 42.8 18.7 43.4 19.3 ;
+      RECT 45.8 18.7 46.4 19.3 ;
+      RECT 48.8 18.7 49.4 19.3 ;
+      RECT 53.3 18.7 53.9 19.3 ;
+      RECT 42.8 19.9 43.4 20.5 ;
+      RECT 45.8 19.9 46.4 20.5 ;
+      RECT 48.8 19.9 49.4 20.5 ;
+      RECT 53.3 19.9 53.9 20.5 ;
+      RECT 42.8 21.1 43.4 21.7 ;
+      RECT 45.8 21.1 46.4 21.7 ;
+      RECT 48.8 21.1 49.4 21.7 ;
+      RECT 53.3 21.1 53.9 21.7 ;
+      RECT 29.8 26.7 30.4 27.3 ;
+      RECT 33 26.7 33.6 27.3 ;
+      RECT 36.2 26.7 36.8 27.3 ;
+      RECT 39.4 26.7 40 27.3 ;
+      RECT 42.6 26.7 43.2 27.3 ;
+      RECT 45.8 26.7 46.4 27.3 ;
+      RECT 49 26.7 49.6 27.3 ;
+      RECT 52.2 26.7 52.8 27.3 ;
+      RECT 55.4 26.7 56 27.3 ;
+      RECT 7.2 19.9 7.8 20.5 ;
+      RECT 11.7 19.9 12.3 20.5 ;
+      RECT 1.2 21.1 1.8 21.7 ;
+      RECT 4.2 21.1 4.8 21.7 ;
+      RECT 7.2 21.1 7.8 21.7 ;
+      RECT 11.7 21.1 12.3 21.7 ;
+      RECT 17.6 18.6 18.2 19.2 ;
+      RECT 17.6 19.8 18.2 20.4 ;
+      RECT 17.6 21 18.2 21.6 ;
+      RECT 23.4 18.6 24 19.2 ;
+      RECT 23.4 19.8 24 20.4 ;
+      RECT 23.4 21 24 21.6 ;
+      RECT 20.5 18.6 21.1 19.2 ;
+      RECT 20.5 19.8 21.1 20.4 ;
+      RECT 20.5 21 21.1 21.6 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+      RECT 26.6 26.7 27.2 27.3 ;
+      RECT 26.8 18.7 27.4 19.3 ;
+      RECT 1.2 18.7 1.8 19.3 ;
+      RECT 4.2 18.7 4.8 19.3 ;
+      RECT 7.2 18.7 7.8 19.3 ;
+      RECT 26.8 19.9 27.4 20.5 ;
+      RECT 11.7 18.7 12.3 19.3 ;
+      RECT 1.2 19.9 1.8 20.5 ;
+      RECT 4.2 19.9 4.8 20.5 ;
+      RECT 26.8 21.1 27.4 21.7 ;
+      RECT 17.6 6.7 18.2 7.3 ;
+      RECT 23.4 2.5 24 3.1 ;
+      RECT 23.4 3.7 24 4.3 ;
+      RECT 23.4 4.9 24 5.5 ;
+      RECT 11.7 4.9 12.3 5.5 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 4.6 10.5 5.2 11.1 ;
+      RECT 7.8 10.5 8.4 11.1 ;
+      RECT 1.2 2.5 1.8 3.1 ;
+      RECT 26.6 -0.3 27.2 0.3 ;
+      RECT 27 10.5 27.6 11.1 ;
+      RECT 26.8 2.5 27.4 3.1 ;
+      RECT 26.8 3.7 27.4 4.3 ;
+      RECT 26.8 4.9 27.4 5.5 ;
+      RECT 11.7 2.5 12.3 3.1 ;
+      RECT 1.2 3.7 1.8 4.3 ;
+      RECT 11.7 3.7 12.3 4.3 ;
+      RECT 1.2 4.9 1.8 5.5 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 17.4 10.5 18 11.1 ;
+      RECT 23.6 10.5 24.2 11.1 ;
+      RECT 17.6 4.3 18.2 4.9 ;
+      RECT 17.6 5.5 18.2 6.1 ;
+      RECT 42.6 -0.3 43.2 0.3 ;
+      RECT 45.8 -0.3 46.4 0.3 ;
+      RECT 49 -0.3 49.6 0.3 ;
+      RECT 52.2 -0.3 52.8 0.3 ;
+      RECT 55.4 -0.3 56 0.3 ;
+      RECT 43 10.5 43.6 11.1 ;
+      RECT 46.2 10.5 46.8 11.1 ;
+      RECT 49.4 10.5 50 11.1 ;
+      RECT 42.8 2.5 43.4 3.1 ;
+      RECT 53.3 2.5 53.9 3.1 ;
+      RECT 42.8 3.7 43.4 4.3 ;
+      RECT 53.3 3.7 53.9 4.3 ;
+      RECT 42.8 4.9 43.4 5.5 ;
+      RECT 53.3 4.9 53.9 5.5 ;
+      RECT 36.2 -0.3 36.8 0.3 ;
+      RECT 37.3 3.7 37.9 4.3 ;
+      RECT 29.8 -0.3 30.4 0.3 ;
+      RECT 37.3 4.9 37.9 5.5 ;
+      RECT 30.2 10.5 30.8 11.1 ;
+      RECT 33.4 10.5 34 11.1 ;
+      RECT 33 -0.3 33.6 0.3 ;
+      RECT 37.3 2.5 37.9 3.1 ;
+      RECT 39.4 -0.3 40 0.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 23.6 11.7 24.4 12.5 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 10.9 11.7 11.7 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+      RECT 33.2 11.7 34 12.5 ;
+      RECT 36.5 11.7 37.3 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 30 11.7 30.8 12.5 ;
+      RECT 52.5 11.7 53.3 12.5 ;
+      RECT 20 7.6 20.8 8.4 ;
+      RECT 49.2 11.7 50 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 23.6 11.7 24.4 12.5 ;
+      RECT 1.2 11.7 2 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 10.9 11.7 11.7 12.5 ;
+      RECT 17.2 11.7 18 12.5 ;
+      RECT 33.2 11.7 34 12.5 ;
+      RECT 36.5 11.7 37.3 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 30 11.7 30.8 12.5 ;
+      RECT 52.5 11.7 53.3 12.5 ;
+      RECT 20 7.6 20.8 8.4 ;
+      RECT 49.2 11.7 50 12.5 ;
+    LAYER VIA2 SPACING 0.8 ;
+      RECT 4.4 13.1 5.2 13.9 ;
+      RECT 23.6 13.1 24.4 13.9 ;
+      RECT 1.2 16.1 2 16.9 ;
+      RECT 42.8 16.1 43.6 16.9 ;
+      RECT 10.9 19.1 11.7 19.9 ;
+      RECT 17.2 19.1 18 19.9 ;
+      RECT 33.2 19.1 34 19.9 ;
+      RECT 36.5 22.1 37.3 22.9 ;
+      RECT 46 22.1 46.8 22.9 ;
+      RECT 30 25.1 30.8 25.9 ;
+      RECT 52.5 25.1 53.3 25.9 ;
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 4.4 13.1 5.2 13.9 ;
+      RECT 23.6 13.1 24.4 13.9 ;
+      RECT 1.2 16.1 2 16.9 ;
+      RECT 42.8 16.1 43.6 16.9 ;
+      RECT 10.9 19.1 11.7 19.9 ;
+      RECT 17.2 19.1 18 19.9 ;
+      RECT 33.2 19.1 34 19.9 ;
+      RECT 36.5 22.1 37.3 22.9 ;
+      RECT 46 22.1 46.8 22.9 ;
+      RECT 30 25.1 30.8 25.9 ;
+      RECT 52.5 25.1 53.3 25.9 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.6 1 0.6 6.1 2.4 6.1 2.4 1 ;
+      POLYGON 22.8 1 22.8 6.1 24.6 6.1 24.6 1 ;
+      POLYGON 26.2 1 26.2 6.1 28 6.1 28 1 ;
+      POLYGON 42.2 1 42.2 6.1 44 6.1 44 1 ;
+      POLYGON 29.4 9.9 29.4 13.1 31.4 13.1 31.4 9.9 ;
+      POLYGON 32.6 9.9 32.6 13.1 34.6 13.1 34.6 9.9 ;
+      POLYGON 48.6 9.9 48.6 13.1 50.6 13.1 50.6 9.9 ;
+      POLYGON 16.6 9.9 16.6 13.7 18.6 13.7 18.6 9.9 ;
+      POLYGON 17 3.7 17 6.9 19.9 6.9 19.9 3.7 ;
+      POLYGON 17 6.9 17 7 20.8 7 20.8 6.9 ;
+      POLYGON 17 7 17 7.9 21.4 7.9 21.4 7 ;
+      POLYGON 19.4 7.9 19.4 9.2 21.4 9.2 21.4 7.9 ;
+      POLYGON 19.8 9.2 19.8 10 20.8 10 20.8 9.2 ;
+      POLYGON 19.8 10 19.8 13.7 21.8 13.7 21.8 10 ;
+      POLYGON 19.8 13.7 19.8 18 20.8 18 20.8 13.7 ;
+      POLYGON 19.8 18 19.8 22.2 21.8 22.2 21.8 18 ;
+      POLYGON 11.1 1.9 11.1 10 12.9 10 12.9 1.9 ;
+      POLYGON 10.4 10 10.4 11.1 12.9 11.1 12.9 10 ;
+      POLYGON 10.3 11.1 10.3 13.1 12.9 13.1 12.9 11.1 ;
+      POLYGON 11.1 13.1 11.1 13.9 12.9 13.9 12.9 13.1 ;
+      POLYGON 3.6 13.9 3.6 14.9 12.9 14.9 12.9 13.9 ;
+      POLYGON 3.6 14.9 3.6 22.3 5.4 22.3 5.4 14.9 ;
+      POLYGON 11.1 14.9 11.1 22.3 12.9 22.3 12.9 14.9 ;
+      POLYGON 52.7 1.9 52.7 10 54.5 10 54.5 1.9 ;
+      POLYGON 52 10 52 11.1 54.5 11.1 54.5 10 ;
+      POLYGON 51.9 11.1 51.9 13.1 54.5 13.1 54.5 11.1 ;
+      POLYGON 52.7 13.1 52.7 13.9 54.5 13.9 54.5 13.1 ;
+      POLYGON 45.2 13.9 45.2 14.9 54.5 14.9 54.5 13.9 ;
+      POLYGON 45.2 14.9 45.2 22.3 47 22.3 47 14.9 ;
+      POLYGON 52.7 14.9 52.7 22.3 54.5 22.3 54.5 14.9 ;
+      POLYGON 0.6 18 0.6 26 2.4 26 2.4 18 ;
+      POLYGON 6.5 18 6.5 26 8.5 26 8.5 18 ;
+      POLYGON 17 18 17 26 18.8 26 18.8 18 ;
+      POLYGON 22.8 18 22.8 26 24.6 26 24.6 18 ;
+      POLYGON 26.2 18 26.2 26 28 26 28 18 ;
+      POLYGON 32.1 18 32.1 26 34.1 26 34.1 18 ;
+      POLYGON 42.2 18 42.2 26 44 26 44 18 ;
+      POLYGON 48.1 18 48.1 26 50.1 26 50.1 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 19.4 7 19.4 9 50.6 9 50.6 7 ;
+      POLYGON 48.6 9 48.6 13.1 50.6 13.1 50.6 9 ;
+      POLYGON 10.3 11.1 10.3 20.5 12.3 20.5 12.3 11.1 ;
+      POLYGON 16.6 11.1 16.6 20.5 18.6 20.5 18.6 11.1 ;
+      POLYGON 32.6 11.1 32.6 20.5 34.6 20.5 34.6 11.1 ;
+      POLYGON 29.4 11.1 29.4 26.5 31.4 26.5 31.4 11.1 ;
+      POLYGON 51.9 11.1 51.9 26.5 53.9 26.5 53.9 11.1 ;
+    LAYER MET3 SPACING 1 ;
+      POLYGON 10.3 18.5 10.3 20.5 34.6 20.5 34.6 18.5 ;
+      POLYGON 29.4 24.5 29.4 26.5 53.9 26.5 53.9 24.5 ;
+  END
+END LATCHSRX1
+
+MACRO LATCHNAND1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN LATCHNAND1 0 0 ;
+  SIZE 35.2 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 9.9 2.6 14.5 ;
+    END
+  END D
+  PIN EN
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 6.6 9.9 8.8 14.5 ;
+      LAYER MET2 ;
+        RECT 6.8 11.1 8.8 14.5 ;
+      LAYER MET3 ;
+        RECT 6.8 12.5 8.8 14.5 ;
+    END
+  END EN
+  PIN Q
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 32 9.9 34 13.7 ;
+        RECT 16.4 3.7 19.3 6.9 ;
+        RECT 16.4 6.9 20.2 7.9 ;
+        RECT 19.2 7.9 20.2 10 ;
+        RECT 19.2 10 21.2 14.5 ;
+        RECT 19.2 14.5 20.2 18 ;
+        RECT 19.2 18 21.2 22.2 ;
+      LAYER MET2 ;
+        RECT 19.2 11.1 21.2 23.5 ;
+        RECT 32 11.1 34 23.5 ;
+      LAYER MET3 ;
+        RECT 19.2 21.5 34 23.5 ;
+    END
+  END Q
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 36.1 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 36.1 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 10.5 2 11.1 ;
+      RECT 7.6 10.5 8.2 11.1 ;
+      RECT 1.6 4.3 2.2 4.9 ;
+      RECT 1.6 5.5 2.2 6.1 ;
+      RECT 1.6 6.7 2.2 7.3 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 7.4 4.9 8 5.5 ;
+      RECT 1.6 18.6 2.2 19.2 ;
+      RECT 1.6 19.8 2.2 20.4 ;
+      RECT 1.6 21 2.2 21.6 ;
+      RECT 7.4 18.6 8 19.2 ;
+      RECT 7.4 19.8 8 20.4 ;
+      RECT 7.4 21 8 21.6 ;
+      RECT 4.5 18.6 5.1 19.2 ;
+      RECT 4.5 19.8 5.1 20.4 ;
+      RECT 4.5 21 5.1 21.6 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 13.4 10.5 14 11.1 ;
+      RECT 13.2 4.3 13.8 4.9 ;
+      RECT 13.2 5.5 13.8 6.1 ;
+      RECT 13.2 6.7 13.8 7.3 ;
+      RECT 7.4 2.5 8 3.1 ;
+      RECT 7.4 3.7 8 4.3 ;
+      RECT 7.4 4.9 8 5.5 ;
+      RECT 13.2 18.6 13.8 19.2 ;
+      RECT 13.2 19.8 13.8 20.4 ;
+      RECT 13.2 21 13.8 21.6 ;
+      RECT 7.4 18.6 8 19.2 ;
+      RECT 7.4 19.8 8 20.4 ;
+      RECT 7.4 21 8 21.6 ;
+      RECT 10.3 18.6 10.9 19.2 ;
+      RECT 10.3 19.8 10.9 20.4 ;
+      RECT 10.3 21 10.9 21.6 ;
+      RECT 26.6 -0.3 27.2 0.3 ;
+      RECT 29.8 -0.3 30.4 0.3 ;
+      RECT 33 -0.3 33.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 16.8 10.5 17.4 11.1 ;
+      RECT 23 10.5 23.6 11.1 ;
+      RECT 17 4.3 17.6 4.9 ;
+      RECT 17 5.5 17.6 6.1 ;
+      RECT 17 6.7 17.6 7.3 ;
+      RECT 22.8 2.5 23.4 3.1 ;
+      RECT 22.8 3.7 23.4 4.3 ;
+      RECT 22.8 4.9 23.4 5.5 ;
+      RECT 17 18.6 17.6 19.2 ;
+      RECT 17 19.8 17.6 20.4 ;
+      RECT 17 21 17.6 21.6 ;
+      RECT 22.8 18.6 23.4 19.2 ;
+      RECT 22.8 19.8 23.4 20.4 ;
+      RECT 22.8 21 23.4 21.6 ;
+      RECT 19.9 18.6 20.5 19.2 ;
+      RECT 19.9 19.8 20.5 20.4 ;
+      RECT 19.9 21 20.5 21.6 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 26.4 10.5 27 11.1 ;
+      RECT 32.6 10.5 33.2 11.1 ;
+      RECT 26.6 4.3 27.2 4.9 ;
+      RECT 26.6 5.5 27.2 6.1 ;
+      RECT 26.6 6.7 27.2 7.3 ;
+      RECT 32.4 2.5 33 3.1 ;
+      RECT 32.4 3.7 33 4.3 ;
+      RECT 32.4 4.9 33 5.5 ;
+      RECT 26.6 18.6 27.2 19.2 ;
+      RECT 26.6 19.8 27.2 20.4 ;
+      RECT 26.6 21 27.2 21.6 ;
+      RECT 32.4 18.6 33 19.2 ;
+      RECT 32.4 19.8 33 20.4 ;
+      RECT 32.4 21 33 21.6 ;
+      RECT 29.5 18.6 30.1 19.2 ;
+      RECT 29.5 19.8 30.1 20.4 ;
+      RECT 29.5 21 30.1 21.6 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+      RECT 26.6 26.7 27.2 27.3 ;
+      RECT 29.8 26.7 30.4 27.3 ;
+      RECT 33 26.7 33.6 27.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.4 11.7 8.2 12.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 13.4 11.7 14.2 12.5 ;
+      RECT 16.6 11.7 17.4 12.5 ;
+      RECT 10.4 11.7 11.2 12.5 ;
+      RECT 26.2 11.7 27 12.5 ;
+      RECT 19.8 11.7 20.6 12.5 ;
+      RECT 32.6 11.7 33.4 12.5 ;
+      RECT 23 11.7 23.8 12.5 ;
+      RECT 29.4 11.7 30.2 12.5 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.4 11.7 8.2 12.5 ;
+      RECT 4.4 11.7 5.2 12.5 ;
+      RECT 13.4 11.7 14.2 12.5 ;
+      RECT 16.6 11.7 17.4 12.5 ;
+      RECT 10.4 11.7 11.2 12.5 ;
+      RECT 26.2 11.7 27 12.5 ;
+      RECT 19.8 11.7 20.6 12.5 ;
+      RECT 32.6 11.7 33.4 12.5 ;
+      RECT 23 11.7 23.8 12.5 ;
+      RECT 29.4 11.7 30.2 12.5 ;
+    LAYER VIA2 SPACING 0.8 ;
+      RECT 7.4 13.1 8.2 13.9 ;
+      RECT 4.4 16.1 5.2 16.9 ;
+      RECT 13.4 16.1 14.2 16.9 ;
+      RECT 16.6 16.1 17.4 16.9 ;
+      RECT 10.4 19.1 11.2 19.9 ;
+      RECT 26.2 19.1 27 19.9 ;
+      RECT 19.8 22.1 20.6 22.9 ;
+      RECT 32.6 22.1 33.4 22.9 ;
+      RECT 23 25.1 23.8 25.9 ;
+      RECT 29.4 25.1 30.2 25.9 ;
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 7.4 13.1 8.2 13.9 ;
+      RECT 4.4 16.1 5.2 16.9 ;
+      RECT 13.4 16.1 14.2 16.9 ;
+      RECT 16.6 16.1 17.4 16.9 ;
+      RECT 10.4 19.1 11.2 19.9 ;
+      RECT 26.2 19.1 27 19.9 ;
+      RECT 19.8 22.1 20.6 22.9 ;
+      RECT 32.6 22.1 33.4 22.9 ;
+      RECT 23 25.1 23.8 25.9 ;
+      RECT 29.4 25.1 30.2 25.9 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 6.8 1 6.8 6.1 8.6 6.1 8.6 1 ;
+      POLYGON 22.2 1 22.2 6.1 24 6.1 24 1 ;
+      POLYGON 31.8 1 31.8 6.1 33.6 6.1 33.6 1 ;
+      POLYGON 12.8 9.9 12.8 13.7 14.8 13.7 14.8 9.9 ;
+      POLYGON 16 9.9 16 13.7 18 13.7 18 9.9 ;
+      POLYGON 22.4 9.9 22.4 13.7 24.4 13.7 24.4 9.9 ;
+      POLYGON 25.6 9.9 25.6 13.7 27.6 13.7 27.6 9.9 ;
+      POLYGON 1 3.7 1 6.9 3.9 6.9 3.9 3.7 ;
+      POLYGON 1 6.9 1 7.9 4.8 7.9 4.8 6.9 ;
+      POLYGON 3.8 7.9 3.8 10 4.8 10 4.8 7.9 ;
+      POLYGON 3.8 10 3.8 13.7 5.8 13.7 5.8 10 ;
+      POLYGON 3.8 13.7 3.8 18 4.8 18 4.8 13.7 ;
+      POLYGON 3.8 18 3.8 22.2 5.8 22.2 5.8 18 ;
+      POLYGON 11.5 3.7 11.5 6.9 14.4 6.9 14.4 3.7 ;
+      POLYGON 10.6 6.9 10.6 7.9 14.4 7.9 14.4 6.9 ;
+      POLYGON 10.6 7.9 10.6 10 11.6 10 11.6 7.9 ;
+      POLYGON 9.6 10 9.6 11.1 11.6 11.1 11.6 10 ;
+      POLYGON 9.6 11.1 9.6 13.1 11.8 13.1 11.8 11.1 ;
+      POLYGON 9.6 13.1 9.6 13.7 11.6 13.7 11.6 13.1 ;
+      POLYGON 10.6 13.7 10.6 18 11.6 18 11.6 13.7 ;
+      POLYGON 9.6 18 9.6 22.2 11.6 22.2 11.6 18 ;
+      POLYGON 26 3.7 26 6.9 28.9 6.9 28.9 3.7 ;
+      POLYGON 26 6.9 26 7.9 29.8 7.9 29.8 6.9 ;
+      POLYGON 28.8 7.9 28.8 10 29.8 10 29.8 7.9 ;
+      POLYGON 28.8 10 28.8 13.7 30.8 13.7 30.8 10 ;
+      POLYGON 28.8 13.7 28.8 18 29.8 18 29.8 13.7 ;
+      POLYGON 28.8 18 28.8 22.2 30.8 22.2 30.8 18 ;
+      POLYGON 1 18 1 26 2.8 26 2.8 18 ;
+      POLYGON 6.8 18 6.8 26 8.6 26 8.6 18 ;
+      POLYGON 12.6 18 12.6 26 14.4 26 14.4 18 ;
+      POLYGON 16.4 18 16.4 26 18.2 26 18.2 18 ;
+      POLYGON 22.2 18 22.2 26 24 26 24 18 ;
+      POLYGON 26 18 26 26 27.8 26 27.8 18 ;
+      POLYGON 31.8 18 31.8 26 33.6 26 33.6 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 3.8 11.1 3.8 17.5 5.8 17.5 5.8 11.1 ;
+      POLYGON 12.8 11.1 12.8 17.5 14.8 17.5 14.8 11.1 ;
+      POLYGON 16 11.1 16 17.5 18 17.5 18 11.1 ;
+      POLYGON 9.8 11.1 9.8 20.5 11.8 20.5 11.8 11.1 ;
+      POLYGON 25.6 11.1 25.6 20.5 27.6 20.5 27.6 11.1 ;
+      POLYGON 22.4 11.1 22.4 26.5 24.4 26.5 24.4 11.1 ;
+      POLYGON 28.8 11.1 28.8 26.5 30.8 26.5 30.8 11.1 ;
+    LAYER MET3 SPACING 1 ;
+      POLYGON 3.8 15.5 3.8 17.5 18 17.5 18 15.5 ;
+      POLYGON 9.8 18.5 9.8 20.5 27.6 20.5 27.6 18.5 ;
+      POLYGON 22.4 24.5 22.4 26.5 30.8 26.5 30.8 24.5 ;
+  END
+END LATCHNAND1
+
+MACRO DFFSRX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DFFSRX1 0 0 ;
+  SIZE 99.2 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 14.5 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END D
+  PIN CLK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 45.4 9.9 47.4 13.1 ;
+        RECT 0.6 9.9 2.6 13.7 ;
+        RECT 64.6 9.9 66.6 13.7 ;
+      LAYER MET2 ;
+        RECT 0.6 2.9 2.6 12.6 ;
+        RECT 45.4 2.9 47.4 14.5 ;
+        RECT 64.6 11.1 66.6 14.5 ;
+      LAYER MET3 ;
+        RECT 0.6 2.9 47.4 4.9 ;
+        RECT 45.4 12.5 66.6 14.5 ;
+    END
+  END CLK
+  PIN S
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 67.8 9.9 69.8 14.5 ;
+    END
+  END S
+  PIN R
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 42.2 9.9 44.2 13.1 ;
+        RECT 83.8 9.9 85.8 13.1 ;
+      LAYER MET2 ;
+        RECT 42.2 11.1 44.2 17.5 ;
+        RECT 83.8 11.1 85.8 17.5 ;
+      LAYER MET3 ;
+        RECT 42.2 15.5 85.8 17.5 ;
+    END
+  END R
+  PIN Q
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 87 9.9 89 13.1 ;
+        RECT 78.3 1.9 80.1 10 ;
+        RECT 77.6 10 80.1 11.1 ;
+        RECT 77.5 11.1 80.1 13.1 ;
+        RECT 78.3 13.1 80.1 13.9 ;
+        RECT 70.8 13.9 80.1 14.9 ;
+        RECT 70.8 14.9 72.6 22.3 ;
+        RECT 78.3 14.9 80.1 22.3 ;
+      LAYER MET2 ;
+        RECT 77.5 11.1 79.5 23.5 ;
+        RECT 87 11.1 89 23.5 ;
+      LAYER MET3 ;
+        RECT 77.5 21.5 89 23.5 ;
+    END
+  END Q
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 100.1 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 100.1 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 49 -0.3 49.6 0.3 ;
+      RECT 48.8 19.9 49.4 20.5 ;
+      RECT 48.8 21.1 49.4 21.7 ;
+      RECT 48.8 18.7 49.4 19.3 ;
+      RECT 49 26.7 49.6 27.3 ;
+      RECT 74.4 19.9 75 20.5 ;
+      RECT 78.9 19.9 79.5 20.5 ;
+      RECT 71.4 21.1 72 21.7 ;
+      RECT 74.4 21.1 75 21.7 ;
+      RECT 78.9 21.1 79.5 21.7 ;
+      RECT 84.4 18.7 85 19.3 ;
+      RECT 87.4 18.7 88 19.3 ;
+      RECT 90.4 18.7 91 19.3 ;
+      RECT 94.9 18.7 95.5 19.3 ;
+      RECT 84.4 19.9 85 20.5 ;
+      RECT 87.4 19.9 88 20.5 ;
+      RECT 90.4 19.9 91 20.5 ;
+      RECT 94.9 19.9 95.5 20.5 ;
+      RECT 84.4 21.1 85 21.7 ;
+      RECT 87.4 21.1 88 21.7 ;
+      RECT 90.4 21.1 91 21.7 ;
+      RECT 94.9 21.1 95.5 21.7 ;
+      RECT 71.4 18.7 72 19.3 ;
+      RECT 53.3 19.9 53.9 20.5 ;
+      RECT 74.4 18.7 75 19.3 ;
+      RECT 53.3 21.1 53.9 21.7 ;
+      RECT 59.2 18.6 59.8 19.2 ;
+      RECT 59.2 19.8 59.8 20.4 ;
+      RECT 59.2 21 59.8 21.6 ;
+      RECT 65 18.6 65.6 19.2 ;
+      RECT 65 19.8 65.6 20.4 ;
+      RECT 65 21 65.6 21.6 ;
+      RECT 62.1 18.6 62.7 19.2 ;
+      RECT 62.1 19.8 62.7 20.4 ;
+      RECT 62.1 21 62.7 21.6 ;
+      RECT 68.4 18.7 69 19.3 ;
+      RECT 78.9 18.7 79.5 19.3 ;
+      RECT 68.4 19.9 69 20.5 ;
+      RECT 53.3 18.7 53.9 19.3 ;
+      RECT 68.4 21.1 69 21.7 ;
+      RECT 71.4 19.9 72 20.5 ;
+      RECT 52.2 26.7 52.8 27.3 ;
+      RECT 55.4 26.7 56 27.3 ;
+      RECT 58.6 26.7 59.2 27.3 ;
+      RECT 61.8 26.7 62.4 27.3 ;
+      RECT 65 26.7 65.6 27.3 ;
+      RECT 68.2 26.7 68.8 27.3 ;
+      RECT 71.4 26.7 72 27.3 ;
+      RECT 74.6 26.7 75.2 27.3 ;
+      RECT 77.8 26.7 78.4 27.3 ;
+      RECT 81 26.7 81.6 27.3 ;
+      RECT 84.2 26.7 84.8 27.3 ;
+      RECT 87.4 26.7 88 27.3 ;
+      RECT 90.6 26.7 91.2 27.3 ;
+      RECT 93.8 26.7 94.4 27.3 ;
+      RECT 97 26.7 97.6 27.3 ;
+      RECT 10.9 21 11.5 21.6 ;
+      RECT 19.6 18.6 20.2 19.2 ;
+      RECT 19.6 19.8 20.2 20.4 ;
+      RECT 19.6 21 20.2 21.6 ;
+      RECT 13.8 18.6 14.4 19.2 ;
+      RECT 13.8 19.8 14.4 20.4 ;
+      RECT 13.8 21 14.4 21.6 ;
+      RECT 16.7 18.6 17.3 19.2 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 16.7 19.8 17.3 20.4 ;
+      RECT 16.7 21 17.3 21.6 ;
+      RECT 42.8 21.1 43.4 21.7 ;
+      RECT 45.8 21.1 46.4 21.7 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 23.4 18.6 24 19.2 ;
+      RECT 23.4 19.8 24 20.4 ;
+      RECT 23.4 21 24 21.6 ;
+      RECT 29.2 18.6 29.8 19.2 ;
+      RECT 29.2 19.8 29.8 20.4 ;
+      RECT 29.2 21 29.8 21.6 ;
+      RECT 26.3 18.6 26.9 19.2 ;
+      RECT 26.3 19.8 26.9 20.4 ;
+      RECT 26.3 21 26.9 21.6 ;
+      RECT 33 18.6 33.6 19.2 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+      RECT 26.6 26.7 27.2 27.3 ;
+      RECT 29.8 26.7 30.4 27.3 ;
+      RECT 33 26.7 33.6 27.3 ;
+      RECT 36.2 26.7 36.8 27.3 ;
+      RECT 39.4 26.7 40 27.3 ;
+      RECT 33 19.8 33.6 20.4 ;
+      RECT 42.8 18.7 43.4 19.3 ;
+      RECT 45.8 18.7 46.4 19.3 ;
+      RECT 33 21 33.6 21.6 ;
+      RECT 38.8 18.6 39.4 19.2 ;
+      RECT 38.8 19.8 39.4 20.4 ;
+      RECT 42.8 19.9 43.4 20.5 ;
+      RECT 45.8 19.9 46.4 20.5 ;
+      RECT 38.8 21 39.4 21.6 ;
+      RECT 42.6 26.7 43.2 27.3 ;
+      RECT 45.8 26.7 46.4 27.3 ;
+      RECT 35.9 18.6 36.5 19.2 ;
+      RECT 35.9 19.8 36.5 20.4 ;
+      RECT 35.9 21 36.5 21.6 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+      RECT 8 18.6 8.6 19.2 ;
+      RECT 8 19.8 8.6 20.4 ;
+      RECT 8 21 8.6 21.6 ;
+      RECT 13.8 18.6 14.4 19.2 ;
+      RECT 13.8 19.8 14.4 20.4 ;
+      RECT 13.8 21 14.4 21.6 ;
+      RECT 10.9 18.6 11.5 19.2 ;
+      RECT 10.9 19.8 11.5 20.4 ;
+      RECT 13.8 3.7 14.4 4.3 ;
+      RECT 13.8 4.9 14.4 5.5 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 32.8 10.5 33.4 11.1 ;
+      RECT 39 10.5 39.6 11.1 ;
+      RECT 33 4.3 33.6 4.9 ;
+      RECT 33 5.5 33.6 6.1 ;
+      RECT 33 6.7 33.6 7.3 ;
+      RECT 38.8 2.5 39.4 3.1 ;
+      RECT 38.8 3.7 39.4 4.3 ;
+      RECT 38.8 4.9 39.4 5.5 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 26.6 -0.3 27.2 0.3 ;
+      RECT 29.8 -0.3 30.4 0.3 ;
+      RECT 33 -0.3 33.6 0.3 ;
+      RECT 36.2 -0.3 36.8 0.3 ;
+      RECT 19.8 10.5 20.4 11.1 ;
+      RECT 19.6 4.3 20.2 4.9 ;
+      RECT 19.6 5.5 20.2 6.1 ;
+      RECT 19.6 6.7 20.2 7.3 ;
+      RECT 13.8 2.5 14.4 3.1 ;
+      RECT 13.8 3.7 14.4 4.3 ;
+      RECT 13.8 4.9 14.4 5.5 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 7.8 10.5 8.4 11.1 ;
+      RECT 14 10.5 14.6 11.1 ;
+      RECT 8 4.3 8.6 4.9 ;
+      RECT 43 10.5 43.6 11.1 ;
+      RECT 46.2 10.5 46.8 11.1 ;
+      RECT 42.8 2.5 43.4 3.1 ;
+      RECT 8 5.5 8.6 6.1 ;
+      RECT 42.8 3.7 43.4 4.3 ;
+      RECT 42.8 4.9 43.4 5.5 ;
+      RECT 8 6.7 8.6 7.3 ;
+      RECT 39.4 -0.3 40 0.3 ;
+      RECT 42.6 -0.3 43.2 0.3 ;
+      RECT 45.8 -0.3 46.4 0.3 ;
+      RECT 13.8 2.5 14.4 3.1 ;
+      RECT 23.2 10.5 23.8 11.1 ;
+      RECT 29.4 10.5 30 11.1 ;
+      RECT 23.4 4.3 24 4.9 ;
+      RECT 23.4 5.5 24 6.1 ;
+      RECT 23.4 6.7 24 7.3 ;
+      RECT 29.2 2.5 29.8 3.1 ;
+      RECT 29.2 3.7 29.8 4.3 ;
+      RECT 29.2 4.9 29.8 5.5 ;
+      RECT 84.2 -0.3 84.8 0.3 ;
+      RECT 87.4 -0.3 88 0.3 ;
+      RECT 90.6 -0.3 91.2 0.3 ;
+      RECT 49.4 10.5 50 11.1 ;
+      RECT 93.8 -0.3 94.4 0.3 ;
+      RECT 97 -0.3 97.6 0.3 ;
+      RECT 68.6 10.5 69.2 11.1 ;
+      RECT 68.4 2.5 69 3.1 ;
+      RECT 68.4 3.7 69 4.3 ;
+      RECT 68.4 4.9 69 5.5 ;
+      RECT 53.3 2.5 53.9 3.1 ;
+      RECT 58.6 -0.3 59.2 0.3 ;
+      RECT 53.3 3.7 53.9 4.3 ;
+      RECT 61.8 -0.3 62.4 0.3 ;
+      RECT 52.2 -0.3 52.8 0.3 ;
+      RECT 65 -0.3 65.6 0.3 ;
+      RECT 68.2 -0.3 68.8 0.3 ;
+      RECT 71.4 -0.3 72 0.3 ;
+      RECT 59 10.5 59.6 11.1 ;
+      RECT 65.2 10.5 65.8 11.1 ;
+      RECT 59.2 4.3 59.8 4.9 ;
+      RECT 59.2 5.5 59.8 6.1 ;
+      RECT 74.6 -0.3 75.2 0.3 ;
+      RECT 59.2 6.7 59.8 7.3 ;
+      RECT 65 2.5 65.6 3.1 ;
+      RECT 65 3.7 65.6 4.3 ;
+      RECT 65 4.9 65.6 5.5 ;
+      RECT 84.6 10.5 85.2 11.1 ;
+      RECT 87.8 10.5 88.4 11.1 ;
+      RECT 91 10.5 91.6 11.1 ;
+      RECT 84.4 2.5 85 3.1 ;
+      RECT 94.9 2.5 95.5 3.1 ;
+      RECT 84.4 3.7 85 4.3 ;
+      RECT 94.9 3.7 95.5 4.3 ;
+      RECT 84.4 4.9 85 5.5 ;
+      RECT 94.9 4.9 95.5 5.5 ;
+      RECT 53.3 4.9 53.9 5.5 ;
+      RECT 78.9 3.7 79.5 4.3 ;
+      RECT 77.8 -0.3 78.4 0.3 ;
+      RECT 78.9 4.9 79.5 5.5 ;
+      RECT 71.8 10.5 72.4 11.1 ;
+      RECT 75 10.5 75.6 11.1 ;
+      RECT 81 -0.3 81.6 0.3 ;
+      RECT 78.9 2.5 79.5 3.1 ;
+      RECT 55.4 -0.3 56 0.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 13.8 11.7 14.6 12.5 ;
+      RECT 10.8 11.7 11.6 12.5 ;
+      RECT 19.8 11.7 20.6 12.5 ;
+      RECT 23 11.7 23.8 12.5 ;
+      RECT 16.8 11.7 17.6 12.5 ;
+      RECT 32.6 11.7 33.4 12.5 ;
+      RECT 26.2 11.7 27 12.5 ;
+      RECT 39 11.7 39.8 12.5 ;
+      RECT 29.4 11.7 30.2 12.5 ;
+      RECT 35.8 11.7 36.6 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 65.2 11.7 66 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 84.4 11.7 85.2 12.5 ;
+      RECT 52.5 11.7 53.3 12.5 ;
+      RECT 58.8 11.7 59.6 12.5 ;
+      RECT 74.8 11.7 75.6 12.5 ;
+      RECT 78.1 11.7 78.9 12.5 ;
+      RECT 87.6 11.7 88.4 12.5 ;
+      RECT 71.6 11.7 72.4 12.5 ;
+      RECT 94.1 11.7 94.9 12.5 ;
+      RECT 61.6 7.6 62.4 8.4 ;
+      RECT 90.8 11.7 91.6 12.5 ;
+      RECT 49.2 11.7 50 12.5 ;
+      RECT 4.4 11 5.2 11.8 ;
+      RECT 1.2 11 2 11.8 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 13.8 11.7 14.6 12.5 ;
+      RECT 10.8 11.7 11.6 12.5 ;
+      RECT 19.8 11.7 20.6 12.5 ;
+      RECT 23 11.7 23.8 12.5 ;
+      RECT 16.8 11.7 17.6 12.5 ;
+      RECT 32.6 11.7 33.4 12.5 ;
+      RECT 26.2 11.7 27 12.5 ;
+      RECT 39 11.7 39.8 12.5 ;
+      RECT 29.4 11.7 30.2 12.5 ;
+      RECT 35.8 11.7 36.6 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 65.2 11.7 66 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 84.4 11.7 85.2 12.5 ;
+      RECT 52.5 11.7 53.3 12.5 ;
+      RECT 58.8 11.7 59.6 12.5 ;
+      RECT 74.8 11.7 75.6 12.5 ;
+      RECT 78.1 11.7 78.9 12.5 ;
+      RECT 87.6 11.7 88.4 12.5 ;
+      RECT 71.6 11.7 72.4 12.5 ;
+      RECT 94.1 11.7 94.9 12.5 ;
+      RECT 61.6 7.6 62.4 8.4 ;
+      RECT 90.8 11.7 91.6 12.5 ;
+      RECT 49.2 11.7 50 12.5 ;
+      RECT 4.4 11 5.2 11.8 ;
+      RECT 1.2 11 2 11.8 ;
+    LAYER VIA2 SPACING 0.8 ;
+      RECT 13.8 13.1 14.6 13.9 ;
+      RECT 10.8 16.1 11.6 16.9 ;
+      RECT 19.8 16.1 20.6 16.9 ;
+      RECT 23 16.1 23.8 16.9 ;
+      RECT 16.8 19.1 17.6 19.9 ;
+      RECT 32.6 19.1 33.4 19.9 ;
+      RECT 26.2 22.1 27 22.9 ;
+      RECT 39 22.1 39.8 22.9 ;
+      RECT 29.4 25.1 30.2 25.9 ;
+      RECT 35.8 25.1 36.6 25.9 ;
+      RECT 46 13.1 46.8 13.9 ;
+      RECT 65.2 13.1 66 13.9 ;
+      RECT 42.8 16.1 43.6 16.9 ;
+      RECT 84.4 16.1 85.2 16.9 ;
+      RECT 52.5 19.1 53.3 19.9 ;
+      RECT 58.8 19.1 59.6 19.9 ;
+      RECT 74.8 19.1 75.6 19.9 ;
+      RECT 78.1 22.1 78.9 22.9 ;
+      RECT 87.6 22.1 88.4 22.9 ;
+      RECT 71.6 25.1 72.4 25.9 ;
+      RECT 94.1 25.1 94.9 25.9 ;
+      RECT 1.2 3.5 2 4.3 ;
+      RECT 46 3.5 46.8 4.3 ;
+      RECT 4.4 6.7 5.2 7.5 ;
+      RECT 13.8 6.7 14.6 7.5 ;
+      RECT 49.2 22.1 50 22.9 ;
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 13.8 13.1 14.6 13.9 ;
+      RECT 10.8 16.1 11.6 16.9 ;
+      RECT 19.8 16.1 20.6 16.9 ;
+      RECT 23 16.1 23.8 16.9 ;
+      RECT 16.8 19.1 17.6 19.9 ;
+      RECT 32.6 19.1 33.4 19.9 ;
+      RECT 26.2 22.1 27 22.9 ;
+      RECT 39 22.1 39.8 22.9 ;
+      RECT 29.4 25.1 30.2 25.9 ;
+      RECT 35.8 25.1 36.6 25.9 ;
+      RECT 46 13.1 46.8 13.9 ;
+      RECT 65.2 13.1 66 13.9 ;
+      RECT 42.8 16.1 43.6 16.9 ;
+      RECT 84.4 16.1 85.2 16.9 ;
+      RECT 52.5 19.1 53.3 19.9 ;
+      RECT 58.8 19.1 59.6 19.9 ;
+      RECT 74.8 19.1 75.6 19.9 ;
+      RECT 78.1 22.1 78.9 22.9 ;
+      RECT 87.6 22.1 88.4 22.9 ;
+      RECT 71.6 25.1 72.4 25.9 ;
+      RECT 94.1 25.1 94.9 25.9 ;
+      RECT 1.2 3.5 2 4.3 ;
+      RECT 46 3.5 46.8 4.3 ;
+      RECT 4.4 6.7 5.2 7.5 ;
+      RECT 13.8 6.7 14.6 7.5 ;
+      RECT 49.2 22.1 50 22.9 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 13.2 1 13.2 6.1 15 6.1 15 1 ;
+      POLYGON 28.6 1 28.6 6.1 30.4 6.1 30.4 1 ;
+      POLYGON 38.2 1 38.2 6.1 40 6.1 40 1 ;
+      POLYGON 42.2 1 42.2 6.1 44 6.1 44 1 ;
+      POLYGON 64.4 1 64.4 6.1 66.2 6.1 66.2 1 ;
+      POLYGON 67.8 1 67.8 6.1 69.6 6.1 69.6 1 ;
+      POLYGON 83.8 1 83.8 6.1 85.6 6.1 85.6 1 ;
+      POLYGON 48.6 9.9 48.6 13.1 50.6 13.1 50.6 9.9 ;
+      POLYGON 71 9.9 71 13.1 73 13.1 73 9.9 ;
+      POLYGON 74.2 9.9 74.2 13.1 76.2 13.1 76.2 9.9 ;
+      POLYGON 90.2 9.9 90.2 13.1 92.2 13.1 92.2 9.9 ;
+      POLYGON 19.2 9.9 19.2 13.7 21.2 13.7 21.2 9.9 ;
+      POLYGON 22.4 9.9 22.4 13.7 24.4 13.7 24.4 9.9 ;
+      POLYGON 28.8 9.9 28.8 13.7 30.8 13.7 30.8 9.9 ;
+      POLYGON 32 9.9 32 13.7 34 13.7 34 9.9 ;
+      POLYGON 38.4 9.9 38.4 13.7 40.4 13.7 40.4 9.9 ;
+      POLYGON 58.2 9.9 58.2 13.7 60.2 13.7 60.2 9.9 ;
+      POLYGON 13 9.9 13 14.5 15.2 14.5 15.2 9.9 ;
+      POLYGON 7.4 3.7 7.4 6.9 10.3 6.9 10.3 3.7 ;
+      POLYGON 7.4 6.9 7.4 7.9 11.2 7.9 11.2 6.9 ;
+      POLYGON 10.2 7.9 10.2 10 11.2 10 11.2 7.9 ;
+      POLYGON 10.2 10 10.2 13.7 12.2 13.7 12.2 10 ;
+      POLYGON 10.2 13.7 10.2 18 11.2 18 11.2 13.7 ;
+      POLYGON 10.2 18 10.2 22.2 12.2 22.2 12.2 18 ;
+      POLYGON 17.9 3.7 17.9 6.9 20.8 6.9 20.8 3.7 ;
+      POLYGON 17 6.9 17 7.9 20.8 7.9 20.8 6.9 ;
+      POLYGON 17 7.9 17 10 18 10 18 7.9 ;
+      POLYGON 16 10 16 11.1 18 11.1 18 10 ;
+      POLYGON 16 11.1 16 13.1 18.2 13.1 18.2 11.1 ;
+      POLYGON 16 13.1 16 13.7 18 13.7 18 13.1 ;
+      POLYGON 17 13.7 17 18 18 18 18 13.7 ;
+      POLYGON 16 18 16 22.2 18 22.2 18 18 ;
+      POLYGON 22.8 3.7 22.8 6.9 25.7 6.9 25.7 3.7 ;
+      POLYGON 22.8 6.9 22.8 7.9 26.6 7.9 26.6 6.9 ;
+      POLYGON 25.6 7.9 25.6 10 26.6 10 26.6 7.9 ;
+      POLYGON 25.6 10 25.6 14.5 27.6 14.5 27.6 10 ;
+      POLYGON 25.6 14.5 25.6 18 26.6 18 26.6 14.5 ;
+      POLYGON 25.6 18 25.6 22.2 27.6 22.2 27.6 18 ;
+      POLYGON 32.4 3.7 32.4 6.9 35.3 6.9 35.3 3.7 ;
+      POLYGON 32.4 6.9 32.4 7.9 36.2 7.9 36.2 6.9 ;
+      POLYGON 35.2 7.9 35.2 10 36.2 10 36.2 7.9 ;
+      POLYGON 35.2 10 35.2 13.7 37.2 13.7 37.2 10 ;
+      POLYGON 35.2 13.7 35.2 18 36.2 18 36.2 13.7 ;
+      POLYGON 35.2 18 35.2 22.2 37.2 22.2 37.2 18 ;
+      POLYGON 58.6 3.7 58.6 6.9 61.5 6.9 61.5 3.7 ;
+      POLYGON 58.6 6.9 58.6 7 62.4 7 62.4 6.9 ;
+      POLYGON 58.6 7 58.6 7.9 63 7.9 63 7 ;
+      POLYGON 61 7.9 61 9.2 63 9.2 63 7.9 ;
+      POLYGON 61.4 9.2 61.4 10 62.4 10 62.4 9.2 ;
+      POLYGON 61.4 10 61.4 13.7 63.4 13.7 63.4 10 ;
+      POLYGON 61.4 13.7 61.4 18 62.4 18 62.4 13.7 ;
+      POLYGON 61.4 18 61.4 22.2 63.4 22.2 63.4 18 ;
+      POLYGON 52.7 1.9 52.7 10 54.5 10 54.5 1.9 ;
+      POLYGON 52 10 52 11.1 54.5 11.1 54.5 10 ;
+      POLYGON 51.9 11.1 51.9 13.1 54.5 13.1 54.5 11.1 ;
+      POLYGON 52.7 13.1 52.7 13.9 54.5 13.9 54.5 13.1 ;
+      POLYGON 45.2 13.9 45.2 14.9 54.5 14.9 54.5 13.9 ;
+      POLYGON 45.2 14.9 45.2 22.3 47 22.3 47 14.9 ;
+      POLYGON 52.7 14.9 52.7 22.3 54.5 22.3 54.5 14.9 ;
+      POLYGON 94.3 1.9 94.3 10 96.1 10 96.1 1.9 ;
+      POLYGON 93.6 10 93.6 11.1 96.1 11.1 96.1 10 ;
+      POLYGON 93.5 11.1 93.5 13.1 96.1 13.1 96.1 11.1 ;
+      POLYGON 94.3 13.1 94.3 13.9 96.1 13.9 96.1 13.1 ;
+      POLYGON 86.8 13.9 86.8 14.9 96.1 14.9 96.1 13.9 ;
+      POLYGON 86.8 14.9 86.8 22.3 88.6 22.3 88.6 14.9 ;
+      POLYGON 94.3 14.9 94.3 22.3 96.1 22.3 96.1 14.9 ;
+      POLYGON 4 1.9 4 9.9 5.8 9.9 5.8 1.9 ;
+      POLYGON 3.7 9.9 3.7 12.6 6.1 12.6 6.1 9.9 ;
+      POLYGON 4 12.6 4 22.4 5.8 22.4 5.8 12.6 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+      POLYGON 7.4 18 7.4 26 9.2 26 9.2 18 ;
+      POLYGON 13.2 18 13.2 26 15 26 15 18 ;
+      POLYGON 19 18 19 26 20.8 26 20.8 18 ;
+      POLYGON 22.8 18 22.8 26 24.6 26 24.6 18 ;
+      POLYGON 28.6 18 28.6 26 30.4 26 30.4 18 ;
+      POLYGON 32.4 18 32.4 26 34.2 26 34.2 18 ;
+      POLYGON 38.2 18 38.2 26 40 26 40 18 ;
+      POLYGON 42.2 18 42.2 26 44 26 44 18 ;
+      POLYGON 48.1 18 48.1 26 50.1 26 50.1 18 ;
+      POLYGON 58.6 18 58.6 26 60.4 26 60.4 18 ;
+      POLYGON 64.4 18 64.4 26 66.2 26 66.2 18 ;
+      POLYGON 67.8 18 67.8 26 69.6 26 69.6 18 ;
+      POLYGON 73.7 18 73.7 26 75.7 26 75.7 18 ;
+      POLYGON 83.8 18 83.8 26 85.6 26 85.6 18 ;
+      POLYGON 89.7 18 89.7 26 91.7 26 91.7 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 3.8 6.1 3.8 12.6 5.8 12.6 5.8 6.1 ;
+      POLYGON 61 7 61 9 92.2 9 92.2 7 ;
+      POLYGON 90.2 9 90.2 13.1 92.2 13.1 92.2 9 ;
+      POLYGON 13.2 6.1 13.2 14.5 15.2 14.5 15.2 6.1 ;
+      POLYGON 10.2 11.1 10.2 17.5 12.2 17.5 12.2 11.1 ;
+      POLYGON 19.2 11.1 19.2 17.5 21.2 17.5 21.2 11.1 ;
+      POLYGON 22.4 11.1 22.4 17.5 24.4 17.5 24.4 11.1 ;
+      POLYGON 16.2 11.1 16.2 20.5 18.2 20.5 18.2 11.1 ;
+      POLYGON 32 11.1 32 20.5 34 20.5 34 11.1 ;
+      POLYGON 51.9 11.1 51.9 20.5 53.9 20.5 53.9 11.1 ;
+      POLYGON 58.2 11.1 58.2 20.5 60.2 20.5 60.2 11.1 ;
+      POLYGON 74.2 11.1 74.2 20.5 76.2 20.5 76.2 11.1 ;
+      POLYGON 25.6 11.1 25.6 23.5 27.6 23.5 27.6 11.1 ;
+      POLYGON 38.4 11.1 38.4 23.5 40.4 23.5 40.4 11.1 ;
+      POLYGON 48.6 10.5 48.6 23.5 50.6 23.5 50.6 10.5 ;
+      POLYGON 28.8 11.1 28.8 26.5 30.8 26.5 30.8 11.1 ;
+      POLYGON 35.2 11.1 35.2 26.5 37.2 26.5 37.2 11.1 ;
+      POLYGON 71 11.1 71 26.5 73 26.5 73 11.1 ;
+      POLYGON 93.5 11.1 93.5 26.5 95.5 26.5 95.5 11.1 ;
+    LAYER MET3 SPACING 1 ;
+      POLYGON 3.7 6.1 3.7 8.1 15.2 8.1 15.2 6.1 ;
+      POLYGON 13.2 12.5 13.2 14.5 15.2 14.5 15.2 12.5 ;
+      POLYGON 10.2 15.5 10.2 17.5 24.4 17.5 24.4 15.5 ;
+      POLYGON 16.2 18.5 16.2 20.5 34 20.5 34 18.5 ;
+      POLYGON 51.9 18.5 51.9 20.5 76.2 20.5 76.2 18.5 ;
+      POLYGON 25.6 21.5 25.6 23.5 50.6 23.5 50.6 21.5 ;
+      POLYGON 28.8 24.5 28.8 26.5 37.2 26.5 37.2 24.5 ;
+      POLYGON 71 24.5 71 26.5 95.5 26.5 95.5 24.5 ;
+  END
+END DFFSRX1
+
+MACRO DFFPOSX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DFFPOSX1 0 0 ;
+  SIZE 76.8 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 14.5 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END D
+  PIN CLK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 10 2.6 13.7 ;
+        RECT 48.2 9.9 50.4 14.5 ;
+      LAYER MET2 ;
+        RECT 0.6 2.9 2.6 12.6 ;
+        RECT 48.4 2.9 50.4 14.5 ;
+      LAYER MET3 ;
+        RECT 0.6 2.9 50.4 4.9 ;
+        RECT 48.4 12.5 50.4 14.5 ;
+    END
+  END CLK
+  PIN Q
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 73.6 9.9 75.6 13.7 ;
+        RECT 58 3.7 60.9 6.9 ;
+        RECT 58 6.9 61.8 7.9 ;
+        RECT 60.8 7.9 61.8 10 ;
+        RECT 60.8 10 62.8 14.5 ;
+        RECT 60.8 14.5 61.8 18 ;
+        RECT 60.8 18 62.8 22.2 ;
+      LAYER MET2 ;
+        RECT 60.8 11.1 62.8 23.5 ;
+        RECT 73.6 11.1 75.6 23.5 ;
+      LAYER MET3 ;
+        RECT 60.8 21.5 75.6 23.5 ;
+    END
+  END Q
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 77.7 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 77.7 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 38.8 18.6 39.4 19.2 ;
+      RECT 38.8 19.8 39.4 20.4 ;
+      RECT 38.8 21 39.4 21.6 ;
+      RECT 43.2 18.6 43.8 19.2 ;
+      RECT 43.2 19.8 43.8 20.4 ;
+      RECT 43.2 21 43.8 21.6 ;
+      RECT 49 18.6 49.6 19.2 ;
+      RECT 49 19.8 49.6 20.4 ;
+      RECT 49 21 49.6 21.6 ;
+      RECT 46.1 18.6 46.7 19.2 ;
+      RECT 46.1 19.8 46.7 20.4 ;
+      RECT 46.1 21 46.7 21.6 ;
+      RECT 54.8 18.6 55.4 19.2 ;
+      RECT 54.8 19.8 55.4 20.4 ;
+      RECT 54.8 21 55.4 21.6 ;
+      RECT 49 18.6 49.6 19.2 ;
+      RECT 49 19.8 49.6 20.4 ;
+      RECT 49 21 49.6 21.6 ;
+      RECT 51.9 18.6 52.5 19.2 ;
+      RECT 51.9 19.8 52.5 20.4 ;
+      RECT 51.9 21 52.5 21.6 ;
+      RECT 39.4 26.7 40 27.3 ;
+      RECT 42.6 26.7 43.2 27.3 ;
+      RECT 58.6 18.6 59.2 19.2 ;
+      RECT 58.6 19.8 59.2 20.4 ;
+      RECT 58.6 21 59.2 21.6 ;
+      RECT 64.4 18.6 65 19.2 ;
+      RECT 64.4 19.8 65 20.4 ;
+      RECT 64.4 21 65 21.6 ;
+      RECT 61.5 18.6 62.1 19.2 ;
+      RECT 61.5 19.8 62.1 20.4 ;
+      RECT 61.5 21 62.1 21.6 ;
+      RECT 45.8 26.7 46.4 27.3 ;
+      RECT 49 26.7 49.6 27.3 ;
+      RECT 52.2 26.7 52.8 27.3 ;
+      RECT 55.4 26.7 56 27.3 ;
+      RECT 68.2 18.6 68.8 19.2 ;
+      RECT 68.2 19.8 68.8 20.4 ;
+      RECT 68.2 21 68.8 21.6 ;
+      RECT 74 18.6 74.6 19.2 ;
+      RECT 74 19.8 74.6 20.4 ;
+      RECT 74 21 74.6 21.6 ;
+      RECT 71.1 18.6 71.7 19.2 ;
+      RECT 71.1 19.8 71.7 20.4 ;
+      RECT 71.1 21 71.7 21.6 ;
+      RECT 58.6 26.7 59.2 27.3 ;
+      RECT 61.8 26.7 62.4 27.3 ;
+      RECT 65 26.7 65.6 27.3 ;
+      RECT 68.2 26.7 68.8 27.3 ;
+      RECT 71.4 26.7 72 27.3 ;
+      RECT 74.6 26.7 75.2 27.3 ;
+      RECT 8 18.6 8.6 19.2 ;
+      RECT 8 19.8 8.6 20.4 ;
+      RECT 8 21 8.6 21.6 ;
+      RECT 13.8 18.6 14.4 19.2 ;
+      RECT 13.8 19.8 14.4 20.4 ;
+      RECT 13.8 21 14.4 21.6 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+      RECT 26.6 26.7 27.2 27.3 ;
+      RECT 29.8 26.7 30.4 27.3 ;
+      RECT 10.9 18.6 11.5 19.2 ;
+      RECT 10.9 19.8 11.5 20.4 ;
+      RECT 10.9 21 11.5 21.6 ;
+      RECT 19.6 18.6 20.2 19.2 ;
+      RECT 19.6 19.8 20.2 20.4 ;
+      RECT 19.6 21 20.2 21.6 ;
+      RECT 13.8 18.6 14.4 19.2 ;
+      RECT 13.8 19.8 14.4 20.4 ;
+      RECT 13.8 21 14.4 21.6 ;
+      RECT 33 26.7 33.6 27.3 ;
+      RECT 36.2 26.7 36.8 27.3 ;
+      RECT 16.7 18.6 17.3 19.2 ;
+      RECT 16.7 19.8 17.3 20.4 ;
+      RECT 16.7 21 17.3 21.6 ;
+      RECT 23.4 18.6 24 19.2 ;
+      RECT 23.4 19.8 24 20.4 ;
+      RECT 23.4 21 24 21.6 ;
+      RECT 29.2 18.6 29.8 19.2 ;
+      RECT 29.2 19.8 29.8 20.4 ;
+      RECT 29.2 21 29.8 21.6 ;
+      RECT 26.3 18.6 26.9 19.2 ;
+      RECT 26.3 19.8 26.9 20.4 ;
+      RECT 26.3 21 26.9 21.6 ;
+      RECT 33 18.6 33.6 19.2 ;
+      RECT 33 19.8 33.6 20.4 ;
+      RECT 33 21 33.6 21.6 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 35.9 18.6 36.5 19.2 ;
+      RECT 35.9 19.8 36.5 20.4 ;
+      RECT 35.9 21 36.5 21.6 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+      RECT 23.4 4.3 24 4.9 ;
+      RECT 23.4 5.5 24 6.1 ;
+      RECT 23.4 6.7 24 7.3 ;
+      RECT 29.2 2.5 29.8 3.1 ;
+      RECT 29.2 3.7 29.8 4.3 ;
+      RECT 29.2 4.9 29.8 5.5 ;
+      RECT 13.8 2.5 14.4 3.1 ;
+      RECT 13.8 3.7 14.4 4.3 ;
+      RECT 13.8 4.9 14.4 5.5 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 32.8 10.5 33.4 11.1 ;
+      RECT 33 4.3 33.6 4.9 ;
+      RECT 33 5.5 33.6 6.1 ;
+      RECT 33 6.7 33.6 7.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 26.6 -0.3 27.2 0.3 ;
+      RECT 29.8 -0.3 30.4 0.3 ;
+      RECT 33 -0.3 33.6 0.3 ;
+      RECT 36.2 -0.3 36.8 0.3 ;
+      RECT 19.8 10.5 20.4 11.1 ;
+      RECT 19.6 4.3 20.2 4.9 ;
+      RECT 19.6 5.5 20.2 6.1 ;
+      RECT 19.6 6.7 20.2 7.3 ;
+      RECT 13.8 2.5 14.4 3.1 ;
+      RECT 13.8 3.7 14.4 4.3 ;
+      RECT 13.8 4.9 14.4 5.5 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 7.8 10.5 8.4 11.1 ;
+      RECT 14 10.5 14.6 11.1 ;
+      RECT 8 4.3 8.6 4.9 ;
+      RECT 8 5.5 8.6 6.1 ;
+      RECT 8 6.7 8.6 7.3 ;
+      RECT 23.2 10.5 23.8 11.1 ;
+      RECT 29.4 10.5 30 11.1 ;
+      RECT 49 4.9 49.6 5.5 ;
+      RECT 61.8 -0.3 62.4 0.3 ;
+      RECT 42.6 -0.3 43.2 0.3 ;
+      RECT 58.4 10.5 59 11.1 ;
+      RECT 64.6 10.5 65.2 11.1 ;
+      RECT 58.6 4.3 59.2 4.9 ;
+      RECT 58.6 5.5 59.2 6.1 ;
+      RECT 58.6 6.7 59.2 7.3 ;
+      RECT 64.4 2.5 65 3.1 ;
+      RECT 64.4 3.7 65 4.3 ;
+      RECT 64.4 4.9 65 5.5 ;
+      RECT 39 10.5 39.6 11.1 ;
+      RECT 45.8 -0.3 46.4 0.3 ;
+      RECT 49 -0.3 49.6 0.3 ;
+      RECT 39.4 -0.3 40 0.3 ;
+      RECT 65 -0.3 65.6 0.3 ;
+      RECT 68.2 -0.3 68.8 0.3 ;
+      RECT 71.4 -0.3 72 0.3 ;
+      RECT 74.6 -0.3 75.2 0.3 ;
+      RECT 38.8 2.5 39.4 3.1 ;
+      RECT 38.8 3.7 39.4 4.3 ;
+      RECT 38.8 4.9 39.4 5.5 ;
+      RECT 55 10.5 55.6 11.1 ;
+      RECT 54.8 4.3 55.4 4.9 ;
+      RECT 68 10.5 68.6 11.1 ;
+      RECT 74.2 10.5 74.8 11.1 ;
+      RECT 68.2 4.3 68.8 4.9 ;
+      RECT 68.2 5.5 68.8 6.1 ;
+      RECT 68.2 6.7 68.8 7.3 ;
+      RECT 74 2.5 74.6 3.1 ;
+      RECT 74 3.7 74.6 4.3 ;
+      RECT 74 4.9 74.6 5.5 ;
+      RECT 54.8 5.5 55.4 6.1 ;
+      RECT 54.8 6.7 55.4 7.3 ;
+      RECT 49 2.5 49.6 3.1 ;
+      RECT 49 3.7 49.6 4.3 ;
+      RECT 49 4.9 49.6 5.5 ;
+      RECT 52.2 -0.3 52.8 0.3 ;
+      RECT 55.4 -0.3 56 0.3 ;
+      RECT 58.6 -0.3 59.2 0.3 ;
+      RECT 43 10.5 43.6 11.1 ;
+      RECT 49.2 10.5 49.8 11.1 ;
+      RECT 43.2 4.3 43.8 4.9 ;
+      RECT 43.2 5.5 43.8 6.1 ;
+      RECT 43.2 6.7 43.8 7.3 ;
+      RECT 49 2.5 49.6 3.1 ;
+      RECT 49 3.7 49.6 4.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 13.8 11.7 14.6 12.5 ;
+      RECT 10.8 11.7 11.6 12.5 ;
+      RECT 19.8 11.7 20.6 12.5 ;
+      RECT 23 11.7 23.8 12.5 ;
+      RECT 16.8 11.7 17.6 12.5 ;
+      RECT 32.6 11.7 33.4 12.5 ;
+      RECT 26.2 11.7 27 12.5 ;
+      RECT 39 11.7 39.8 12.5 ;
+      RECT 29.4 11.7 30.2 12.5 ;
+      RECT 35.8 11.7 36.6 12.5 ;
+      RECT 49 11.7 49.8 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 55 11.7 55.8 12.5 ;
+      RECT 58.2 11.7 59 12.5 ;
+      RECT 52 11.7 52.8 12.5 ;
+      RECT 67.8 11.7 68.6 12.5 ;
+      RECT 61.4 11.7 62.2 12.5 ;
+      RECT 74.2 11.7 75 12.5 ;
+      RECT 64.6 11.7 65.4 12.5 ;
+      RECT 71 11.7 71.8 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 1.2 11 2 11.8 ;
+      RECT 4.4 11 5.2 11.8 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 13.8 11.7 14.6 12.5 ;
+      RECT 10.8 11.7 11.6 12.5 ;
+      RECT 19.8 11.7 20.6 12.5 ;
+      RECT 23 11.7 23.8 12.5 ;
+      RECT 16.8 11.7 17.6 12.5 ;
+      RECT 32.6 11.7 33.4 12.5 ;
+      RECT 26.2 11.7 27 12.5 ;
+      RECT 39 11.7 39.8 12.5 ;
+      RECT 29.4 11.7 30.2 12.5 ;
+      RECT 35.8 11.7 36.6 12.5 ;
+      RECT 49 11.7 49.8 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 55 11.7 55.8 12.5 ;
+      RECT 58.2 11.7 59 12.5 ;
+      RECT 52 11.7 52.8 12.5 ;
+      RECT 67.8 11.7 68.6 12.5 ;
+      RECT 61.4 11.7 62.2 12.5 ;
+      RECT 74.2 11.7 75 12.5 ;
+      RECT 64.6 11.7 65.4 12.5 ;
+      RECT 71 11.7 71.8 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 1.2 11 2 11.8 ;
+      RECT 4.4 11 5.2 11.8 ;
+    LAYER VIA2 SPACING 0.8 ;
+      RECT 13.8 13.1 14.6 13.9 ;
+      RECT 10.8 16.1 11.6 16.9 ;
+      RECT 19.8 16.1 20.6 16.9 ;
+      RECT 23 16.1 23.8 16.9 ;
+      RECT 16.8 19.1 17.6 19.9 ;
+      RECT 32.6 19.1 33.4 19.9 ;
+      RECT 26.2 22.1 27 22.9 ;
+      RECT 39 22.1 39.8 22.9 ;
+      RECT 29.4 25.1 30.2 25.9 ;
+      RECT 35.8 25.1 36.6 25.9 ;
+      RECT 49 13.1 49.8 13.9 ;
+      RECT 46 16.1 46.8 16.9 ;
+      RECT 55 16.1 55.8 16.9 ;
+      RECT 58.2 16.1 59 16.9 ;
+      RECT 52 19.1 52.8 19.9 ;
+      RECT 67.8 19.1 68.6 19.9 ;
+      RECT 61.4 22.1 62.2 22.9 ;
+      RECT 74.2 22.1 75 22.9 ;
+      RECT 64.6 25.1 65.4 25.9 ;
+      RECT 71 25.1 71.8 25.9 ;
+      RECT 1.2 3.5 2 4.3 ;
+      RECT 49 3.5 49.8 4.3 ;
+      RECT 4.4 6.7 5.2 7.5 ;
+      RECT 13.8 6.7 14.6 7.5 ;
+      RECT 42.8 22.1 43.6 22.9 ;
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 13.8 13.1 14.6 13.9 ;
+      RECT 10.8 16.1 11.6 16.9 ;
+      RECT 19.8 16.1 20.6 16.9 ;
+      RECT 23 16.1 23.8 16.9 ;
+      RECT 16.8 19.1 17.6 19.9 ;
+      RECT 32.6 19.1 33.4 19.9 ;
+      RECT 26.2 22.1 27 22.9 ;
+      RECT 39 22.1 39.8 22.9 ;
+      RECT 29.4 25.1 30.2 25.9 ;
+      RECT 35.8 25.1 36.6 25.9 ;
+      RECT 49 13.1 49.8 13.9 ;
+      RECT 46 16.1 46.8 16.9 ;
+      RECT 55 16.1 55.8 16.9 ;
+      RECT 58.2 16.1 59 16.9 ;
+      RECT 52 19.1 52.8 19.9 ;
+      RECT 67.8 19.1 68.6 19.9 ;
+      RECT 61.4 22.1 62.2 22.9 ;
+      RECT 74.2 22.1 75 22.9 ;
+      RECT 64.6 25.1 65.4 25.9 ;
+      RECT 71 25.1 71.8 25.9 ;
+      RECT 1.2 3.5 2 4.3 ;
+      RECT 49 3.5 49.8 4.3 ;
+      RECT 4.4 6.7 5.2 7.5 ;
+      RECT 13.8 6.7 14.6 7.5 ;
+      RECT 42.8 22.1 43.6 22.9 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 13.2 1 13.2 6.1 15 6.1 15 1 ;
+      POLYGON 28.6 1 28.6 6.1 30.4 6.1 30.4 1 ;
+      POLYGON 38.2 1 38.2 6.1 40 6.1 40 1 ;
+      POLYGON 48.4 1 48.4 6.1 50.2 6.1 50.2 1 ;
+      POLYGON 63.8 1 63.8 6.1 65.6 6.1 65.6 1 ;
+      POLYGON 73.4 1 73.4 6.1 75.2 6.1 75.2 1 ;
+      POLYGON 19.2 9.9 19.2 13.7 21.2 13.7 21.2 9.9 ;
+      POLYGON 22.4 9.9 22.4 13.7 24.4 13.7 24.4 9.9 ;
+      POLYGON 28.8 9.9 28.8 13.7 30.8 13.7 30.8 9.9 ;
+      POLYGON 32 9.9 32 13.7 34 13.7 34 9.9 ;
+      POLYGON 38.4 9.9 38.4 13.7 40.4 13.7 40.4 9.9 ;
+      POLYGON 54.4 9.9 54.4 13.7 56.4 13.7 56.4 9.9 ;
+      POLYGON 57.6 9.9 57.6 13.7 59.6 13.7 59.6 9.9 ;
+      POLYGON 64 9.9 64 13.7 66 13.7 66 9.9 ;
+      POLYGON 67.2 9.9 67.2 13.7 69.2 13.7 69.2 9.9 ;
+      POLYGON 13 9.9 13 14.5 15.2 14.5 15.2 9.9 ;
+      POLYGON 42.2 9.9 42.2 14.5 44.2 14.5 44.2 9.9 ;
+      POLYGON 7.4 3.7 7.4 6.9 10.3 6.9 10.3 3.7 ;
+      POLYGON 7.4 6.9 7.4 7.9 11.2 7.9 11.2 6.9 ;
+      POLYGON 10.2 7.9 10.2 10 11.2 10 11.2 7.9 ;
+      POLYGON 10.2 10 10.2 13.7 12.2 13.7 12.2 10 ;
+      POLYGON 10.2 13.7 10.2 18 11.2 18 11.2 13.7 ;
+      POLYGON 10.2 18 10.2 22.2 12.2 22.2 12.2 18 ;
+      POLYGON 17.9 3.7 17.9 6.9 20.8 6.9 20.8 3.7 ;
+      POLYGON 17 6.9 17 7.9 20.8 7.9 20.8 6.9 ;
+      POLYGON 17 7.9 17 10 18 10 18 7.9 ;
+      POLYGON 16 10 16 11.1 18 11.1 18 10 ;
+      POLYGON 16 11.1 16 13.1 18.2 13.1 18.2 11.1 ;
+      POLYGON 16 13.1 16 13.7 18 13.7 18 13.1 ;
+      POLYGON 17 13.7 17 18 18 18 18 13.7 ;
+      POLYGON 16 18 16 22.2 18 22.2 18 18 ;
+      POLYGON 22.8 3.7 22.8 6.9 25.7 6.9 25.7 3.7 ;
+      POLYGON 22.8 6.9 22.8 7.9 26.6 7.9 26.6 6.9 ;
+      POLYGON 25.6 7.9 25.6 10 26.6 10 26.6 7.9 ;
+      POLYGON 25.6 10 25.6 14.5 27.6 14.5 27.6 10 ;
+      POLYGON 25.6 14.5 25.6 18 26.6 18 26.6 14.5 ;
+      POLYGON 25.6 18 25.6 22.2 27.6 22.2 27.6 18 ;
+      POLYGON 32.4 3.7 32.4 6.9 35.3 6.9 35.3 3.7 ;
+      POLYGON 32.4 6.9 32.4 7.9 36.2 7.9 36.2 6.9 ;
+      POLYGON 35.2 7.9 35.2 10 36.2 10 36.2 7.9 ;
+      POLYGON 35.2 10 35.2 13.7 37.2 13.7 37.2 10 ;
+      POLYGON 35.2 13.7 35.2 18 36.2 18 36.2 13.7 ;
+      POLYGON 35.2 18 35.2 22.2 37.2 22.2 37.2 18 ;
+      POLYGON 42.6 3.7 42.6 6.9 45.5 6.9 45.5 3.7 ;
+      POLYGON 42.6 6.9 42.6 7.9 46.4 7.9 46.4 6.9 ;
+      POLYGON 45.4 7.9 45.4 10 46.4 10 46.4 7.9 ;
+      POLYGON 45.4 10 45.4 13.7 47.4 13.7 47.4 10 ;
+      POLYGON 45.4 13.7 45.4 18 46.4 18 46.4 13.7 ;
+      POLYGON 45.4 18 45.4 22.2 47.4 22.2 47.4 18 ;
+      POLYGON 53.1 3.7 53.1 6.9 56 6.9 56 3.7 ;
+      POLYGON 52.2 6.9 52.2 7.9 56 7.9 56 6.9 ;
+      POLYGON 52.2 7.9 52.2 10 53.2 10 53.2 7.9 ;
+      POLYGON 51.2 10 51.2 11.1 53.2 11.1 53.2 10 ;
+      POLYGON 51.2 11.1 51.2 13.1 53.4 13.1 53.4 11.1 ;
+      POLYGON 51.2 13.1 51.2 13.7 53.2 13.7 53.2 13.1 ;
+      POLYGON 52.2 13.7 52.2 18 53.2 18 53.2 13.7 ;
+      POLYGON 51.2 18 51.2 22.2 53.2 22.2 53.2 18 ;
+      POLYGON 67.6 3.7 67.6 6.9 70.5 6.9 70.5 3.7 ;
+      POLYGON 67.6 6.9 67.6 7.9 71.4 7.9 71.4 6.9 ;
+      POLYGON 70.4 7.9 70.4 10 71.4 10 71.4 7.9 ;
+      POLYGON 70.4 10 70.4 13.7 72.4 13.7 72.4 10 ;
+      POLYGON 70.4 13.7 70.4 18 71.4 18 71.4 13.7 ;
+      POLYGON 70.4 18 70.4 22.2 72.4 22.2 72.4 18 ;
+      POLYGON 4 1.9 4 9.9 5.8 9.9 5.8 1.9 ;
+      POLYGON 3.7 9.9 3.7 12.6 6.1 12.6 6.1 9.9 ;
+      POLYGON 4 12.6 4 22.4 5.8 22.4 5.8 12.6 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+      POLYGON 7.4 18 7.4 26 9.2 26 9.2 18 ;
+      POLYGON 13.2 18 13.2 26 15 26 15 18 ;
+      POLYGON 19 18 19 26 20.8 26 20.8 18 ;
+      POLYGON 22.8 18 22.8 26 24.6 26 24.6 18 ;
+      POLYGON 28.6 18 28.6 26 30.4 26 30.4 18 ;
+      POLYGON 32.4 18 32.4 26 34.2 26 34.2 18 ;
+      POLYGON 38.2 18 38.2 26 40 26 40 18 ;
+      POLYGON 42.6 18 42.6 26 44.4 26 44.4 18 ;
+      POLYGON 48.4 18 48.4 26 50.2 26 50.2 18 ;
+      POLYGON 54.2 18 54.2 26 56 26 56 18 ;
+      POLYGON 58 18 58 26 59.8 26 59.8 18 ;
+      POLYGON 63.8 18 63.8 26 65.6 26 65.6 18 ;
+      POLYGON 67.6 18 67.6 26 69.4 26 69.4 18 ;
+      POLYGON 73.4 18 73.4 26 75.2 26 75.2 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 3.8 6.1 3.8 12.6 5.8 12.6 5.8 6.1 ;
+      POLYGON 13.2 6.1 13.2 14.5 15.2 14.5 15.2 6.1 ;
+      POLYGON 10.2 11.1 10.2 17.5 12.2 17.5 12.2 11.1 ;
+      POLYGON 19.2 11.1 19.2 17.5 21.2 17.5 21.2 11.1 ;
+      POLYGON 22.4 11.1 22.4 17.5 24.4 17.5 24.4 11.1 ;
+      POLYGON 45.4 11.1 45.4 17.5 47.4 17.5 47.4 11.1 ;
+      POLYGON 54.4 11.1 54.4 17.5 56.4 17.5 56.4 11.1 ;
+      POLYGON 57.6 11.1 57.6 17.5 59.6 17.5 59.6 11.1 ;
+      POLYGON 16.2 11.1 16.2 20.5 18.2 20.5 18.2 11.1 ;
+      POLYGON 32 11.1 32 20.5 34 20.5 34 11.1 ;
+      POLYGON 51.4 11.1 51.4 20.5 53.4 20.5 53.4 11.1 ;
+      POLYGON 67.2 11.1 67.2 20.5 69.2 20.5 69.2 11.1 ;
+      POLYGON 25.6 11.1 25.6 23.5 27.6 23.5 27.6 11.1 ;
+      POLYGON 38.4 11.1 38.4 23.5 40.4 23.5 40.4 11.1 ;
+      POLYGON 42.2 10.5 42.2 23.5 44.2 23.5 44.2 10.5 ;
+      POLYGON 28.8 11.1 28.8 26.5 30.8 26.5 30.8 11.1 ;
+      POLYGON 35.2 11.1 35.2 26.5 37.2 26.5 37.2 11.1 ;
+      POLYGON 64 11.1 64 26.5 66 26.5 66 11.1 ;
+      POLYGON 70.4 11.1 70.4 26.5 72.4 26.5 72.4 11.1 ;
+    LAYER MET3 SPACING 1 ;
+      POLYGON 3.8 6.1 3.8 8.1 15.2 8.1 15.2 6.1 ;
+      POLYGON 13.2 12.5 13.2 14.5 15.2 14.5 15.2 12.5 ;
+      POLYGON 10.2 15.5 10.2 17.5 24.4 17.5 24.4 15.5 ;
+      POLYGON 45.4 15.5 45.4 17.5 59.6 17.5 59.6 15.5 ;
+      POLYGON 16.2 18.5 16.2 20.5 34 20.5 34 18.5 ;
+      POLYGON 51.4 18.5 51.4 20.5 69.2 20.5 69.2 18.5 ;
+      POLYGON 25.6 21.5 25.6 23.5 44.2 23.5 44.2 21.5 ;
+      POLYGON 28.8 24.5 28.8 26.5 37.2 26.5 37.2 24.5 ;
+      POLYGON 64 24.5 64 26.5 72.4 26.5 72.4 24.5 ;
+  END
+END DFFPOSX1
+
+MACRO DFFNEGX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN DFFNEGX1 0 0 ;
+  SIZE 76.8 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN D
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 7 9.9 9 14.5 ;
+      LAYER MET2 ;
+        RECT 7 7 9 13.1 ;
+    END
+  END D
+  PIN CLK
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 0.6 10 2.6 13.7 ;
+        RECT 13 9.9 15.2 14.5 ;
+      LAYER MET2 ;
+        RECT 0.6 2.9 2.6 12.6 ;
+        RECT 13.2 2.9 15.2 14.5 ;
+      LAYER MET3 ;
+        RECT 0.6 2.9 15.2 4.9 ;
+        RECT 13.2 12.5 15.2 14.5 ;
+    END
+  END CLK
+  PIN Q
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 73.6 9.9 75.6 13.7 ;
+        RECT 58 3.7 60.9 6.9 ;
+        RECT 58 6.9 61.8 7.9 ;
+        RECT 60.8 7.9 61.8 10 ;
+        RECT 60.8 10 62.8 14.5 ;
+        RECT 60.8 14.5 61.8 18 ;
+        RECT 60.8 18 62.8 22.2 ;
+      LAYER MET2 ;
+        RECT 60.8 11.1 62.8 23.5 ;
+        RECT 73.6 11.1 75.6 23.5 ;
+      LAYER MET3 ;
+        RECT 60.8 21.5 75.6 23.5 ;
+    END
+  END Q
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 77.7 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 77.7 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 38.8 18.6 39.4 19.2 ;
+      RECT 38.8 19.8 39.4 20.4 ;
+      RECT 38.8 21 39.4 21.6 ;
+      RECT 43.2 18.6 43.8 19.2 ;
+      RECT 43.2 19.8 43.8 20.4 ;
+      RECT 43.2 21 43.8 21.6 ;
+      RECT 49 18.6 49.6 19.2 ;
+      RECT 49 19.8 49.6 20.4 ;
+      RECT 49 21 49.6 21.6 ;
+      RECT 46.1 18.6 46.7 19.2 ;
+      RECT 46.1 19.8 46.7 20.4 ;
+      RECT 46.1 21 46.7 21.6 ;
+      RECT 54.8 18.6 55.4 19.2 ;
+      RECT 54.8 19.8 55.4 20.4 ;
+      RECT 54.8 21 55.4 21.6 ;
+      RECT 49 18.6 49.6 19.2 ;
+      RECT 49 19.8 49.6 20.4 ;
+      RECT 49 21 49.6 21.6 ;
+      RECT 51.9 18.6 52.5 19.2 ;
+      RECT 51.9 19.8 52.5 20.4 ;
+      RECT 51.9 21 52.5 21.6 ;
+      RECT 39.4 26.7 40 27.3 ;
+      RECT 42.6 26.7 43.2 27.3 ;
+      RECT 58.6 18.6 59.2 19.2 ;
+      RECT 58.6 19.8 59.2 20.4 ;
+      RECT 58.6 21 59.2 21.6 ;
+      RECT 64.4 18.6 65 19.2 ;
+      RECT 64.4 19.8 65 20.4 ;
+      RECT 64.4 21 65 21.6 ;
+      RECT 61.5 18.6 62.1 19.2 ;
+      RECT 61.5 19.8 62.1 20.4 ;
+      RECT 61.5 21 62.1 21.6 ;
+      RECT 45.8 26.7 46.4 27.3 ;
+      RECT 49 26.7 49.6 27.3 ;
+      RECT 52.2 26.7 52.8 27.3 ;
+      RECT 55.4 26.7 56 27.3 ;
+      RECT 68.2 18.6 68.8 19.2 ;
+      RECT 68.2 19.8 68.8 20.4 ;
+      RECT 68.2 21 68.8 21.6 ;
+      RECT 74 18.6 74.6 19.2 ;
+      RECT 74 19.8 74.6 20.4 ;
+      RECT 74 21 74.6 21.6 ;
+      RECT 71.1 18.6 71.7 19.2 ;
+      RECT 71.1 19.8 71.7 20.4 ;
+      RECT 71.1 21 71.7 21.6 ;
+      RECT 58.6 26.7 59.2 27.3 ;
+      RECT 61.8 26.7 62.4 27.3 ;
+      RECT 65 26.7 65.6 27.3 ;
+      RECT 68.2 26.7 68.8 27.3 ;
+      RECT 71.4 26.7 72 27.3 ;
+      RECT 74.6 26.7 75.2 27.3 ;
+      RECT 8 18.6 8.6 19.2 ;
+      RECT 8 19.8 8.6 20.4 ;
+      RECT 8 21 8.6 21.6 ;
+      RECT 13.8 18.6 14.4 19.2 ;
+      RECT 13.8 19.8 14.4 20.4 ;
+      RECT 13.8 21 14.4 21.6 ;
+      RECT 20.2 26.7 20.8 27.3 ;
+      RECT 23.4 26.7 24 27.3 ;
+      RECT 26.6 26.7 27.2 27.3 ;
+      RECT 29.8 26.7 30.4 27.3 ;
+      RECT 10.9 18.6 11.5 19.2 ;
+      RECT 10.9 19.8 11.5 20.4 ;
+      RECT 10.9 21 11.5 21.6 ;
+      RECT 19.6 18.6 20.2 19.2 ;
+      RECT 19.6 19.8 20.2 20.4 ;
+      RECT 19.6 21 20.2 21.6 ;
+      RECT 13.8 18.6 14.4 19.2 ;
+      RECT 13.8 19.8 14.4 20.4 ;
+      RECT 13.8 21 14.4 21.6 ;
+      RECT 33 26.7 33.6 27.3 ;
+      RECT 36.2 26.7 36.8 27.3 ;
+      RECT 16.7 18.6 17.3 19.2 ;
+      RECT 16.7 19.8 17.3 20.4 ;
+      RECT 16.7 21 17.3 21.6 ;
+      RECT 23.4 18.6 24 19.2 ;
+      RECT 23.4 19.8 24 20.4 ;
+      RECT 23.4 21 24 21.6 ;
+      RECT 29.2 18.6 29.8 19.2 ;
+      RECT 29.2 19.8 29.8 20.4 ;
+      RECT 29.2 21 29.8 21.6 ;
+      RECT 26.3 18.6 26.9 19.2 ;
+      RECT 26.3 19.8 26.9 20.4 ;
+      RECT 26.3 21 26.9 21.6 ;
+      RECT 33 18.6 33.6 19.2 ;
+      RECT 33 19.8 33.6 20.4 ;
+      RECT 33 21 33.6 21.6 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 35.9 18.6 36.5 19.2 ;
+      RECT 35.9 19.8 36.5 20.4 ;
+      RECT 35.9 21 36.5 21.6 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 7.4 26.7 8 27.3 ;
+      RECT 10.6 26.7 11.2 27.3 ;
+      RECT 13.8 26.7 14.4 27.3 ;
+      RECT 17 26.7 17.6 27.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+      RECT 23.4 4.3 24 4.9 ;
+      RECT 23.4 5.5 24 6.1 ;
+      RECT 23.4 6.7 24 7.3 ;
+      RECT 29.2 2.5 29.8 3.1 ;
+      RECT 29.2 3.7 29.8 4.3 ;
+      RECT 29.2 4.9 29.8 5.5 ;
+      RECT 13.8 2.5 14.4 3.1 ;
+      RECT 13.8 3.7 14.4 4.3 ;
+      RECT 13.8 4.9 14.4 5.5 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 7.4 -0.3 8 0.3 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 32.8 10.5 33.4 11.1 ;
+      RECT 33 4.3 33.6 4.9 ;
+      RECT 33 5.5 33.6 6.1 ;
+      RECT 33 6.7 33.6 7.3 ;
+      RECT 10.6 -0.3 11.2 0.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 26.6 -0.3 27.2 0.3 ;
+      RECT 29.8 -0.3 30.4 0.3 ;
+      RECT 33 -0.3 33.6 0.3 ;
+      RECT 36.2 -0.3 36.8 0.3 ;
+      RECT 19.8 10.5 20.4 11.1 ;
+      RECT 19.6 4.3 20.2 4.9 ;
+      RECT 19.6 5.5 20.2 6.1 ;
+      RECT 19.6 6.7 20.2 7.3 ;
+      RECT 13.8 2.5 14.4 3.1 ;
+      RECT 13.8 3.7 14.4 4.3 ;
+      RECT 13.8 4.9 14.4 5.5 ;
+      RECT 13.8 -0.3 14.4 0.3 ;
+      RECT 17 -0.3 17.6 0.3 ;
+      RECT 20.2 -0.3 20.8 0.3 ;
+      RECT 23.4 -0.3 24 0.3 ;
+      RECT 7.8 10.5 8.4 11.1 ;
+      RECT 14 10.5 14.6 11.1 ;
+      RECT 8 4.3 8.6 4.9 ;
+      RECT 8 5.5 8.6 6.1 ;
+      RECT 8 6.7 8.6 7.3 ;
+      RECT 23.2 10.5 23.8 11.1 ;
+      RECT 29.4 10.5 30 11.1 ;
+      RECT 49 4.9 49.6 5.5 ;
+      RECT 61.8 -0.3 62.4 0.3 ;
+      RECT 42.6 -0.3 43.2 0.3 ;
+      RECT 58.4 10.5 59 11.1 ;
+      RECT 64.6 10.5 65.2 11.1 ;
+      RECT 58.6 4.3 59.2 4.9 ;
+      RECT 58.6 5.5 59.2 6.1 ;
+      RECT 58.6 6.7 59.2 7.3 ;
+      RECT 64.4 2.5 65 3.1 ;
+      RECT 64.4 3.7 65 4.3 ;
+      RECT 64.4 4.9 65 5.5 ;
+      RECT 39 10.5 39.6 11.1 ;
+      RECT 45.8 -0.3 46.4 0.3 ;
+      RECT 49 -0.3 49.6 0.3 ;
+      RECT 39.4 -0.3 40 0.3 ;
+      RECT 65 -0.3 65.6 0.3 ;
+      RECT 68.2 -0.3 68.8 0.3 ;
+      RECT 71.4 -0.3 72 0.3 ;
+      RECT 74.6 -0.3 75.2 0.3 ;
+      RECT 38.8 2.5 39.4 3.1 ;
+      RECT 38.8 3.7 39.4 4.3 ;
+      RECT 38.8 4.9 39.4 5.5 ;
+      RECT 55 10.5 55.6 11.1 ;
+      RECT 54.8 4.3 55.4 4.9 ;
+      RECT 68 10.5 68.6 11.1 ;
+      RECT 74.2 10.5 74.8 11.1 ;
+      RECT 68.2 4.3 68.8 4.9 ;
+      RECT 68.2 5.5 68.8 6.1 ;
+      RECT 68.2 6.7 68.8 7.3 ;
+      RECT 74 2.5 74.6 3.1 ;
+      RECT 74 3.7 74.6 4.3 ;
+      RECT 74 4.9 74.6 5.5 ;
+      RECT 54.8 5.5 55.4 6.1 ;
+      RECT 54.8 6.7 55.4 7.3 ;
+      RECT 49 2.5 49.6 3.1 ;
+      RECT 49 3.7 49.6 4.3 ;
+      RECT 49 4.9 49.6 5.5 ;
+      RECT 52.2 -0.3 52.8 0.3 ;
+      RECT 55.4 -0.3 56 0.3 ;
+      RECT 58.6 -0.3 59.2 0.3 ;
+      RECT 43 10.5 43.6 11.1 ;
+      RECT 49.2 10.5 49.8 11.1 ;
+      RECT 43.2 4.3 43.8 4.9 ;
+      RECT 43.2 5.5 43.8 6.1 ;
+      RECT 43.2 6.7 43.8 7.3 ;
+      RECT 49 2.5 49.6 3.1 ;
+      RECT 49 3.7 49.6 4.3 ;
+    LAYER VIA1 SPACING 0.8 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 13.8 11.7 14.6 12.5 ;
+      RECT 10.8 11.7 11.6 12.5 ;
+      RECT 19.8 11.7 20.6 12.5 ;
+      RECT 23 11.7 23.8 12.5 ;
+      RECT 16.8 11.7 17.6 12.5 ;
+      RECT 32.6 11.7 33.4 12.5 ;
+      RECT 26.2 11.7 27 12.5 ;
+      RECT 39 11.7 39.8 12.5 ;
+      RECT 29.4 11.7 30.2 12.5 ;
+      RECT 35.8 11.7 36.6 12.5 ;
+      RECT 49 11.7 49.8 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 55 11.7 55.8 12.5 ;
+      RECT 58.2 11.7 59 12.5 ;
+      RECT 52 11.7 52.8 12.5 ;
+      RECT 67.8 11.7 68.6 12.5 ;
+      RECT 61.4 11.7 62.2 12.5 ;
+      RECT 74.2 11.7 75 12.5 ;
+      RECT 64.6 11.7 65.4 12.5 ;
+      RECT 71 11.7 71.8 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 1.2 11 2 11.8 ;
+      RECT 4.4 11 5.2 11.8 ;
+    LAYER VIA2 SPACING 0.6 ;
+      RECT 7.6 11.7 8.4 12.5 ;
+      RECT 13.8 11.7 14.6 12.5 ;
+      RECT 10.8 11.7 11.6 12.5 ;
+      RECT 19.8 11.7 20.6 12.5 ;
+      RECT 23 11.7 23.8 12.5 ;
+      RECT 16.8 11.7 17.6 12.5 ;
+      RECT 32.6 11.7 33.4 12.5 ;
+      RECT 26.2 11.7 27 12.5 ;
+      RECT 39 11.7 39.8 12.5 ;
+      RECT 29.4 11.7 30.2 12.5 ;
+      RECT 35.8 11.7 36.6 12.5 ;
+      RECT 49 11.7 49.8 12.5 ;
+      RECT 46 11.7 46.8 12.5 ;
+      RECT 55 11.7 55.8 12.5 ;
+      RECT 58.2 11.7 59 12.5 ;
+      RECT 52 11.7 52.8 12.5 ;
+      RECT 67.8 11.7 68.6 12.5 ;
+      RECT 61.4 11.7 62.2 12.5 ;
+      RECT 74.2 11.7 75 12.5 ;
+      RECT 64.6 11.7 65.4 12.5 ;
+      RECT 71 11.7 71.8 12.5 ;
+      RECT 42.8 11.7 43.6 12.5 ;
+      RECT 1.2 11 2 11.8 ;
+      RECT 4.4 11 5.2 11.8 ;
+    LAYER VIA2 SPACING 0.8 ;
+      RECT 13.8 13.1 14.6 13.9 ;
+      RECT 10.8 16.1 11.6 16.9 ;
+      RECT 19.8 16.1 20.6 16.9 ;
+      RECT 23 16.1 23.8 16.9 ;
+      RECT 16.8 19.1 17.6 19.9 ;
+      RECT 32.6 19.1 33.4 19.9 ;
+      RECT 26.2 22.1 27 22.9 ;
+      RECT 39 22.1 39.8 22.9 ;
+      RECT 29.4 25.1 30.2 25.9 ;
+      RECT 35.8 25.1 36.6 25.9 ;
+      RECT 49 13.1 49.8 13.9 ;
+      RECT 46 16.1 46.8 16.9 ;
+      RECT 55 16.1 55.8 16.9 ;
+      RECT 58.2 16.1 59 16.9 ;
+      RECT 52 19.1 52.8 19.9 ;
+      RECT 67.8 19.1 68.6 19.9 ;
+      RECT 61.4 22.1 62.2 22.9 ;
+      RECT 74.2 22.1 75 22.9 ;
+      RECT 64.6 25.1 65.4 25.9 ;
+      RECT 71 25.1 71.8 25.9 ;
+      RECT 1.2 3.5 2 4.3 ;
+      RECT 13.8 3.5 14.6 4.3 ;
+      RECT 4.4 6.7 5.2 7.5 ;
+      RECT 49 6.7 49.8 7.5 ;
+      RECT 42.8 22.1 43.6 22.9 ;
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 13.8 13.1 14.6 13.9 ;
+      RECT 10.8 16.1 11.6 16.9 ;
+      RECT 19.8 16.1 20.6 16.9 ;
+      RECT 23 16.1 23.8 16.9 ;
+      RECT 16.8 19.1 17.6 19.9 ;
+      RECT 32.6 19.1 33.4 19.9 ;
+      RECT 26.2 22.1 27 22.9 ;
+      RECT 39 22.1 39.8 22.9 ;
+      RECT 29.4 25.1 30.2 25.9 ;
+      RECT 35.8 25.1 36.6 25.9 ;
+      RECT 49 13.1 49.8 13.9 ;
+      RECT 46 16.1 46.8 16.9 ;
+      RECT 55 16.1 55.8 16.9 ;
+      RECT 58.2 16.1 59 16.9 ;
+      RECT 52 19.1 52.8 19.9 ;
+      RECT 67.8 19.1 68.6 19.9 ;
+      RECT 61.4 22.1 62.2 22.9 ;
+      RECT 74.2 22.1 75 22.9 ;
+      RECT 64.6 25.1 65.4 25.9 ;
+      RECT 71 25.1 71.8 25.9 ;
+      RECT 1.2 3.5 2 4.3 ;
+      RECT 13.8 3.5 14.6 4.3 ;
+      RECT 4.4 6.7 5.2 7.5 ;
+      RECT 49 6.7 49.8 7.5 ;
+      RECT 42.8 22.1 43.6 22.9 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 13.2 1 13.2 6.1 15 6.1 15 1 ;
+      POLYGON 28.6 1 28.6 6.1 30.4 6.1 30.4 1 ;
+      POLYGON 38.2 1 38.2 6.1 40 6.1 40 1 ;
+      POLYGON 48.4 1 48.4 6.1 50.2 6.1 50.2 1 ;
+      POLYGON 63.8 1 63.8 6.1 65.6 6.1 65.6 1 ;
+      POLYGON 73.4 1 73.4 6.1 75.2 6.1 75.2 1 ;
+      POLYGON 19.2 9.9 19.2 13.7 21.2 13.7 21.2 9.9 ;
+      POLYGON 22.4 9.9 22.4 13.7 24.4 13.7 24.4 9.9 ;
+      POLYGON 28.8 9.9 28.8 13.7 30.8 13.7 30.8 9.9 ;
+      POLYGON 32 9.9 32 13.7 34 13.7 34 9.9 ;
+      POLYGON 38.4 9.9 38.4 13.7 40.4 13.7 40.4 9.9 ;
+      POLYGON 54.4 9.9 54.4 13.7 56.4 13.7 56.4 9.9 ;
+      POLYGON 57.6 9.9 57.6 13.7 59.6 13.7 59.6 9.9 ;
+      POLYGON 64 9.9 64 13.7 66 13.7 66 9.9 ;
+      POLYGON 67.2 9.9 67.2 13.7 69.2 13.7 69.2 9.9 ;
+      POLYGON 42.2 9.9 42.2 14.5 44.2 14.5 44.2 9.9 ;
+      POLYGON 48.2 9.9 48.2 14.5 50.4 14.5 50.4 9.9 ;
+      POLYGON 7.4 3.7 7.4 6.9 10.3 6.9 10.3 3.7 ;
+      POLYGON 7.4 6.9 7.4 7.9 11.2 7.9 11.2 6.9 ;
+      POLYGON 10.2 7.9 10.2 10 11.2 10 11.2 7.9 ;
+      POLYGON 10.2 10 10.2 13.7 12.2 13.7 12.2 10 ;
+      POLYGON 10.2 13.7 10.2 18 11.2 18 11.2 13.7 ;
+      POLYGON 10.2 18 10.2 22.2 12.2 22.2 12.2 18 ;
+      POLYGON 17.9 3.7 17.9 6.9 20.8 6.9 20.8 3.7 ;
+      POLYGON 17 6.9 17 7.9 20.8 7.9 20.8 6.9 ;
+      POLYGON 17 7.9 17 10 18 10 18 7.9 ;
+      POLYGON 16 10 16 11.1 18 11.1 18 10 ;
+      POLYGON 16 11.1 16 13.1 18.2 13.1 18.2 11.1 ;
+      POLYGON 16 13.1 16 13.7 18 13.7 18 13.1 ;
+      POLYGON 17 13.7 17 18 18 18 18 13.7 ;
+      POLYGON 16 18 16 22.2 18 22.2 18 18 ;
+      POLYGON 22.8 3.7 22.8 6.9 25.7 6.9 25.7 3.7 ;
+      POLYGON 22.8 6.9 22.8 7.9 26.6 7.9 26.6 6.9 ;
+      POLYGON 25.6 7.9 25.6 10 26.6 10 26.6 7.9 ;
+      POLYGON 25.6 10 25.6 14.5 27.6 14.5 27.6 10 ;
+      POLYGON 25.6 14.5 25.6 18 26.6 18 26.6 14.5 ;
+      POLYGON 25.6 18 25.6 22.2 27.6 22.2 27.6 18 ;
+      POLYGON 32.4 3.7 32.4 6.9 35.3 6.9 35.3 3.7 ;
+      POLYGON 32.4 6.9 32.4 7.9 36.2 7.9 36.2 6.9 ;
+      POLYGON 35.2 7.9 35.2 10 36.2 10 36.2 7.9 ;
+      POLYGON 35.2 10 35.2 13.7 37.2 13.7 37.2 10 ;
+      POLYGON 35.2 13.7 35.2 18 36.2 18 36.2 13.7 ;
+      POLYGON 35.2 18 35.2 22.2 37.2 22.2 37.2 18 ;
+      POLYGON 42.6 3.7 42.6 6.9 45.5 6.9 45.5 3.7 ;
+      POLYGON 42.6 6.9 42.6 7.9 46.4 7.9 46.4 6.9 ;
+      POLYGON 45.4 7.9 45.4 10 46.4 10 46.4 7.9 ;
+      POLYGON 45.4 10 45.4 13.7 47.4 13.7 47.4 10 ;
+      POLYGON 45.4 13.7 45.4 18 46.4 18 46.4 13.7 ;
+      POLYGON 45.4 18 45.4 22.2 47.4 22.2 47.4 18 ;
+      POLYGON 53.1 3.7 53.1 6.9 56 6.9 56 3.7 ;
+      POLYGON 52.2 6.9 52.2 7.9 56 7.9 56 6.9 ;
+      POLYGON 52.2 7.9 52.2 10 53.2 10 53.2 7.9 ;
+      POLYGON 51.2 10 51.2 11.1 53.2 11.1 53.2 10 ;
+      POLYGON 51.2 11.1 51.2 13.1 53.4 13.1 53.4 11.1 ;
+      POLYGON 51.2 13.1 51.2 13.7 53.2 13.7 53.2 13.1 ;
+      POLYGON 52.2 13.7 52.2 18 53.2 18 53.2 13.7 ;
+      POLYGON 51.2 18 51.2 22.2 53.2 22.2 53.2 18 ;
+      POLYGON 67.6 3.7 67.6 6.9 70.5 6.9 70.5 3.7 ;
+      POLYGON 67.6 6.9 67.6 7.9 71.4 7.9 71.4 6.9 ;
+      POLYGON 70.4 7.9 70.4 10 71.4 10 71.4 7.9 ;
+      POLYGON 70.4 10 70.4 13.7 72.4 13.7 72.4 10 ;
+      POLYGON 70.4 13.7 70.4 18 71.4 18 71.4 13.7 ;
+      POLYGON 70.4 18 70.4 22.2 72.4 22.2 72.4 18 ;
+      POLYGON 4 1.9 4 9.9 5.8 9.9 5.8 1.9 ;
+      POLYGON 3.7 9.9 3.7 12.6 6.1 12.6 6.1 9.9 ;
+      POLYGON 4 12.6 4 22.4 5.8 22.4 5.8 12.6 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+      POLYGON 7.4 18 7.4 26 9.2 26 9.2 18 ;
+      POLYGON 13.2 18 13.2 26 15 26 15 18 ;
+      POLYGON 19 18 19 26 20.8 26 20.8 18 ;
+      POLYGON 22.8 18 22.8 26 24.6 26 24.6 18 ;
+      POLYGON 28.6 18 28.6 26 30.4 26 30.4 18 ;
+      POLYGON 32.4 18 32.4 26 34.2 26 34.2 18 ;
+      POLYGON 38.2 18 38.2 26 40 26 40 18 ;
+      POLYGON 42.6 18 42.6 26 44.4 26 44.4 18 ;
+      POLYGON 48.4 18 48.4 26 50.2 26 50.2 18 ;
+      POLYGON 54.2 18 54.2 26 56 26 56 18 ;
+      POLYGON 58 18 58 26 59.8 26 59.8 18 ;
+      POLYGON 63.8 18 63.8 26 65.6 26 65.6 18 ;
+      POLYGON 67.6 18 67.6 26 69.4 26 69.4 18 ;
+      POLYGON 73.4 18 73.4 26 75.2 26 75.2 18 ;
+    LAYER MET2 SPACING 1.2 ;
+      POLYGON 3.8 6.1 3.8 12.6 5.8 12.6 5.8 6.1 ;
+      POLYGON 48.4 6.1 48.4 14.5 50.4 14.5 50.4 6.1 ;
+      POLYGON 10.2 11.1 10.2 17.5 12.2 17.5 12.2 11.1 ;
+      POLYGON 19.2 11.1 19.2 17.5 21.2 17.5 21.2 11.1 ;
+      POLYGON 22.4 11.1 22.4 17.5 24.4 17.5 24.4 11.1 ;
+      POLYGON 45.4 11.1 45.4 17.5 47.4 17.5 47.4 11.1 ;
+      POLYGON 54.4 11.1 54.4 17.5 56.4 17.5 56.4 11.1 ;
+      POLYGON 57.6 11.1 57.6 17.5 59.6 17.5 59.6 11.1 ;
+      POLYGON 16.2 11.1 16.2 20.5 18.2 20.5 18.2 11.1 ;
+      POLYGON 32 11.1 32 20.5 34 20.5 34 11.1 ;
+      POLYGON 51.4 11.1 51.4 20.5 53.4 20.5 53.4 11.1 ;
+      POLYGON 67.2 11.1 67.2 20.5 69.2 20.5 69.2 11.1 ;
+      POLYGON 25.6 11.1 25.6 23.5 27.6 23.5 27.6 11.1 ;
+      POLYGON 38.4 11.1 38.4 23.5 40.4 23.5 40.4 11.1 ;
+      POLYGON 42.2 10.5 42.2 23.5 44.2 23.5 44.2 10.5 ;
+      POLYGON 28.8 11.1 28.8 26.5 30.8 26.5 30.8 11.1 ;
+      POLYGON 35.2 11.1 35.2 26.5 37.2 26.5 37.2 11.1 ;
+      POLYGON 64 11.1 64 26.5 66 26.5 66 11.1 ;
+      POLYGON 70.4 11.1 70.4 26.5 72.4 26.5 72.4 11.1 ;
+    LAYER MET3 SPACING 1 ;
+      POLYGON 3.8 6.1 3.8 8.1 50.4 8.1 50.4 6.1 ;
+      POLYGON 48.4 12.5 48.4 14.5 50.4 14.5 50.4 12.5 ;
+      POLYGON 10.2 15.5 10.2 17.5 24.4 17.5 24.4 15.5 ;
+      POLYGON 45.4 15.5 45.4 17.5 59.6 17.5 59.6 15.5 ;
+      POLYGON 16.2 18.5 16.2 20.5 34 20.5 34 18.5 ;
+      POLYGON 51.4 18.5 51.4 20.5 69.2 20.5 69.2 18.5 ;
+      POLYGON 25.6 21.5 25.6 23.5 44.2 23.5 44.2 21.5 ;
+      POLYGON 28.8 24.5 28.8 26.5 37.2 26.5 37.2 24.5 ;
+      POLYGON 64 24.5 64 26.5 72.4 26.5 72.4 24.5 ;
+  END
+END DFFNEGX1
+
+MACRO TIEHIX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN TIEHIX1 0 0 ;
+  SIZE 6.4 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 4 1.9 5.8 12.5 ;
+        RECT 3.8 12.5 5.8 14.5 ;
+        RECT 4 14.5 5.8 22.4 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 7.3 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 7.3 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.9 1 0.9 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 0.9 4.9 0.9 10 1.9 10 1.9 4.9 ;
+      POLYGON 0.6 10 0.6 13.7 2.6 13.7 2.6 10 ;
+      POLYGON 0.95 18 0.95 26 2.75 26 2.75 18 ;
+  END
+END TIEHIX1
+
+MACRO TIELOX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN TIELOX1 0 0 ;
+  SIZE 6.4 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN Y
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    PORT
+      LAYER MET1 ;
+        RECT 4 1.9 5.8 12.5 ;
+        RECT 3.8 12.5 5.8 14.5 ;
+        RECT 4 14.5 5.8 22.4 ;
+    END
+  END Y
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 7.3 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 7.3 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 4.2 -0.3 4.8 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.2 26.7 4.8 27.3 ;
+      RECT 1.4 12.5 2 13.1 ;
+      RECT 1.55 2.5 2.15 3.1 ;
+      RECT 1.55 3.7 2.15 4.3 ;
+      RECT 1.55 18.6 2.15 19.2 ;
+      RECT 1.55 19.8 2.15 20.4 ;
+      RECT 1.55 21 2.15 21.6 ;
+      RECT 4.6 2.5 5.2 3.1 ;
+      RECT 4.6 3.7 5.2 4.3 ;
+      RECT 4.6 18.6 5.2 19.2 ;
+      RECT 4.6 19.8 5.2 20.4 ;
+      RECT 4.6 21 5.2 21.6 ;
+    LAYER MET1 SPACING 0.8 ;
+      POLYGON 0.95 1 0.95 4.9 2.75 4.9 2.75 1 ;
+      POLYGON 0.6 10 0.6 13.7 2.6 13.7 2.6 10 ;
+      POLYGON 0.9 13.7 0.9 18 1.9 18 1.9 13.7 ;
+      POLYGON 0.9 18 0.9 26 2.75 26 2.75 18 ;
+  END
+END TIELOX1
+
+MACRO FILLX1
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN FILLX1 0 0 ;
+  SIZE 3.2 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 4.1 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 4.1 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 1.6 -0.3 2.2 0.3 ;
+      RECT 1.6 26.7 2.2 27.3 ;
+  END
+END FILLX1
+
+MACRO FILLX2
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN FILLX2 0 0 ;
+  SIZE 6.4 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 7.3 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 7.3 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 4.8 -0.3 5.4 0.3 ;
+      RECT 4.8 26.7 5.4 27.3 ;
+  END
+END FILLX2
+
+MACRO FILLX3
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN FILLX3 0 0 ;
+  SIZE 9.6 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 10.5 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 10.5 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 8 -0.3 8.6 0.3 ;
+      RECT 8 26.7 8.6 27.3 ;
+  END
+END FILLX3
+
+MACRO FILLX4
+  CLASS CORE ;
+  ORIGIN 0 0 ;
+  FOREIGN FILLX4 0 0 ;
+  SIZE 12.8 BY 27 ;
+  SYMMETRY X Y ;
+  SITE core ;
+  PIN VDD
+    DIRECTION INOUT ;
+    USE POWER ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 26 13.7 28 ;
+    END
+  END VDD
+  PIN VSS
+    DIRECTION INOUT ;
+    USE GROUND ;
+    SHAPE ABUTMENT ;
+    PORT
+      LAYER MET1 ;
+        RECT -0.9 -1 13.7 1 ;
+    END
+  END VSS
+  OBS
+    LAYER VIA1 SPACING 0.6 ;
+      RECT 1 -0.3 1.6 0.3 ;
+      RECT 1 26.7 1.6 27.3 ;
+      RECT 11.2 -0.3 11.8 0.3 ;
+      RECT 11.2 26.7 11.8 27.3 ;
+  END
+END FILLX4
+
+END LIBRARY

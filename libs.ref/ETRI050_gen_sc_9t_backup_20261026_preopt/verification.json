@@ -1,0 +1,363 @@
+{
+  "status": "PHYSICAL_VERIFIED_NOT_CHARACTERIZED",
+  "date": "2026-10-26",
+  "library": "ETRI050_gen_sc_9t",
+  "generated_by": "tools/sc9t_ledger.py",
+  "cells": [
+    "AND2X1",
+    "AND2X2",
+    "AOI21X1",
+    "AOI22X1",
+    "BUFX2",
+    "BUFX4",
+    "CLKBUFX1",
+    "CLKBUFX2",
+    "CLKBUFX4",
+    "DFFNEGX1",
+    "DFFPOSX1",
+    "DFFSRX1",
+    "FAX1",
+    "FILLX1",
+    "FILLX2",
+    "FILLX3",
+    "FILLX4",
+    "HAX1",
+    "INVX1",
+    "INVX2",
+    "INVX4",
+    "INVX8",
+    "LATCHNAND1",
+    "LATCHSRX1",
+    "LATCHX1",
+    "MUX2X1",
+    "NAND2X1",
+    "NAND3X1",
+    "NOR2X1",
+    "NOR3X1",
+    "OAI21X1",
+    "OAI22X1",
+    "OR2X1",
+    "OR2X2",
+    "TBUFX1",
+    "TBUFX2",
+    "TGX1",
+    "TIEHIX1",
+    "TIELOX1",
+    "XNOR2X1",
+    "XOR2X1"
+  ],
+  "logic_cells": 37,
+  "fill_cells": 4,
+  "checks": {
+    "drc_single": "PASS 41/41",
+    "row_matrix": {
+      "lateral_pairs": 3362,
+      "stacked_pairs": 1681,
+      "items": 0,
+      "categories": {}
+    },
+    "klayout_lvs": "PASS 37/37",
+    "size_vs_lef": "PASS 41/41",
+    "function": "PASS 37/37"
+  },
+  "failures": {
+    "drc": [],
+    "lvs": [],
+    "function": [],
+    "size_mismatch": []
+  },
+  "geometry": {
+    "AND2X1": {
+      "width_um": 16.0,
+      "height_um": 27.0,
+      "area_um2": 432.0,
+      "sites": 5.0,
+      "size_matches_lef": true
+    },
+    "AND2X2": {
+      "width_um": 19.2,
+      "height_um": 27.0,
+      "area_um2": 518.4,
+      "sites": 5.999999999999999,
+      "size_matches_lef": true
+    },
+    "AOI21X1": {
+      "width_um": 16.0,
+      "height_um": 27.0,
+      "area_um2": 432.0,
+      "sites": 5.0,
+      "size_matches_lef": true
+    },
+    "AOI22X1": {
+      "width_um": 35.2,
+      "height_um": 27.0,
+      "area_um2": 950.4000000000001,
+      "sites": 11.0,
+      "size_matches_lef": true
+    },
+    "BUFX2": {
+      "width_um": 12.8,
+      "height_um": 27.0,
+      "area_um2": 345.6,
+      "sites": 4.0,
+      "size_matches_lef": true
+    },
+    "BUFX4": {
+      "width_um": 22.4,
+      "height_um": 27.0,
+      "area_um2": 604.8,
+      "sites": 6.999999999999999,
+      "size_matches_lef": true
+    },
+    "CLKBUFX1": {
+      "width_um": 12.8,
+      "height_um": 27.0,
+      "area_um2": 345.6,
+      "sites": 4.0,
+      "size_matches_lef": true
+    },
+    "CLKBUFX2": {
+      "width_um": 16.0,
+      "height_um": 27.0,
+      "area_um2": 432.0,
+      "sites": 5.0,
+      "size_matches_lef": true
+    },
+    "CLKBUFX4": {
+      "width_um": 25.6,
+      "height_um": 27.0,
+      "area_um2": 691.2,
+      "sites": 8.0,
+      "size_matches_lef": true
+    },
+    "DFFNEGX1": {
+      "width_um": 89.6,
+      "height_um": 27.0,
+      "area_um2": 2419.2,
+      "sites": 27.999999999999996,
+      "size_matches_lef": true
+    },
+    "DFFPOSX1": {
+      "width_um": 83.2,
+      "height_um": 27.0,
+      "area_um2": 2246.4,
+      "sites": 26.0,
+      "size_matches_lef": true
+    },
+    "DFFSRX1": {
+      "width_um": 102.4,
+      "height_um": 27.0,
+      "area_um2": 2764.8,
+      "sites": 32.0,
+      "size_matches_lef": true
+    },
+    "FAX1": {
+      "width_um": 89.6,
+      "height_um": 27.0,
+      "area_um2": 2419.2,
+      "sites": 27.999999999999996,
+      "size_matches_lef": true
+    },
+    "FILLX1": {
+      "width_um": 3.2,
+      "height_um": 27.0,
+      "area_um2": 86.4,
+      "sites": 1.0,
+      "size_matches_lef": true
+    },
+    "FILLX2": {
+      "width_um": 6.4,
+      "height_um": 27.0,
+      "area_um2": 172.8,
+      "sites": 2.0,
+      "size_matches_lef": true
+    },
+    "FILLX3": {
+      "width_um": 9.6,
+      "height_um": 27.0,
+      "area_um2": 259.2,
+      "sites": 2.9999999999999996,
+      "size_matches_lef": true
+    },
+    "FILLX4": {
+      "width_um": 12.8,
+      "height_um": 27.0,
+      "area_um2": 345.6,
+      "sites": 4.0,
+      "size_matches_lef": true
+    },
+    "HAX1": {
+      "width_um": 44.8,
+      "height_um": 27.0,
+      "area_um2": 1209.6,
+      "sites": 13.999999999999998,
+      "size_matches_lef": true
+    },
+    "INVX1": {
+      "width_um": 6.4,
+      "height_um": 27.0,
+      "area_um2": 172.8,
+      "sites": 2.0,
+      "size_matches_lef": true
+    },
+    "INVX2": {
+      "width_um": 9.6,
+      "height_um": 27.0,
+      "area_um2": 259.2,
+      "sites": 2.9999999999999996,
+      "size_matches_lef": true
+    },
+    "INVX4": {
+      "width_um": 16.0,
+      "height_um": 27.0,
+      "area_um2": 432.0,
+      "sites": 5.0,
+      "size_matches_lef": true
+    },
+    "INVX8": {
+      "width_um": 25.6,
+      "height_um": 27.0,
+      "area_um2": 691.2,
+      "sites": 8.0,
+      "size_matches_lef": true
+    },
+    "LATCHNAND1": {
+      "width_um": 38.4,
+      "height_um": 27.0,
+      "area_um2": 1036.8,
+      "sites": 11.999999999999998,
+      "size_matches_lef": true
+    },
+    "LATCHSRX1": {
+      "width_um": 57.6,
+      "height_um": 27.0,
+      "area_um2": 1555.2,
+      "sites": 18.0,
+      "size_matches_lef": true
+    },
+    "LATCHX1": {
+      "width_um": 57.6,
+      "height_um": 27.0,
+      "area_um2": 1555.2,
+      "sites": 18.0,
+      "size_matches_lef": true
+    },
+    "MUX2X1": {
+      "width_um": 32.0,
+      "height_um": 27.0,
+      "area_um2": 864.0,
+      "sites": 10.0,
+      "size_matches_lef": true
+    },
+    "NAND2X1": {
+      "width_um": 9.6,
+      "height_um": 27.0,
+      "area_um2": 259.2,
+      "sites": 2.9999999999999996,
+      "size_matches_lef": true
+    },
+    "NAND3X1": {
+      "width_um": 16.0,
+      "height_um": 27.0,
+      "area_um2": 432.0,
+      "sites": 5.0,
+      "size_matches_lef": true
+    },
+    "NOR2X1": {
+      "width_um": 9.6,
+      "height_um": 27.0,
+      "area_um2": 259.2,
+      "sites": 2.9999999999999996,
+      "size_matches_lef": true
+    },
+    "NOR3X1": {
+      "width_um": 16.0,
+      "height_um": 27.0,
+      "area_um2": 432.0,
+      "sites": 5.0,
+      "size_matches_lef": true
+    },
+    "OAI21X1": {
+      "width_um": 16.0,
+      "height_um": 27.0,
+      "area_um2": 432.0,
+      "sites": 5.0,
+      "size_matches_lef": true
+    },
+    "OAI22X1": {
+      "width_um": 19.2,
+      "height_um": 27.0,
+      "area_um2": 518.4,
+      "sites": 5.999999999999999,
+      "size_matches_lef": true
+    },
+    "OR2X1": {
+      "width_um": 16.0,
+      "height_um": 27.0,
+      "area_um2": 432.0,
+      "sites": 5.0,
+      "size_matches_lef": true
+    },
+    "OR2X2": {
+      "width_um": 19.2,
+      "height_um": 27.0,
+      "area_um2": 518.4,
+      "sites": 5.999999999999999,
+      "size_matches_lef": true
+    },
+    "TBUFX1": {
+      "width_um": 19.2,
+      "height_um": 27.0,
+      "area_um2": 518.4,
+      "sites": 5.999999999999999,
+      "size_matches_lef": true
+    },
+    "TBUFX2": {
+      "width_um": 19.2,
+      "height_um": 27.0,
+      "area_um2": 518.4,
+      "sites": 5.999999999999999,
+      "size_matches_lef": true
+    },
+    "TGX1": {
+      "width_um": 12.8,
+      "height_um": 27.0,
+      "area_um2": 345.6,
+      "sites": 4.0,
+      "size_matches_lef": true
+    },
+    "TIEHIX1": {
+      "width_um": 6.4,
+      "height_um": 27.0,
+      "area_um2": 172.8,
+      "sites": 2.0,
+      "size_matches_lef": true
+    },
+    "TIELOX1": {
+      "width_um": 6.4,
+      "height_um": 27.0,
+      "area_um2": 172.8,
+      "sites": 2.0,
+      "size_matches_lef": true
+    },
+    "XNOR2X1": {
+      "width_um": 32.0,
+      "height_um": 27.0,
+      "area_um2": 864.0,
+      "sites": 10.0,
+      "size_matches_lef": true
+    },
+    "XOR2X1": {
+      "width_um": 25.6,
+      "height_um": 27.0,
+      "area_um2": 691.2,
+      "sites": 8.0,
+      "size_matches_lef": true
+    }
+  },
+  "limits": [
+    "Physical checks only; no Liberty, corners, PEX-based signoff or vendor signoff.",
+    "Magic/Netgen is not part of this gate; run verify_magic_extraction.py per cell.",
+    "Cell names collide with the vendor 12T library."
+  ]
+}

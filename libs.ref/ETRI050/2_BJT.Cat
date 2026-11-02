@@ -1,0 +1,8 @@
+TDMCHECKPOINT="1.0"
+NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell/npn10 type="cell"
+NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell/npn2 type="cell"
+NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell/npn5 type="cell"
+NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell/pnp10 type="cell"
+NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell/pnp2 type="cell"
+NSPL_0p5um_Analog_CMOS_2P3M_5V_V1p1_pcell/pnp5 type="cell"
+keepEmptyCategory type="unknown"

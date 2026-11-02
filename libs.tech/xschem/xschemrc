@@ -1,0 +1,15 @@
+# ETRI 0.5um NSPL xschem setup
+# Usage: xschem --rcfile libs.tech/xschem/xschemrc
+set pdk_dir [file normalize [file join [file dirname [info script]] ../..]]
+set symbol_dir [file join $pdk_dir libs.tech xschem symbols]
+set model_lib [file join $pdk_dir libs.tech models 05cmos_model_260210.lib]
+
+if {[info exists XSCHEM_LIBRARY_PATH] && $XSCHEM_LIBRARY_PATH ne ""} {
+    set xschem_library_path "$symbol_dir:$XSCHEM_LIBRARY_PATH"
+} elseif {[info exists xschem_library_path] && $xschem_library_path ne ""} {
+    set xschem_library_path "$symbol_dir:$xschem_library_path"
+} else {
+    set xschem_library_path $symbol_dir
+}
+set XSCHHEM_SYMBOL_PATH $symbol_dir
+set spice_netlist_commands "* ETRI 0.5um NSPL models\n.lib \"$model_lib\" MOS\n"

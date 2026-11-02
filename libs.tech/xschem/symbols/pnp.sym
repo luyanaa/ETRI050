@@ -1,0 +1,25 @@
+v {xschem version=3.4.7 file_version=1.2
+* ETRI 0.5um vertical PNP
+}
+G {}
+K {type=pnp
+spiceprefix=q
+format="@spiceprefix@name @pinlist @model area=@area"
+template="name=Q1 area=1 model=pnp10"
+}
+V {}
+S {}
+E {}
+
+L 4 -15 0 -5 0 {}
+L 4 -5 -8 -5 8 {}
+L 4 -5 4 8 12 {}
+L 4 -5 -4 8 -12 {}
+L 4 8 -12 8 12 {}
+B 5 -5 10 -5 15 {name=C dir=inout}
+B 5 -5 -15 -5 -10 {name=E dir=inout}
+B 5 -20 0 -15 0 {name=B dir=in}
+T {C} -5 12 0 0 0.15 0.15 {}
+T {E} -5 -12 0 0 0.15 0.15 {}
+T {B} -18 0 0 0 0.15 0.15 {}
+T {@name} -10 20 0 1 0.2 0.2 {}

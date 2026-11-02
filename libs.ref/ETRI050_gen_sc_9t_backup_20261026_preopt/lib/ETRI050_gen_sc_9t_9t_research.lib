@@ -1,0 +1,1456 @@
+/*
+ * ============================================================================
+ *  RESEARCH-ONLY LIBERTY VIEW - NOT FOR SIGNOFF
+ * ============================================================================
+ *  Derived from the ETRI050 study model cards (libs.tech/models) with ngspice,
+ *  at 5.0 V and 25 C, one input slew pair and three output loads.
+ *
+ *  AGENTS.md section 1: "严禁使用当前卡生成正式 Liberty (.lib) 时序库".
+ *  This file is therefore NOT a formal timing view. It must not be shipped to
+ *  a foundry, used for signoff, or quoted as an ETRI guarantee. Every number
+ *  here is reproducible from audit/char_*/decks and characterisation.json.
+ *
+ *  Library   : ETRI050 9T prototype (27 um row)
+ *  Corners   : typical only (one model card, no SS/FF or temperature sweep)
+ *  Inputs    : vdd 5.0 V, temperature 25 C, one toggle per input, other inputs
+ *              held at their enabling level
+ *  Tables    : 2 input transitions x 3 output loads (coarse, not interpolated
+ *              against silicon)
+ * ============================================================================
+ */
+
+library (ETRI050_gen_sc_9t_9t_research) {
+  delay_model : table_lookup;
+  time_unit : "1ns";
+  voltage_unit : "1V";
+  current_unit : "1mA";
+  leakage_power_unit : "1uW";
+  capacitive_load_unit (1, ff);
+  pulling_resistance_unit : "1kohm";
+  nom_process : 1.0;
+  nom_temperature : 25.0;
+  nom_voltage : 5.0;
+  operating_conditions (typical) {
+    process : 1.0; temperature : 25.0; voltage : 5.0;
+  }
+  default_operating_conditions : typical;
+  lu_table_template (nldm_2x3) {
+    variable_1 : input_net_transition;
+    variable_2 : total_output_net_capacitance;
+    index_1 ("0.100, 0.500");
+    index_2 ("5.0, 10.0, 20.0");
+  }
+  lu_table_template (nldm_1xn) {
+    variable_1 : total_output_net_capacitance;
+    index_1 ("5.0, 10.0, 20.0");
+  }
+  cell (AND2X1) {
+    area : 432.000;
+    pin (A) {
+      direction : input;
+      capacitance : 27.3245;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 26.7406;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.278188, 3.289207, 3.309553", "3.753597, 3.764700, 3.784952");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.048562, 3.058915, 3.078311", "2.676918, 2.687140, 2.706382");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.087021, 0.102526, 0.133101", "0.095934, 0.111033, 0.140809");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.100315, 0.117653, 0.152227", "0.107894, 0.125617, 0.160321");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("3.323862, 3.335558, 3.356818", "3.805952, 3.817468, 3.838397");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.064198, 3.074551, 3.093952", "2.668328, 2.678802, 2.698309");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.104988, 0.119785, 0.148957", "0.109751, 0.124322, 0.153017");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.100461, 0.117743, 0.152280", "0.110633, 0.127614, 0.161686");
+        }
+      }
+    }
+  }
+  cell (AND2X2) {
+    area : 518.400;
+    pin (A) {
+      direction : input;
+      capacitance : 27.3236;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 26.7405;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.306755, 3.312976, 3.324709", "3.785025, 3.791112, 3.802605");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.069463, 3.075148, 3.085921", "2.705929, 2.711597, 2.722306");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.095623, 0.103321, 0.118583", "0.102760, 0.110383, 0.125289");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.102838, 0.111532, 0.129051", "0.110951, 0.119519, 0.136964");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("3.351979, 3.358655, 3.371114", "3.833026, 3.839605, 3.851910");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.085259, 3.090944, 3.101715", "2.692077, 2.697847, 2.708706");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.115539, 0.123057, 0.137868", "0.118051, 0.125655, 0.140476");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.102913, 0.111605, 0.129020", "0.111621, 0.120266, 0.137548");
+        }
+      }
+    }
+  }
+  cell (AOI21X1) {
+    area : 432.000;
+    pin (A) {
+      direction : input;
+      capacitance : 29.2250;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 29.2250;
+    }
+    pin (C) {
+      direction : input;
+      capacitance : 13.0279;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!C";
+      timing () {
+        related_pin : "C";
+        cell_fall (nldm_2x3) {
+          values ("0.089343, 0.097952, 0.115013", "0.130449, 0.141862, 0.163144");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.078206, 0.085980, 0.101499", "0.131004, 0.141693, 0.161557");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.102258, 0.117849, 0.149495", "0.181090, 0.195461, 0.222046");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.142389, 0.159236, 0.193303", "0.233233, 0.245153, 0.271905");
+        }
+      }
+    }
+  }
+  cell (AOI22X1) {
+    area : 950.400;
+    pin (A) {
+      direction : input;
+      capacitance : 27.3242;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 26.7406;
+    }
+    pin (C) {
+      direction : input;
+      capacitance : 27.3242;
+    }
+    pin (D) {
+      direction : input;
+      capacitance : 26.7406;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.289875, 0.300978, 0.321400", "0.322463, 0.333562, 0.353979");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.280284, 0.290583, 0.309956", "0.355696, 0.365969, 0.385302");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.090422, 0.105816, 0.136222", "0.091599, 0.106978, 0.137177");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.102656, 0.120027, 0.154793", "0.103096, 0.120483, 0.155255");
+        }
+      }
+    }
+  }
+  cell (BUFX2) {
+    area : 345.600;
+    pin (A) {
+      direction : input;
+      capacitance : 19.4620;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.245665, 3.255898, 3.275004", "3.709611, 3.719970, 3.739244");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.038945, 3.048461, 3.066388", "2.680959, 2.690382, 2.708112");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.078117, 0.093372, 0.123569", "0.089251, 0.104239, 0.133689");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.091669, 0.108383, 0.142581", "0.101794, 0.118171, 0.151215");
+        }
+      }
+    }
+  }
+  cell (BUFX4) {
+    area : 604.800;
+    pin (A) {
+      direction : input;
+      capacitance : 19.4623;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.339415, 3.342839, 3.349385", "3.815377, 3.818723, 3.825144");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.132900, 3.136007, 3.141980", "2.789150, 2.792228, 2.798120");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.117974, 0.121767, 0.129322", "0.122693, 0.126536, 0.133983");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.125209, 0.128935, 0.136437", "0.129655, 0.133269, 0.140829");
+        }
+      }
+    }
+  }
+  cell (CLKBUFX1) {
+    area : 345.600;
+    pin (A) {
+      direction : input;
+      capacitance : 19.4620;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.245665, 3.255898, 3.275004", "3.709611, 3.719970, 3.739244");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.038945, 3.048461, 3.066388", "2.680959, 2.690382, 2.708112");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.078117, 0.093372, 0.123569", "0.089251, 0.104239, 0.133689");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.091669, 0.108383, 0.142581", "0.101794, 0.118171, 0.151215");
+        }
+      }
+    }
+  }
+  cell (CLKBUFX2) {
+    area : 432.000;
+    pin (A) {
+      direction : input;
+      capacitance : 19.4628;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.274577, 3.280462, 3.291645", "3.746780, 3.752640, 3.763692");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.068400, 3.073691, 3.083779", "2.719248, 2.724510, 2.734482");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.086201, 0.093783, 0.109005", "0.097315, 0.104751, 0.119301");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.097496, 0.106008, 0.122735", "0.107383, 0.115401, 0.131705");
+        }
+      }
+    }
+  }
+  cell (CLKBUFX4) {
+    area : 691.200;
+    pin (A) {
+      direction : input;
+      capacitance : 38.9257;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.271543, 3.274577, 3.280462", "3.743751, 3.746780, 3.752640");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.065667, 3.068400, 3.073692", "2.716515, 2.719248, 2.724510");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.082273, 0.086201, 0.093783", "0.093648, 0.097315, 0.104751");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.093400, 0.097502, 0.106012", "0.103341, 0.107383, 0.115401");
+        }
+      }
+    }
+  }
+  cell (FAX1) {
+    area : 2419.200;
+    pin (A) {
+      direction : input;
+      capacitance : 78.7674;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 58.8226;
+    }
+    pin (C) {
+      direction : input;
+      capacitance : 55.6330;
+    }
+    pin (CO) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.462067, 0.473074, 0.493400", "0.506256, 0.517273, 0.537597");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.500785, 0.510819, 0.529689", "0.530643, 0.540672, 0.559529");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.098532, 0.113624, 0.143450", "0.098553, 0.113617, 0.143472");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.111635, 0.128746, 0.162580", "0.111758, 0.128857, 0.162699");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("0.479605, 0.490617, 0.510953", "0.486057, 0.497071, 0.517395");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.556240, 0.566309, 0.585198", "0.588092, 0.598157, 0.617032");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.098628, 0.113705, 0.143396", "0.098592, 0.113659, 0.143511");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.115158, 0.132031, 0.165743", "0.115183, 0.132077, 0.165681");
+        }
+      }
+    }
+    pin (SUM) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.585198, 3.595320, 3.614744", "4.014771, 4.024870, 4.044258");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.298312, 3.310250, 3.333436", "2.941813, 2.953702, 2.976793");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.320792, 0.333379, 0.358463", "0.322997, 0.335532, 0.360473");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.274311, 0.294889, 0.336787", "0.274934, 0.295561, 0.337487");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("3.642750, 3.653195, 3.673182", "4.074409, 4.084843, 4.104806");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.314333, 3.326257, 3.349458", "2.920002, 2.931868, 2.954972");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.348728, 0.360953, 0.385401", "0.350006, 0.362251, 0.386594");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.274297, 0.294898, 0.336755", "0.275518, 0.296077, 0.337875");
+        }
+      }
+      timing () {
+        related_pin : "C";
+        cell_fall (nldm_2x3) {
+          values ("3.343108, 3.353813, 3.374127", "3.809851, 3.820522, 3.840809");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.109114, 3.119762, 3.140737", "2.756808, 2.767222, 2.787757");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.146937, 0.162700, 0.193949", "0.153528, 0.169013, 0.199610");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.221714, 0.244318, 0.289743", "0.227671, 0.249612, 0.294221");
+        }
+      }
+    }
+  }
+  cell (HAX1) {
+    area : 1209.600;
+    pin (A) {
+      direction : input;
+      capacitance : 43.3881;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 51.7496;
+    }
+    pin (CO) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.368464, 3.381892, 3.406294", "3.846110, 3.859300, 3.883344");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.120190, 3.132164, 3.154090", "2.764280, 2.776253, 2.798008");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.129952, 0.145880, 0.177000", "0.132570, 0.148416, 0.179523");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.127954, 0.145961, 0.181403", "0.134073, 0.151969, 0.187118");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("3.403749, 3.417625, 3.442567", "3.882655, 3.896393, 3.921144");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.117058, 3.128967, 3.150822", "2.727001, 2.739059, 2.761075");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.142049, 0.157814, 0.188275", "0.143065, 0.159023, 0.189585");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.125803, 0.143818, 0.179697", "0.133428, 0.151278, 0.186755");
+        }
+      }
+    }
+    pin (SUM) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.427574, 0.435585, 0.451079", "0.470542, 0.478524, 0.493964");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.458736, 0.466955, 0.483593", "0.535112, 0.543329, 0.559955");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.132549, 0.145754, 0.171474", "0.132493, 0.145641, 0.171419");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.222148, 0.238631, 0.271999", "0.222289, 0.238769, 0.272161");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("0.429830, 0.438027, 0.453601", "0.440876, 0.449022, 0.464545");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.442385, 0.451423, 0.469239", "0.520457, 0.529486, 0.547277");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.149821, 0.162290, 0.186708", "0.150376, 0.162795, 0.187172");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.151631, 0.168764, 0.202964", "0.151801, 0.168806, 0.203046");
+        }
+      }
+    }
+  }
+  cell (INVX1) {
+    area : 172.800;
+    pin (A) {
+      direction : input;
+      capacitance : 19.4623;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.059443, 0.067874, 0.084633", "0.082437, 0.096568, 0.121702");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.058864, 0.066903, 0.083103", "0.108972, 0.122399, 0.146000");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.064708, 0.079192, 0.109227", "0.153766, 0.169052, 0.197762");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.081439, 0.097906, 0.131985", "0.166851, 0.184519, 0.217989");
+        }
+      }
+    }
+  }
+  cell (INVX2) {
+    area : 259.200;
+    pin (A) {
+      direction : input;
+      capacitance : 38.9247;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.055193, 0.059443, 0.067874", "0.074753, 0.082437, 0.096568");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.054836, 0.058860, 0.066901", "0.101661, 0.108972, 0.122399");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.057547, 0.064728, 0.079204", "0.145545, 0.153766, 0.169055");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.073395, 0.081448, 0.097910", "0.158038, 0.166851, 0.184519");
+        }
+      }
+    }
+  }
+  cell (INVX4) {
+    area : 432.000;
+    pin (A) {
+      direction : input;
+      capacitance : 77.8493;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.053050, 0.055193, 0.059442", "0.070744, 0.074753, 0.082437");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.052800, 0.054837, 0.058861", "0.097817, 0.101661, 0.108972");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.053933, 0.057559, 0.064732", "0.141435, 0.145547, 0.153771");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.069503, 0.073392, 0.081444", "0.153607, 0.158038, 0.166851");
+        }
+      }
+    }
+  }
+  cell (INVX8) {
+    area : 691.200;
+    pin (A) {
+      direction : input;
+      capacitance : 155.6986;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.051987, 0.053050, 0.055193", "0.068691, 0.070744, 0.074753");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.051802, 0.052800, 0.054837", "0.095822, 0.097817, 0.101661");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.052262, 0.053937, 0.057561", "0.139260, 0.141440, 0.145552");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.067439, 0.069503, 0.073392", "0.151420, 0.153607, 0.158038");
+        }
+      }
+    }
+  }
+  cell (LATCHNAND1) {
+    area : 1036.800;
+    pin (D) {
+      direction : input;
+      capacitance : 27.3243;
+    }
+    pin (EN) {
+      direction : input;
+      capacitance : 51.7476;
+    }
+    pin (Q) {
+      direction : output;
+      function : "!D";
+      timing () {
+        related_pin : "D";
+        cell_fall (nldm_2x3) {
+          values ("3.614680, 3.621749, 3.635652", "4.090732, 4.097803, 4.111710");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.178393, 3.187597, 3.205745", "2.819729, 2.828787, 2.846658");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.189145, 0.201667, 0.226776", "0.189210, 0.201737, 0.226868");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.244427, 0.257176, 0.281473", "0.249268, 0.261836, 0.285874");
+        }
+      }
+    }
+  }
+  cell (LATCHSRX1) {
+    area : 1555.200;
+    pin (D) {
+      direction : input;
+      capacitance : 27.3236;
+    }
+    pin (EN) {
+      direction : input;
+      capacitance : 51.7475;
+    }
+    pin (SB) {
+      direction : input;
+      capacitance : 23.2529;
+    }
+    pin (RB) {
+      direction : input;
+      capacitance : 26.7265;
+    }
+    pin (Q) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "D";
+        cell_fall (nldm_2x3) {
+          values ("3.683591, 3.692918, 3.711285", "4.159568, 4.168900, 4.187254");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.191705, 3.200654, 3.218391", "2.831918, 2.840791, 2.858394");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.312077, 0.329820, 0.365492", "0.312128, 0.329893, 0.365558");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.265710, 0.280343, 0.309094", "0.270375, 0.284854, 0.313189");
+        }
+      }
+      timing () {
+        related_pin : "SB";
+        cell_fall (nldm_2x3) {
+          values ("0.177108, 0.186133, 0.203995", "0.164327, 0.173642, 0.192075");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.203724, 0.212494, 0.229848", "0.278779, 0.286974, 0.303349");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.270781, 0.289073, 0.325731", "0.302553, 0.319004, 0.352537");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.356402, 0.374258, 0.409976", "0.410660, 0.426131, 0.457428");
+        }
+      }
+    }
+  }
+  cell (LATCHX1) {
+    area : 1555.200;
+    pin (D) {
+      direction : input;
+      /* capacitance: UNMEASURED - the ramp captured a DC
+         path through an undriven storage node, so the
+         integrated charge is not a pin capacitance. A
+         zero here would understate the real load. */
+    }
+    pin (EN) {
+      direction : input;
+      capacitance : 2.9985;
+    }
+    pin (ENB) {
+      direction : input;
+      capacitance : 11.2726;
+    }
+    pin (Q) {
+      direction : output;
+      function : "!D";
+      timing () {
+        related_pin : "D";
+        cell_fall (nldm_2x3) {
+          values ("0.296646, 0.315374, 0.351727", "0.407413, 0.424628, 0.458393");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.300314, 0.316823, 0.348775", "0.409148, 0.424616, 0.454686");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.238282, 0.259503, 0.301695", "0.249747, 0.269521, 0.309828");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.239062, 0.260056, 0.302082", "0.242907, 0.263867, 0.305668");
+        }
+      }
+    }
+  }
+  cell (MUX2X1) {
+    area : 864.000;
+    pin (S) {
+      direction : input;
+      capacitance : 33.7335;
+    }
+    pin (A) {
+      direction : input;
+      capacitance : 50.0168;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 13.3064;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.141691, 3.146600, 3.155928", "3.543835, 3.550480, 3.563783");
+        }
+        cell_rise (nldm_2x3) {
+          values ("2.944266, 2.949524, 2.959360", "2.541477, 2.547465, 2.559731");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.115536, 0.126520, 0.149726", "0.387626, 0.388790, 0.392160");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.152241, 0.165442, 0.192645", "0.426165, 0.430598, 0.441888");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("3.146898, 3.151909, 3.161885", "3.546674, 3.553651, 3.567508");
+        }
+        cell_rise (nldm_2x3) {
+          values ("2.939665, 2.944677, 2.953788", "2.539498, 2.545208, 2.556907");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.120450, 0.132206, 0.156353", "0.386860, 0.388171, 0.391950");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.142559, 0.155279, 0.181900", "0.425113, 0.428980, 0.439301");
+        }
+      }
+    }
+  }
+  cell (NAND2X1) {
+    area : 259.200;
+    pin (A) {
+      direction : input;
+      capacitance : 27.3242;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 26.7406;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.066727, 0.073098, 0.085844", "0.082422, 0.092888, 0.112198");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.086422, 0.094853, 0.111593", "0.156111, 0.166563, 0.186136");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.102877, 0.115290, 0.140397", "0.189878, 0.202813, 0.228728");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.121394, 0.139045, 0.175409", "0.196436, 0.210025, 0.239206");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("0.083424, 0.090017, 0.102951", "0.075636, 0.084470, 0.100892");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.126424, 0.134954, 0.151770", "0.208719, 0.217384, 0.234143");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.102489, 0.115093, 0.140694", "0.176649, 0.184063, 0.205427");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.189131, 0.207038, 0.242931", "0.259699, 0.274492, 0.304579");
+        }
+      }
+    }
+  }
+  cell (NAND3X1) {
+    area : 432.000;
+    pin (A) {
+      direction : input;
+      capacitance : 27.3242;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 26.7404;
+    }
+    pin (C) {
+      direction : input;
+      capacitance : 26.7265;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.092241, 0.100841, 0.118054", "0.127359, 0.138190, 0.158726");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.100670, 0.109058, 0.125736", "0.168275, 0.178451, 0.197818");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.190415, 0.208761, 0.245689", "0.272728, 0.287326, 0.318107");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.151822, 0.170048, 0.206507", "0.220235, 0.234787, 0.264975");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("0.127796, 0.136730, 0.154402", "0.133269, 0.143337, 0.162763");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.144064, 0.152495, 0.169212", "0.218617, 0.227345, 0.244220");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.198441, 0.216598, 0.253097", "0.261460, 0.275730, 0.305687");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.220139, 0.237994, 0.273792", "0.285008, 0.299891, 0.330208");
+        }
+      }
+      timing () {
+        related_pin : "C";
+        cell_fall (nldm_2x3) {
+          values ("0.146569, 0.155523, 0.173197", "0.134157, 0.143792, 0.162494");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.173132, 0.182170, 0.199925", "0.250685, 0.258671, 0.274919");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.198616, 0.216766, 0.253210", "0.239317, 0.254552, 0.286180");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.295637, 0.313585, 0.349334", "0.360049, 0.375011, 0.405420");
+        }
+      }
+    }
+  }
+  cell (NOR2X1) {
+    area : 259.200;
+    pin (A) {
+      direction : input;
+      capacitance : 22.6026;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 12.9219;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.130118, 0.139586, 0.157986", "0.182090, 0.192110, 0.211144");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.124941, 0.135743, 0.156912", "0.152753, 0.164681, 0.187563");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.180360, 0.195932, 0.227589", "0.262698, 0.275272, 0.300753");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.188822, 0.211159, 0.256329", "0.247489, 0.265325, 0.303430");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("0.084659, 0.093349, 0.110530", "0.120120, 0.132378, 0.154987");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.084169, 0.094540, 0.115352", "0.143107, 0.155821, 0.179646");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.087793, 0.103564, 0.135175", "0.164047, 0.178879, 0.207500");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.181015, 0.203570, 0.249092", "0.263265, 0.281075, 0.319034");
+        }
+      }
+    }
+  }
+  cell (NOR3X1) {
+    area : 432.000;
+    pin (A) {
+      direction : input;
+      capacitance : 16.9470;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 22.7485;
+    }
+    pin (C) {
+      direction : input;
+      capacitance : 23.2333;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.057538, 0.061532, 0.069468", "0.056332, 0.064568, 0.079890");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.221324, 0.245103, 0.292589", "0.318784, 0.340052, 0.383123");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.073685, 0.080459, 0.094677", "0.156579, 0.165014, 0.180996");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.561100, 0.615020, 0.722578", "0.579582, 0.630912, 0.733981");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("0.067279, 0.071769, 0.080622", "0.078558, 0.086339, 0.100891");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.318180, 0.342305, 0.390172", "0.360072, 0.382565, 0.427484");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.105847, 0.112864, 0.127025", "0.196153, 0.203881, 0.218749");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.583149, 0.635022, 0.739128", "0.602204, 0.653070, 0.755300");
+        }
+      }
+      timing () {
+        related_pin : "C";
+        cell_fall (nldm_2x3) {
+          values ("0.064467, 0.069096, 0.078346", "0.078742, 0.086844, 0.102004");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.358333, 0.382436, 0.430267", "0.378393, 0.401354, 0.447121");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.123271, 0.131058, 0.146688", "0.218811, 0.226877, 0.242327");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.584044, 0.635801, 0.739727", "0.598870, 0.649568, 0.751503");
+        }
+      }
+    }
+  }
+  cell (OAI21X1) {
+    area : 432.000;
+    pin (A) {
+      direction : input;
+      capacitance : 19.5302;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 29.2108;
+    }
+    pin (C) {
+      direction : input;
+      capacitance : 27.3243;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!C";
+      timing () {
+        related_pin : "C";
+        cell_fall (nldm_2x3) {
+          values ("0.062075, 0.067120, 0.077182", "0.072743, 0.081917, 0.098898");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.090423, 0.098744, 0.115356", "0.166705, 0.176502, 0.195148");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.084847, 0.094401, 0.113539", "0.172980, 0.183204, 0.202850");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.136430, 0.154047, 0.190228", "0.205016, 0.219578, 0.250067");
+        }
+      }
+    }
+  }
+  cell (OAI22X1) {
+    area : 518.400;
+    pin (A) {
+      direction : input;
+      capacitance : 23.2253;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 16.9470;
+    }
+    pin (C) {
+      direction : input;
+      capacitance : 16.9470;
+    }
+    pin (D) {
+      direction : input;
+      capacitance : 23.2253;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.080736, 0.086392, 0.097504", "0.103331, 0.111800, 0.127667");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.210884, 0.227321, 0.259916", "0.256033, 0.271212, 0.301076");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.139529, 0.148884, 0.167960", "0.232161, 0.241729, 0.260368");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.341269, 0.376399, 0.446835", "0.369360, 0.402452, 0.469453");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("0.068114, 0.073147, 0.083189", "0.077448, 0.086549, 0.103508");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.169782, 0.186046, 0.218368", "0.254939, 0.269225, 0.298095");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.096089, 0.105782, 0.125076", "0.179257, 0.189686, 0.210132");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.338234, 0.373850, 0.445004", "0.369214, 0.402388, 0.469217");
+        }
+      }
+    }
+  }
+  cell (OR2X1) {
+    area : 432.000;
+    pin (A) {
+      direction : input;
+      capacitance : 22.6026;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 12.9219;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.328640, 3.340836, 3.363341", "3.761469, 3.773874, 3.796552");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.130494, 3.141007, 3.160479", "2.785003, 2.795339, 2.814480");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.102000, 0.117934, 0.149510", "0.112256, 0.127868, 0.158624");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.117874, 0.134408, 0.167266", "0.120367, 0.136727, 0.169406");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("3.287335, 3.299540, 3.322065", "3.751752, 3.764133, 3.786696");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.069469, 3.079378, 3.097986", "2.717508, 2.727335, 2.745826");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.101098, 0.117128, 0.148785", "0.109507, 0.125465, 0.156845");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.098034, 0.114815, 0.148630", "0.106319, 0.122766, 0.155594");
+        }
+      }
+    }
+  }
+  cell (OR2X2) {
+    area : 518.400;
+    pin (A) {
+      direction : input;
+      capacitance : 22.6026;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 12.9219;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.364823, 3.371699, 3.384598", "3.799347, 3.806176, 3.818982");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.161272, 3.167247, 3.178381", "2.815009, 2.820926, 2.831959");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.115159, 0.123202, 0.138931", "0.123128, 0.131082, 0.146487");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.125247, 0.133209, 0.149608", "0.125895, 0.134028, 0.150545");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("3.323284, 3.330146, 3.343079", "3.791818, 3.798554, 3.811219");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.098917, 3.104410, 3.114862", "2.752284, 2.757786, 2.768134");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.114617, 0.122786, 0.138571", "0.120881, 0.128930, 0.144700");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.103647, 0.112134, 0.129121", "0.110683, 0.118877, 0.135401");
+        }
+      }
+    }
+  }
+  cell (TBUFX1) {
+    area : 518.400;
+    pin (A) {
+      direction : input;
+      capacitance : 36.7107;
+    }
+    pin (EN) {
+      direction : input;
+      capacitance : 21.9181;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.127679, 3.133222, 3.143567", "3.527248, 3.533545, 3.546588");
+        }
+        cell_rise (nldm_2x3) {
+          values ("2.929175, 2.935464, 2.946755", "2.526749, 2.532444, 2.544178");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.091065, 0.100016, 0.120538", "0.388432, 0.388377, 0.389705");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.117976, 0.129757, 0.155205", "0.416564, 0.419621, 0.426583");
+        }
+      }
+    }
+  }
+  cell (TBUFX2) {
+    area : 518.400;
+    pin (EN) {
+      direction : input;
+      capacitance : 27.4660;
+    }
+    pin (A) {
+      direction : output;
+      function : "!EN";
+      timing () {
+        related_pin : "EN";
+        cell_fall (nldm_2x3) {
+          values ("0.098447, 0.098562, 0.098718", "0.085668, 0.085879, 0.086162");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.485465, 0.471661, 0.377625", "0.404103, 0.396970, 0.390362");
+        }
+      }
+    }
+    pin (Y) {
+      direction : output;
+      function : "!EN";
+      timing () {
+        related_pin : "EN";
+        cell_fall (nldm_2x3) {
+          values ("0.098447, 0.098562, 0.098718", "0.085668, 0.085879, 0.086162");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.485465, 0.471661, 0.377625", "0.404103, 0.396970, 0.390362");
+        }
+      }
+    }
+  }
+  cell (TGX1) {
+    area : 345.600;
+    pin (A) {
+      direction : input;
+      capacitance : 36.7108;
+    }
+    pin (EN) {
+      direction : input;
+      capacitance : 2.9985;
+    }
+    pin (ENB) {
+      direction : input;
+      capacitance : 11.2328;
+    }
+    pin (Y) {
+      direction : output;
+      function : "!A";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.130625, 3.135224, 3.143146", "3.542554, 3.552328, 3.569384");
+        }
+        cell_rise (nldm_2x3) {
+          values ("2.944123, 2.958851, 2.989908", "2.532790, 2.541640, 2.560327");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.089858, 0.099576, 0.121257", "0.387403, 0.387319, 0.388661");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.111997, 0.123329, 0.148120", "0.415931, 0.418865, 0.425322");
+        }
+      }
+    }
+  }
+  cell (XNOR2X1) {
+    area : 864.000;
+    pin (A) {
+      direction : input;
+      capacitance : 56.1652;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 45.9011;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("3.366269, 3.378825, 3.401965", "3.800208, 3.812780, 3.835804");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.114621, 3.126047, 3.146977", "2.758155, 2.769505, 2.790149");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.107506, 0.123672, 0.155445", "0.115323, 0.131155, 0.162158");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.125757, 0.142995, 0.177098", "0.128324, 0.145635, 0.179833");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("3.426562, 3.440058, 3.464348", "3.861797, 3.875202, 3.899335");
+        }
+        cell_rise (nldm_2x3) {
+          values ("3.130624, 3.142054, 3.162990", "2.738207, 2.749650, 2.770533");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.131975, 0.147629, 0.178002", "0.135528, 0.151107, 0.181240");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.125541, 0.142858, 0.176949", "0.130798, 0.147786, 0.181558");
+        }
+      }
+    }
+  }
+  cell (XOR2X1) {
+    area : 691.200;
+    pin (A) {
+      direction : input;
+      capacitance : 56.1659;
+    }
+    pin (B) {
+      direction : input;
+      capacitance : 45.9016;
+    }
+    pin (Y) {
+      direction : output;
+      function : "";
+      timing () {
+        related_pin : "A";
+        cell_fall (nldm_2x3) {
+          values ("0.112141, 0.119994, 0.135155", "0.153334, 0.162026, 0.178479");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.159030, 0.170764, 0.193494", "0.190458, 0.202332, 0.225537");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.210748, 0.222775, 0.247373", "0.295707, 0.305599, 0.326217");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.224588, 0.246966, 0.292196", "0.264868, 0.284612, 0.325402");
+        }
+      }
+      timing () {
+        related_pin : "B";
+        cell_fall (nldm_2x3) {
+          values ("0.129778, 0.137575, 0.152722", "0.133302, 0.141413, 0.157101");
+        }
+        cell_rise (nldm_2x3) {
+          values ("0.215637, 0.226488, 0.247890", "0.251881, 0.262436, 0.283003");
+        }
+        fall_transition (nldm_2x3) {
+          values ("0.209494, 0.221899, 0.246991", "0.268246, 0.278195, 0.299059");
+        }
+        rise_transition (nldm_2x3) {
+          values ("0.305620, 0.328164, 0.373522", "0.339713, 0.360443, 0.402598");
+        }
+      }
+    }
+  }
+  cell (DFFNEGX1) {
+    area : 2419.200;
+    pin (D) {
+      direction : input;
+      capacitance : 27.3220;
+    }
+    pin (CLK) {
+      direction : input;
+      capacitance : 19.4636;
+    }
+    pin (Q) {
+      direction : output;
+      timing () {
+        related_pin : "CLK";
+        timing_type : rising_edge;
+        cell_rise (nldm_1xn) {
+          values ("0.447913, 0.457344, 0.475888");
+        }
+      }
+      timing () {
+        related_pin : "CLK";
+        timing_type : falling_edge;
+        cell_fall (nldm_1xn) {
+          values ("0.536541, 0.543790, 0.558008");
+        }
+      }
+    }
+  }
+  cell (DFFPOSX1) {
+    area : 2246.400;
+    pin (D) {
+      direction : input;
+      capacitance : 16.0767;
+    }
+    pin (CLK) {
+      direction : input;
+      capacitance : 71.1997;
+    }
+    pin (Q) {
+      direction : output;
+      timing () {
+        related_pin : "CLK";
+        timing_type : falling_edge;
+        cell_fall (nldm_1xn) {
+          values ("0.369269, 0.376529, 0.390734");
+        }
+      }
+    }
+  }
+  cell (DFFSRX1) {
+    area : 2764.800;
+    pin (D) {
+      direction : input;
+      capacitance : 16.0767;
+    }
+    pin (CLK) {
+      direction : input;
+      capacitance : 71.2106;
+    }
+    pin (S) {
+      direction : input;
+      capacitance : 26.7265;
+    }
+    pin (R) {
+      direction : input;
+      capacitance : 23.2529;
+    }
+    pin (Q) {
+      direction : output;
+      timing () {
+        related_pin : "CLK";
+        timing_type : rising_edge;
+        cell_rise (nldm_1xn) {
+          values ("0.288347, 0.297477, 0.315375");
+        }
+      }
+      timing () {
+        related_pin : "CLK";
+        timing_type : falling_edge;
+        cell_fall (nldm_1xn) {
+          values ("0.341504, 0.350890, 0.369312");
+        }
+      }
+    }
+  }
+}
